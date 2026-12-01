@@ -27,26 +27,26 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: 'Air Duct, Dryer Vent & Chimney Cleaning in Seattle, WA | MOMO Air Care',
+    default: 'Air Duct, Dryer Vent & Chimney Cleaning in New Jersey | MOMO Air Care',
     template: '%s | MOMO Air Care',
   },
   description:
-    'Professional air duct cleaning, dryer vent cleaning, chimney sweeping, furnace & blower cleaning, and crawl space services in Seattle, Bellevue, Tacoma & across Puget Sound. Call (425) 200-5790 for a free quote.',
+    'Professional air duct cleaning, dryer vent cleaning, chimney sweeping, furnace & blower cleaning, and HVAC services across North & Central New Jersey. Call (838) 888-2626 for a free quote.',
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
     siteName: 'MOMO Air Care',
     title: 'MOMO Air Care | Healthy Air Starts Here',
     description:
-      'Air duct & dryer vent cleaning specialists serving Greater Seattle. Licensed, insured, satisfaction guaranteed. Free quotes and fast scheduling.',
+      'Air duct & dryer vent cleaning specialists serving North & Central New Jersey. Licensed, insured, satisfaction guaranteed. Free quotes and fast scheduling.',
     url: SITE.url,
-    images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'A MOMO Air Care technician with a happy family in a bright Seattle-area living room' }],
+    images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'A MOMO Air Care technician with a happy family in a bright living room' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'MOMO Air Care | Healthy Air Starts Here',
     description:
-      'Air duct & dryer vent cleaning specialists serving Greater Seattle. Free quotes, fast scheduling, satisfaction guaranteed.',
+      'Air duct & dryer vent cleaning specialists serving North & Central New Jersey. Free quotes, fast scheduling, satisfaction guaranteed.',
     images: ['/og.jpg'],
   },
   robots: { index: true, follow: true },
@@ -65,14 +65,14 @@ function GlobalSchema() {
     '@id': `${SITE.url}/#business`,
     name: 'MOMO Air Care',
     description:
-      'Air duct cleaning, dryer vent cleaning, furnace and blower cleaning, HVAC sanitizing, and crawl space services in the Greater Seattle area.',
+      'Air duct cleaning, dryer vent cleaning, furnace and blower cleaning, HVAC repair and installation, and crawl space services across North & Central New Jersey.',
     url: SITE.url,
     telephone: SITE.phoneIntl,
     email: SITE.email,
     image: `${SITE.url}/brand-hero.jpg`,
     logo: `${SITE.url}/logo.png`,
     priceRange: '$$',
-    address: { '@type': 'PostalAddress', addressRegion: 'WA', addressCountry: 'US' },
+    address: { '@type': 'PostalAddress', addressRegion: 'NJ', addressCountry: 'US' },
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],

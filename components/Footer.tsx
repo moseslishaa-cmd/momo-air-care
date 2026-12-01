@@ -79,17 +79,17 @@ export function Footer() {
         {/* Cities */}
         <nav aria-label="Cities served">
           <div style={COL_TITLE}>Cities Served</div>
-          <Link href="/service-areas/seattle" style={COL_LINK}>Seattle</Link>
-          <Link href="/service-areas/bellevue" style={COL_LINK}>Bellevue</Link>
-          <Link href="/service-areas/tacoma" style={COL_LINK}>Tacoma</Link>
-          <Link href="/service-areas/renton" style={COL_LINK}>Renton</Link>
-          <Link href="/service-areas/kirkland" style={COL_LINK}>Kirkland</Link>
-          <Link href="/service-areas/redmond" style={COL_LINK}>Redmond</Link>
-          <Link href="/service-areas/everett" style={COL_LINK}>Everett</Link>
-          <Link href="/service-areas/olympia" style={COL_LINK}>Olympia</Link>
-          <Link href="/service-areas/kent" style={COL_LINK}>Kent</Link>
-          <Link href="/service-areas/lynnwood" style={COL_LINK}>Lynnwood</Link>
-          <Link href="/service-areas/issaquah" style={COL_LINK}>Issaquah</Link>
+          <Link href="/service-areas/newark" style={COL_LINK}>Newark</Link>
+          <Link href="/service-areas/jersey-city" style={COL_LINK}>Jersey City</Link>
+          <Link href="/service-areas/hoboken" style={COL_LINK}>Hoboken</Link>
+          <Link href="/service-areas/paterson" style={COL_LINK}>Paterson</Link>
+          <Link href="/service-areas/montclair" style={COL_LINK}>Montclair</Link>
+          <Link href="/service-areas/edison" style={COL_LINK}>Edison</Link>
+          <Link href="/service-areas/morristown" style={COL_LINK}>Morristown</Link>
+          <Link href="/service-areas/princeton" style={COL_LINK}>Princeton</Link>
+          <Link href="/service-areas/elizabeth" style={COL_LINK}>Elizabeth</Link>
+          <Link href="/service-areas/hackensack" style={COL_LINK}>Hackensack</Link>
+          <Link href="/service-areas/westfield" style={COL_LINK}>Westfield</Link>
           <Link href="/service-areas" style={{ ...COL_LINK, color: YELLOW, fontWeight: 700 }}>All service areas →</Link>
         </nav>
       </div>
@@ -102,7 +102,7 @@ export function Footer() {
         alignItems: 'center', justifyContent: 'space-between', gap: '10px',
       }}>
         <span style={{ fontFamily: 'var(--font-inter), sans-serif', fontSize: '0.74rem', color: 'rgba(255,255,255,0.4)' }}>
-          © {new Date().getFullYear()} MOMO Air Care · All Rights Reserved · Licensed & Insured · WA
+          © {new Date().getFullYear()} MOMO Air Care · All Rights Reserved · Licensed & Insured · NJ
         </span>
         <div style={{ display: 'flex', gap: '18px' }}>
           <Link href="/contact" style={{ ...COL_LINK, lineHeight: 1.4, fontSize: '0.74rem' }}>Privacy Policy</Link>

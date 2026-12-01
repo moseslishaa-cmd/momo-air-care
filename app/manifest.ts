@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'MOMO Air Care',
     short_name: 'MOMO Air Care',
-    description: 'Air duct & dryer vent cleaning specialists serving Greater Seattle.',
+    description: 'Air duct & dryer vent cleaning specialists serving North & Central New Jersey.',
     start_url: '/',
     display: 'browser',
     background_color: '#ffffff',

@@ -490,7 +490,7 @@ export function BookingSection() {
                             </div>
                             <div>
                               <label style={labelStyle} htmlFor="bk-phone">Phone *</label>
-                              <input id="bk-phone" name="phone" type="tel" required autoComplete="tel" placeholder="(425) 000-0000" style={inputStyle} />
+                              <input id="bk-phone" name="phone" type="tel" required autoComplete="tel" placeholder="(838) 000-0000" style={inputStyle} />
                             </div>
                             <div>
                               <label style={labelStyle} htmlFor="bk-email">Email</label>
@@ -502,11 +502,11 @@ export function BookingSection() {
                             </div>
                             <div>
                               <label style={labelStyle} htmlFor="bk-city">City</label>
-                              <input id="bk-city" name="city" type="text" autoComplete="address-level2" placeholder="Seattle" style={inputStyle} />
+                              <input id="bk-city" name="city" type="text" autoComplete="address-level2" placeholder="Newark" style={inputStyle} />
                             </div>
                             <div>
                               <label style={labelStyle} htmlFor="bk-zip">ZIP</label>
-                              <input id="bk-zip" name="zip" type="text" inputMode="numeric" autoComplete="postal-code" placeholder="98101" style={inputStyle} />
+                              <input id="bk-zip" name="zip" type="text" inputMode="numeric" autoComplete="postal-code" placeholder="07102" style={inputStyle} />
                             </div>
                           </div>
 

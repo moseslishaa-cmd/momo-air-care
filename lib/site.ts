@@ -2,13 +2,13 @@
 export const SITE = {
   name: 'MOMO Air Care',
   url: 'https://momoaircare.com',
-  phoneDisplay: '(425) 200-5790',
-  phoneHref: 'tel:+14252005790',
-  phoneIntl: '+1-425-200-5790',
+  phoneDisplay: '(838) 888-2626',
+  phoneHref: 'tel:+18388882626',
+  phoneIntl: '+1-838-888-2626',
   email: 'info@momoaircare.com',
-  googleReviewsUrl: 'https://www.google.com/search?q=MOMO+Air+Care+Seattle',
+  googleReviewsUrl: 'https://www.google.com/search?q=MOMO+Air+Care+New+Jersey',
   hours: 'Mon–Sun · 7:00 AM – 8:00 PM',
-  region: 'Greater Seattle, WA',
+  region: 'North & Central New Jersey',
 
   // Announcement bar messages (rotating). Keep honest and low-key.
   banners: [
@@ -17,12 +17,12 @@ export const SITE = {
     'Free estimates on every service',
   ],
 
-  // Real service area (from the existing site's service map).
+  // Real service area: North & Central New Jersey (owner-confirmed 2026-11-30).
   cities: [
-    'Seattle', 'Bellevue', 'Renton', 'Tacoma', 'Kent', 'Everett',
-    'Lynnwood', 'Redmond', 'Issaquah', 'Kirkland', 'Bothell', 'Sammamish',
-    'Federal Way', 'Auburn', 'Puyallup', 'Marysville', 'Arlington', 'Monroe',
-    'Duvall', 'North Bend', 'Olympia', 'Lacey', 'Tumwater', 'DuPont',
+    'Newark', 'Jersey City', 'Hoboken', 'Paterson', 'Clifton', 'Hackensack',
+    'Wayne', 'Montclair', 'Elizabeth', 'Union', 'Edison', 'Woodbridge',
+    'New Brunswick', 'Morristown', 'Princeton', 'Westfield', 'Bloomfield',
+    'Nutley', 'Livingston', 'Summit', 'Cranford', 'Piscataway', 'Parsippany', 'Rahway',
   ],
 } as const;
 

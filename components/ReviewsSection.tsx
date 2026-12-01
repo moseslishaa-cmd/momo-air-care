@@ -78,7 +78,7 @@ export function ReviewsSection() {
               <span style={{ fontFamily: 'var(--font-fraunces), serif', fontWeight: 900, fontSize: '1.5rem', color: '#111' }}>4.9</span>
               <Stars />
               <span style={{ fontFamily: 'var(--font-inter), sans-serif', fontSize: '0.85rem', fontWeight: 600, color: '#888' }}>
-                average · Greater Seattle homeowners
+                average · New Jersey homeowners
               </span>
             </div>
           </div>

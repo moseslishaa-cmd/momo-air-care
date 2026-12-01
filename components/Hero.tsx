@@ -14,8 +14,8 @@ const BADGES = [
   { icon: '✓', text: 'Same Day Service' },
 ];
 
-// Puget Sound ZIP prefixes MOMO serves (Olympia → Arlington corridor).
-const SERVED_ZIP = /^98[0-5]\d{2}$/;
+// North & Central New Jersey ZIP ranges MOMO serves (07xxx, 085-089xx).
+const SERVED_ZIP = /^0(?:7\d{3}|8[5-9]\d{2})$/;
 
 function ZipChecker({ isMobile }: { isMobile: boolean }) {
   const [zip, setZip] = useState('');

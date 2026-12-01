@@ -36,7 +36,7 @@ export function CompanyStory() {
           }}>
             <img
               src="/heritage-van.jpg"
-              alt="MOMO Air Care's first van and founder in 2010, outside a Seattle-area home"
+              alt="MOMO Air Care's first van and founder in 2010, outside a customer's home"
               loading="lazy"
               style={{ width: '100%', display: 'block', borderRadius: '3px' }}
             />

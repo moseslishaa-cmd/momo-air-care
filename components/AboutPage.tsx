@@ -33,7 +33,7 @@ export function AboutPage() {
                 </span>
               </div>
               <h1 style={{ fontFamily: 'var(--font-fraunces), serif', fontWeight: 900, fontSize: isMobile ? 'clamp(1.9rem, 8vw, 2.5rem)' : '3rem', color: '#0e0e0e', margin: 0, lineHeight: 1.1 }}>
-                The Local Team Behind<br />Cleaner Air in Puget Sound
+                The Local Team Behind<br />Cleaner Air in New Jersey
               </h1>
             </div>
           </Reveal>
@@ -59,9 +59,9 @@ export function AboutPage() {
               </p>
               <p style={{ margin: 0 }}>
                 We&apos;re local, licensed, and insured, and we serve the whole I-5 corridor. {' '}
-                <Link href="/service-areas/seattle" style={{ color: '#8f7300', fontWeight: 700 }}>Seattle</Link>,{' '}
+                <Link href="/service-areas/newark" style={{ color: '#8f7300', fontWeight: 700 }}>Newark</Link>,{' '}
                 <Link href="/service-areas/bellevue" style={{ color: '#8f7300', fontWeight: 700 }}>Bellevue</Link>,{' '}
-                <Link href="/service-areas/tacoma" style={{ color: '#8f7300', fontWeight: 700 }}>Tacoma</Link>,{' '}
+                <Link href="/service-areas/edison" style={{ color: '#8f7300', fontWeight: 700 }}>Edison</Link>,{' '}
                 <Link href="/service-areas/renton" style={{ color: '#8f7300', fontWeight: 700 }}>Renton</Link>{' '}
                 and <Link href="/service-areas" style={{ color: '#8f7300', fontWeight: 700 }}>beyond</Link>.
               </p>

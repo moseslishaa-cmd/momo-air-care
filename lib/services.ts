@@ -25,9 +25,9 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'air-duct-cleaning',
     nav: 'Air Duct Cleaning',
-    metaTitle: 'Air Duct Cleaning in Greater Seattle',
+    metaTitle: 'Air Duct Cleaning in New Jersey',
     metaDescription:
-      'Whole-home air duct cleaning across Greater Seattle. Negative-pressure equipment, every vent and trunk line, before/after photos. Free quotes, call (425) 200-5790.',
+      'Whole-home air duct cleaning across North & Central New Jersey. Negative-pressure equipment, every vent and trunk line, before/after photos. Free quotes, call (838) 888-2626.',
     eyebrow: 'Air Duct Cleaning',
     h1: 'Air Duct Cleaning That Reaches Every Line',
     lead:
@@ -78,9 +78,9 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'dryer-vent-cleaning',
     nav: 'Dryer Vent Cleaning',
-    metaTitle: 'Dryer Vent Cleaning in Greater Seattle. $69 Special',
+    metaTitle: 'Dryer Vent Cleaning in New Jersey. $69 Special',
     metaDescription:
-      'Dryer vent cleaning from $69 across Greater Seattle. Clear packed lint, dry clothes faster, reduce fire risk. Same-week appointments, call (425) 200-5790.',
+      'Dryer vent cleaning from $69 across North & Central New Jersey. Clear packed lint, dry clothes faster, reduce fire risk. Same-week appointments, call (838) 888-2626.',
     eyebrow: 'Dryer Vent Cleaning',
     h1: 'Dryer Vent Cleaning. Fast, Thorough, From $69',
     lead:
@@ -131,9 +131,9 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'furnace-cleaning',
     nav: 'Furnace Cleaning',
-    metaTitle: 'Furnace & Blower Cleaning in Greater Seattle',
+    metaTitle: 'Furnace & Blower Cleaning in New Jersey',
     metaDescription:
-      'Furnace cabinet and blower wheel deep cleaning across Greater Seattle. Restore airflow, reduce strain, extend equipment life. Free quotes. (425) 200-5790.',
+      'Furnace cabinet and blower wheel deep cleaning across North & Central New Jersey. Restore airflow, reduce strain, extend equipment life. Free quotes. (838) 888-2626.',
     eyebrow: 'Furnace & Air Handler Cleaning',
     h1: 'Furnace & Blower Cleaning, Down to the Blades',
     lead:
@@ -184,9 +184,9 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'crawl-space-services',
     nav: 'Crawl Space Services',
-    metaTitle: 'Crawl Space Cleaning & Insulation in Greater Seattle',
+    metaTitle: 'Crawl Space Cleaning & Insulation in New Jersey',
     metaDescription:
-      'Crawl space cleanup, insulation removal and installation, and vapor barrier service across Greater Seattle. Photo-documented work, call (425) 200-5790.',
+      'Crawl space cleanup, insulation removal and installation, and vapor barrier service across North & Central New Jersey. Photo-documented work, call (838) 888-2626.',
     eyebrow: 'Crawl Space & Insulation',
     h1: 'Crawl Space Cleaning & Insulation Done Right',
     lead:
@@ -237,9 +237,9 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'chimney-cleaning',
     nav: 'Chimney Cleaning',
-    metaTitle: 'Chimney Sweep & Cleaning in Greater Seattle',
+    metaTitle: 'Chimney Sweep & Cleaning in New Jersey',
     metaDescription:
-      'Professional chimney sweeping and flue cleaning across Greater Seattle. Creosote removal, camera inspection, HEPA-contained cleanup. Call (425) 200-5790.',
+      'Professional chimney sweeping and flue cleaning across North & Central New Jersey. Creosote removal, camera inspection, HEPA-contained cleanup. Call (838) 888-2626.',
     eyebrow: 'Chimney Sweep & Cleaning',
     h1: 'Chimney Sweeping, Done the Clean Way',
     lead:
@@ -290,9 +290,9 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'hvac-repair-inspection',
     nav: 'HVAC Repair & Inspection',
-    metaTitle: 'HVAC Inspection & Repair in Greater Seattle',
+    metaTitle: 'HVAC Inspection & Repair in New Jersey',
     metaDescription:
-      'HVAC system inspection, airflow diagnostics, tune-ups and honest repair guidance for Greater Seattle homes. Camera-documented findings. Call (425) 200-5790.',
+      'HVAC system inspection, airflow diagnostics, tune-ups and honest repair guidance for New Jersey homes. Camera-documented findings. Call (838) 888-2626.',
     eyebrow: 'HVAC Repair & Inspection',
     h1: 'Know Exactly What Your HVAC Needs',
     lead:
@@ -343,9 +343,9 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'furnace-repair',
     nav: 'Furnace Repair',
-    metaTitle: 'Furnace Repair in Greater Seattle',
+    metaTitle: 'Furnace Repair in New Jersey',
     metaDescription:
-      'Furnace not heating? Diagnostic-first furnace repair for Greater Seattle homes, honest findings, clear pricing before work starts. Call (425) 200-5790.',
+      'Furnace not heating? Diagnostic-first furnace repair for New Jersey homes, honest findings, clear pricing before work starts. Call (838) 888-2626.',
     eyebrow: 'Furnace Repair',
     h1: 'Furnace Repair, Diagnosed Before Fixed',
     lead:
@@ -386,7 +386,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     ],
     media: { type: 'image', src: '/service-furnace-repair.jpg' },
     faqs: [
-      { q: 'My furnace stopped working, how fast can you come?', a: 'Usually within the same week, and sooner when schedules allow. Call (425) 200-5790 and we will give you an honest arrival window on the spot.' },
+      { q: 'My furnace stopped working, how fast can you come?', a: 'Usually within the same week, and sooner when schedules allow. Call (838) 888-2626 and we will give you an honest arrival window on the spot.' },
       { q: 'Do you charge for the diagnosis?', a: 'We quote the diagnostic fee up front when you book, and you always see the repair price before any work starts, no surprises on the invoice.' },
       { q: 'Repair or replace, how do you decide?', a: "We weigh the repair cost against the furnace's age and condition and tell you plainly which we would choose in your house. Many furnaces have years left after an affordable fix." },
       { q: 'Is a loud boom at startup dangerous?', a: 'It can be, delayed ignition burns off gas that has pooled in the burner compartment. Stop using the furnace and have it looked at promptly.' },
@@ -396,9 +396,9 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'furnace-installation',
     nav: 'Furnace Installation & Replacement',
-    metaTitle: 'Furnace Installation & Replacement in Greater Seattle',
+    metaTitle: 'Furnace Installation & Replacement in New Jersey',
     metaDescription:
-      'Right-sized furnace installation and replacement for Greater Seattle homes. Honest sizing, clean installs, full system testing. Call (425) 200-5790.',
+      'Right-sized furnace installation and replacement for New Jersey homes. Honest sizing, clean installs, full system testing. Call (838) 888-2626.',
     eyebrow: 'Furnace Installation & Replacement',
     h1: 'A New Furnace, Sized and Installed Right',
     lead:
@@ -449,13 +449,13 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'heat-pump-services',
     nav: 'Heat Pump Installation & Repair',
-    metaTitle: 'Heat Pump Installation & Repair in Greater Seattle',
+    metaTitle: 'Heat Pump Installation & Repair in New Jersey',
     metaDescription:
-      'Heat pump installation, repair, and mini-split service for Greater Seattle homes, heating and cooling in one efficient system. Call (425) 200-5790.',
+      'Heat pump installation, repair, and mini-split service for New Jersey homes, heating and cooling in one efficient system. Call (838) 888-2626.',
     eyebrow: 'Heat Pumps & Mini-Splits',
-    h1: 'Heat Pumps: Built for Seattle Weather',
+    h1: 'Heat Pumps That Handle New Jersey Winters',
     lead:
-      "Few climates suit a heat pump better than Puget Sound, mild winters it handles easily, and the warm summers we now get, it cools too. One system, heating and cooling, at efficiency a furnace can't match for most of the year. We install right-sized heat pumps and ductless mini-splits, repair existing systems, and give you honest numbers on what a switch would actually look like in your home.",
+      "New Jersey asks a lot of a heat pump: humid July afternoons and January nights in the teens. Modern cold-climate units are built for exactly that range, one system that cools all summer and heats through a real East Coast winter. We install right-sized heat pumps and ductless mini-splits, repair existing systems, and give you honest numbers on what a switch would actually look like in your home, including when a dual-fuel setup with your furnace is the smarter play.",
     signsTitle: 'When a heat pump makes sense, or needs help',
     signs: [
       "You're replacing an aging furnace or electric heat and want cooling too",
@@ -492,7 +492,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     ],
     media: { type: 'image', src: '/service-heatpump.jpg' },
     faqs: [
-      { q: 'Do heat pumps actually work in Seattle winters?', a: 'Our mild winters are ideal for them. Modern cold-climate units heat efficiently well below the temperatures Puget Sound typically sees.' },
+      { q: 'Do heat pumps actually work in New Jersey winters?', a: 'Yes, if you choose a cold-climate model. Modern units hold their heating capacity well below zero Fahrenheit, and a dual-fuel setup with a furnace backup covers even the deepest cold snaps.' },
       { q: 'Heat pump or new furnace, which should I pick?', a: 'It depends on your electrical capacity, ducts, and whether you want cooling. We lay out both options with honest numbers during the assessment and have no quota pushing either way.' },
       { q: 'What is a ductless mini-split, and when is it the right call?', a: 'A small wall unit paired with an outdoor compressor, no ducts needed. Ideal for additions, converted garages, older homes without ductwork, or one room that never stays comfortable.' },
       { q: 'My heat pump is icing up. Is that normal?', a: 'Light frost that clears in a defrost cycle is normal. Ice that builds and stays is not, it usually means an airflow or refrigerant issue worth diagnosing promptly.' },
@@ -502,13 +502,13 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'air-conditioning',
     nav: 'AC Repair & Installation',
-    metaTitle: 'AC Repair & Installation in Greater Seattle',
+    metaTitle: 'AC Repair & Installation in New Jersey',
     metaDescription:
-      'Air conditioning repair and installation for Greater Seattle homes. Honest diagnostics, right-sized systems, clean installs. Call (425) 200-5790.',
+      'Air conditioning repair and installation for New Jersey homes. Honest diagnostics, right-sized systems, clean installs. Call (838) 888-2626.',
     eyebrow: 'Air Conditioning',
-    h1: 'Cooling for Homes That Never Needed It. Until Now',
+    h1: 'Air Conditioning, Repaired and Replaced Honestly',
     lead:
-      "Most Puget Sound homes were built without air conditioning, and the last several summers have been making the case for it. Whether you need an existing AC repaired before a heat wave or you're adding cooling for the first time, we diagnose honestly, size correctly, and install cleanly, and if a heat pump would serve you better than a straight AC, we'll say so and show you the numbers.",
+      "A New Jersey summer without working AC is a long one: humid weeks where the system runs from morning to midnight. Whether your AC needs honest repair before the next heat wave, your older home still relies on window units, or a tired condenser is due for replacement, we diagnose honestly, size correctly, and install cleanly. And if a heat pump would serve you better than a straight AC, we'll say so and show you the numbers.",
     signsTitle: 'Signs your AC needs attention',
     signs: [
       'Blowing air that is moving but not cold',

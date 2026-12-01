@@ -239,9 +239,9 @@ export function ServicePage({ svc, otherServices }: { svc: ServiceContent; other
         <section style={{ maxWidth: '1160px', margin: '0 auto', padding: isMobile ? '0 20px 40px' : '0 24px 56px', textAlign: 'center' }}>
           <p style={{ fontFamily: 'var(--font-inter), sans-serif', fontSize: '0.9rem', color: '#666', lineHeight: 1.7, maxWidth: '640px', margin: '0 auto 18px' }}>
             {svc.nav} is available across {SITE.region}, including{' '}
-            <Link href="/service-areas/seattle" style={{ color: '#8f7300', fontWeight: 700 }}>Seattle</Link>,{' '}
+            <Link href="/service-areas/newark" style={{ color: '#8f7300', fontWeight: 700 }}>Newark</Link>,{' '}
             <Link href="/service-areas/bellevue" style={{ color: '#8f7300', fontWeight: 700 }}>Bellevue</Link>,{' '}
-            <Link href="/service-areas/tacoma" style={{ color: '#8f7300', fontWeight: 700 }}>Tacoma</Link> and{' '}
+            <Link href="/service-areas/edison" style={{ color: '#8f7300', fontWeight: 700 }}>Edison</Link> and{' '}
             <Link href="/service-areas/renton" style={{ color: '#8f7300', fontWeight: 700 }}>Renton</Link>.
             See the full <Link href="/service-areas" style={{ color: '#8f7300', fontWeight: 700 }}>service area</Link>.
           </p>

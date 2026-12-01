@@ -29,7 +29,7 @@ export function StickyBar() {
       padding: '10px 14px calc(10px + env(safe-area-inset-bottom))',
       display: 'flex', gap: '10px',
     }}>
-      <a href="tel:+14252005790" className="btn-ripple" style={{
+      <a href="tel:+18388882626" className="btn-ripple" style={{
         flex: 1, textAlign: 'center', textDecoration: 'none',
         fontFamily: "var(--font-oswald), sans-serif", fontWeight: 700, fontSize: '0.9rem',
         letterSpacing: '0.07em', textTransform: 'uppercase',

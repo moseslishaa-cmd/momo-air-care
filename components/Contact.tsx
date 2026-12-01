@@ -85,15 +85,15 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
           form.reset();
           setService('');
         } else {
-          setErrorMsg('Something went wrong. Please call us at (425) 200-5790.');
+          setErrorMsg('Something went wrong. Please call us at (838) 888-2626.');
           setStatus('error');
         }
       } else {
-        setErrorMsg(json?.error || 'Something went wrong. Please call us at (425) 200-5790.');
+        setErrorMsg(json?.error || 'Something went wrong. Please call us at (838) 888-2626.');
         setStatus('error');
       }
     } catch {
-      setErrorMsg('Something went wrong. Please call us at (425) 200-5790.');
+      setErrorMsg('Something went wrong. Please call us at (838) 888-2626.');
       setStatus('error');
     }
   };
@@ -140,7 +140,7 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
           </div>
           <div>
             <label style={labelStyle} htmlFor={`q-phone-${page}`}>Phone *</label>
-            <input id={`q-phone-${page}`} name="phone" type="tel" required autoComplete="tel" placeholder="(425) 000-0000" style={inputStyle} />
+            <input id={`q-phone-${page}`} name="phone" type="tel" required autoComplete="tel" placeholder="(838) 000-0000" style={inputStyle} />
           </div>
         </div>
 
@@ -158,11 +158,11 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
         <div className="grid grid-cols-2 gap-4">
           <div>
             <label style={labelStyle} htmlFor={`q-city-${page}`}>City</label>
-            <input id={`q-city-${page}`} name="city" type="text" autoComplete="address-level2" placeholder="Seattle" style={inputStyle} />
+            <input id={`q-city-${page}`} name="city" type="text" autoComplete="address-level2" placeholder="Newark" style={inputStyle} />
           </div>
           <div>
             <label style={labelStyle} htmlFor={`q-zip-${page}`}>ZIP</label>
-            <input id={`q-zip-${page}`} name="zip" type="text" inputMode="numeric" autoComplete="postal-code" placeholder="98101" style={inputStyle} />
+            <input id={`q-zip-${page}`} name="zip" type="text" inputMode="numeric" autoComplete="postal-code" placeholder="07102" style={inputStyle} />
           </div>
         </div>
 

@@ -163,7 +163,7 @@ export function CityPage({ city }: { city: CityContent }) {
             <div style={{ position: 'relative', borderRadius: isMobile ? '16px' : '22px', overflow: 'hidden', boxShadow: '0 18px 48px rgba(0,0,0,0.16)' }}>
               <img
                 src={city.heroImg}
-                alt={`${city.name}, WA, the homes and streets MOMO Air Care serves`}
+                alt={`${city.name}, NJ, the homes and streets MOMO Air Care serves`}
                 style={{ width: '100%', display: 'block', height: isMobile ? '210px' : '350px', objectFit: 'cover' }}
               />
               <div aria-hidden="true" style={{
@@ -173,7 +173,7 @@ export function CityPage({ city }: { city: CityContent }) {
               <div style={{ position: 'absolute', left: isMobile ? '16px' : '26px', bottom: isMobile ? '14px' : '22px', right: isMobile ? '16px' : '26px' }}>
                 <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: '#111', borderRadius: '999px', padding: '6px 16px', marginBottom: '8px' }}>
                   <span style={{ fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.68rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: YELLOW }}>
-                    Serving {city.name}, WA
+                    Serving {city.name}, NJ
                   </span>
                 </div>
                 <p style={{ fontFamily: 'var(--font-fraunces), serif', fontWeight: 700, fontSize: isMobile ? '0.98rem' : '1.25rem', color: '#fff', margin: 0, lineHeight: 1.3, textShadow: '0 2px 12px rgba(0,0,0,0.5)' }}>

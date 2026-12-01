@@ -4,55 +4,57 @@ import { useEffect, useRef } from 'react';
 import { SparklesCore } from './SparklesCore';
 
 const CITIES = [
-  { name: 'Arlington',  lat: 48.166, lng: -122.116, dir: 'right', major: false },
-  { name: 'Marysville', lat: 48.051, lng: -122.177, dir: 'right', major: false },
-  { name: 'Everett',    lat: 47.979, lng: -122.202, dir: 'left',  major: false },
-  { name: 'Monroe',     lat: 47.855, lng: -121.972, dir: 'right', major: false },
-  { name: 'Duvall',     lat: 47.742, lng: -121.985, dir: 'right', major: false },
-  { name: 'Seattle',    lat: 47.606, lng: -122.332, dir: 'left',  major: true  },
-  { name: 'North Bend', lat: 47.492, lng: -121.787, dir: 'bottom',major: false },
-  { name: 'Tacoma',     lat: 47.252, lng: -122.444, dir: 'left',  major: false },
-  { name: 'Lacey',      lat: 47.034, lng: -122.822, dir: 'right', major: false },
-  { name: 'Olympia',    lat: 47.037, lng: -122.900, dir: 'left',  major: false },
+  { name: 'Paterson',      lat: 40.917, lng: -74.172, dir: 'right', major: false },
+  { name: 'Wayne',         lat: 40.925, lng: -74.277, dir: 'left',  major: false },
+  { name: 'Hackensack',    lat: 40.886, lng: -74.044, dir: 'right', major: false },
+  { name: 'Montclair',     lat: 40.826, lng: -74.209, dir: 'left',  major: false },
+  { name: 'Morristown',    lat: 40.797, lng: -74.482, dir: 'left',  major: false },
+  { name: 'Newark',        lat: 40.736, lng: -74.172, dir: 'right', major: true  },
+  { name: 'Hoboken',       lat: 40.744, lng: -74.032, dir: 'right', major: false },
+  { name: 'Jersey City',   lat: 40.718, lng: -74.043, dir: 'bottom',major: false },
+  { name: 'Elizabeth',     lat: 40.664, lng: -74.211, dir: 'right', major: false },
+  { name: 'Westfield',     lat: 40.659, lng: -74.347, dir: 'left',  major: false },
+  { name: 'Woodbridge',    lat: 40.558, lng: -74.285, dir: 'right', major: false },
+  { name: 'Edison',        lat: 40.519, lng: -74.412, dir: 'left',  major: false },
+  { name: 'New Brunswick', lat: 40.486, lng: -74.452, dir: 'right', major: false },
+  { name: 'Princeton',     lat: 40.357, lng: -74.667, dir: 'left',  major: false },
 ];
 
 const I5_ROUTE = [
-  [48.20, -122.10],
-  [48.17, -122.12],
-  [48.05, -122.18],
-  [47.98, -122.20],
-  [47.91, -122.24],
-  [47.82, -122.31],
-  [47.72, -122.34],
-  [47.61, -122.33],
-  [47.52, -122.30],
-  [47.47, -122.30],
-  [47.32, -122.31],
-  [47.25, -122.44],
-  [47.17, -122.51],
-  [47.10, -122.62],
-  [47.04, -122.82],
-  [47.03, -122.90],
+  [40.95, -74.17],
+  [40.89, -74.11],
+  [40.83, -74.12],
+  [40.76, -74.15],
+  [40.74, -74.17],
+  [40.69, -74.20],
+  [40.66, -74.21],
+  [40.60, -74.25],
+  [40.56, -74.29],
+  [40.52, -74.38],
+  [40.49, -74.45],
+  [40.42, -74.57],
+  [40.36, -74.67],
 ];
 
 // Service area boundary, wraps around every city marker with padding
 const SERVICE_AREA = [
-  [48.36, -122.22],   // top, N of Arlington
-  [48.22, -121.82],   // NE
-  [47.62, -121.55],   // E, right of North Bend
-  [47.38, -121.62],   // SE, below North Bend
-  [46.92, -122.55],   // S, below Tacoma
-  [46.88, -123.08],   // SW, below/west of Olympia
-  [47.42, -122.86],   // W, west of Lacey/Olympia
-  [48.02, -122.42],   // NW, west of Everett
-  [48.36, -122.22],   // close
+  [41.06, -74.35],   // N, above Wayne
+  [41.02, -74.00],   // NE, Bergen
+  [40.78, -73.96],   // E, Hudson waterfront
+  [40.62, -74.05],   // SE, Bayonne area
+  [40.46, -74.20],   // S, Raritan Bay side
+  [40.28, -74.58],   // S, below Princeton
+  [40.33, -74.78],   // SW, west of Princeton
+  [40.62, -74.62],   // W, Somerset hills
+  [40.85, -74.60],   // NW, Morris County
+  [41.06, -74.35],   // close
 ];
 
 const CITY_CHIPS = [
-  'Seattle','Bellevue','Renton','Tacoma','Kent','Everett',
-  'Lynnwood','Redmond','Issaquah','Kirkland','Bothell','Sammamish',
-  'Federal Way','Auburn','Puyallup','Marysville','Arlington','Monroe',
-  'Duvall','North Bend','Olympia','Lacey','Tumwater','DuPont',
+  'Newark','Jersey City','Hoboken','Paterson','Clifton','Hackensack',
+  'Wayne','Montclair','Elizabeth','Union','Edison','Woodbridge',
+  'New Brunswick','Morristown','Princeton','Westfield','Bloomfield',
+  'Nutley','Livingston','Summit','Cranford','Piscataway','Parsippany','Rahway',
 ];
 
 const HIGHLIGHT_ICONS = {
@@ -133,8 +135,8 @@ function LeafletMap() {
       || ('ontouchstart' in window && navigator.maxTouchPoints > 0);
 
     const map = L.map(containerRef.current, {
-      center: [47.62, -122.45],
-      zoom: 8,
+      center: [40.68, -74.35],
+      zoom: 9,
       scrollWheelZoom: false,
       zoomControl: !isTouch,
       dragging: !isTouch,
@@ -266,10 +268,10 @@ export function ServiceArea() {
             Our Service Area
           </h2>
           <p style={{ fontWeight: 600, fontSize: '1.05rem', color: '#333', margin: '0 0 12px' }}>
-            Proudly Serving Greater Puget Sound, Washington
+            Proudly Serving North & Central New Jersey
           </p>
           <p style={{ fontSize: '0.9rem', color: '#666', maxWidth: '580px', margin: '0 auto', lineHeight: 1.8 }}>
-            From Olympia in the south to Arlington in the north, we provide professional air duct cleaning, dryer vent cleaning, duct insulation and HVAC services throughout the region.
+            From the Hudson waterfront to Princeton, we provide professional air duct cleaning, dryer vent cleaning, chimney sweeping and HVAC services throughout the region.
           </p>
         </div>
 
@@ -340,12 +342,12 @@ export function ServiceArea() {
                 <p style={{ margin: '0 0 8px', fontSize: '0.8rem', color: 'rgba(255,255,255,0.7)', lineHeight: 1.7 }}>
                   Not sure if we cover your area? Call us, we&apos;ll let you know right away.
                 </p>
-                <a href="tel:+14252005790" style={{
+                <a href="tel:+18388882626" style={{
                   fontFamily: "var(--font-oswald), sans-serif", fontWeight: 700,
                   fontSize: '0.9rem', letterSpacing: '0.1em', textTransform: 'uppercase',
                   color: '#FFD400', textDecoration: 'none',
                 }}>
-                  (425) 200-5790 →
+                  (838) 888-2626 →
                 </a>
               </div>
             </div>

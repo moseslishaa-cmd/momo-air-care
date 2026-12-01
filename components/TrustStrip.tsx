@@ -8,7 +8,7 @@ const YELLOW = '#FFD400';
 const ITEMS = [
   {
     title: 'Thousands of Happy Customers',
-    sub: 'Across the Greater Seattle area',
+    sub: 'Across North & Central New Jersey',
     icon: (<><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></>),
   },
   {
@@ -40,7 +40,7 @@ export function TrustStrip() {
           <div style={{ textAlign: 'center', marginBottom: isMobile ? '22px' : '26px' }}>
             <div style={{ color: '#EFB000', fontSize: '1.5rem', letterSpacing: '5px' }}>★★★★★</div>
             <div style={{ fontFamily: "var(--font-fraunces), serif", fontWeight: 700, fontSize: isMobile ? '1.1rem' : '1.3rem', color: '#111', marginTop: '4px' }}>
-              Trusted by homeowners all over Puget Sound
+              Trusted by homeowners all over New Jersey
             </div>
           </div>
         </Reveal>

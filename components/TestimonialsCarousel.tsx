@@ -8,27 +8,27 @@ const YELLOW = '#FFD400';
 
 const REVIEWS = [
   {
-    name: 'Sarah M.', city: 'Redmond, WA',
+    name: 'Sarah M.', city: 'Montclair, NJ',
     text: "I couldn't believe how much dust was built up in our ducts. After MOMO came through, the air in our home felt completely different, lighter, cleaner, and my allergies haven't bothered me since. The techs wore shoe covers, laid down mats, and showed me before-and-after photos of every line. Highly recommend.",
   },
   {
-    name: 'James R.', city: 'Bellevue, WA',
+    name: 'James R.', city: 'Hoboken, NJ',
     text: "They found a serious lint blockage in our dryer vent that we had no idea about. The tech explained everything clearly, showed me the camera footage, and had it cleared in under an hour. Professional, fast, and reasonably priced. Our dryer finishes a load in one cycle again. Will call again.",
   },
   {
-    name: 'Linda K.', city: 'Kirkland, WA',
+    name: 'Linda K.', city: 'Westfield, NJ',
     text: "Our HVAC had been running constantly and our energy bills were through the roof. MOMO cleaned the full duct system and the furnace blower, and within two weeks our bill dropped noticeably. The house even smells different, fresher. Wish we had called sooner.",
   },
   {
-    name: 'Daniel T.', city: 'Sammamish, WA',
+    name: 'Daniel T.', city: 'Edison, NJ',
     text: "Punctual, professional, and thorough. The technician walked me through the entire process, answered every question, and left the house spotless. You can hear the difference in the airflow, the system is quieter and stronger. Six months later it still feels like a new house.",
   },
   {
-    name: 'Maria G.', city: 'Renton, WA',
+    name: 'Maria G.', city: 'Clifton, NJ',
     text: "We just bought an older home and the crawl space was a disaster, old insulation, debris everywhere. MOMO removed everything, cleaned it out, and installed fresh insulation in one day. The musty smell upstairs is completely gone. Worth every penny.",
   },
   {
-    name: 'Kevin H.', city: 'Tacoma, WA',
+    name: 'Kevin H.', city: 'Morristown, NJ',
     text: "Booked the $69 dryer vent special expecting an upsell ambush, got the opposite. Honest crew, did exactly what was promised, showed me the pile of lint they pulled out, and were gone in 45 minutes. This is how you earn a customer for life.",
   },
 ];
