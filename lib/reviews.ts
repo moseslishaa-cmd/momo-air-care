@@ -6,7 +6,7 @@
 // them here verbatim. While this list is empty the section renders nothing.
 //
 // service: one of the booking-tile labels, e.g. 'Air Duct Cleaning',
-// 'Dryer Vent Cleaning', 'Chimney Sweep or Repair', 'HVAC Repair & Inspection'.
+// 'Dryer Vent Cleaning', 'HVAC Repair & Inspection'.
 
 export type Review = {
   name: string;      // reviewer display name, e.g. "Sarah M."

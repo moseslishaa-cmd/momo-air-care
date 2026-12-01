@@ -18,6 +18,7 @@ const nextConfig = {
       { source: '/service-areas/auburn', destination: '/service-areas', permanent: true },
       { source: '/service-areas/puyallup', destination: '/service-areas', permanent: true },
       { source: '/service-areas/olympia', destination: '/service-areas', permanent: true },
+      { source: '/chimney-cleaning', destination: '/', permanent: true },
       { source: '/guides/heat-pump-rebates-seattle', destination: '/guides/heat-pump-rebates-new-jersey', permanent: true },
       { source: '/guides/heat-pump-vs-gas-furnace-seattle', destination: '/guides/heat-pump-vs-gas-furnace-new-jersey', permanent: true },
     ];

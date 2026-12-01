@@ -27,11 +27,11 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: 'Air Duct, Dryer Vent & Chimney Cleaning in New Jersey | MOMO Air Care',
+    default: 'Air Duct & Dryer Vent Cleaning in New Jersey | MOMO Air Care',
     template: '%s | MOMO Air Care',
   },
   description:
-    'Professional air duct cleaning, dryer vent cleaning, chimney sweeping, furnace & blower cleaning, and HVAC services across North & Central New Jersey. Call (838) 888-2626 for a free quote.',
+    'Professional air duct cleaning, dryer vent cleaning, furnace & blower cleaning, and HVAC services across North & Central New Jersey. Call (838) 888-2626 for a free quote.',
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',

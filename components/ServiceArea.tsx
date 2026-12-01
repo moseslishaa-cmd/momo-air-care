@@ -83,7 +83,7 @@ const HIGHLIGHT_ICONS = {
 const HIGHLIGHTS = [
   { icon: 'home',  label: 'Residential & Commercial' },
   { icon: 'bolt',  label: 'Same-Day Appointments Available' },
-  { icon: 'map',   label: 'Full I-5 Corridor Coverage' },
+  { icon: 'map',   label: 'Full North & Central NJ Coverage' },
   { icon: 'phone', label: 'Free Phone Consultations' },
 ];
 
@@ -271,7 +271,7 @@ export function ServiceArea() {
             Proudly Serving North & Central New Jersey
           </p>
           <p style={{ fontSize: '0.9rem', color: '#666', maxWidth: '580px', margin: '0 auto', lineHeight: 1.8 }}>
-            From the Hudson waterfront to Princeton, we provide professional air duct cleaning, dryer vent cleaning, chimney sweeping and HVAC services throughout the region.
+            From the Hudson waterfront to Princeton, we provide professional air duct cleaning, dryer vent cleaning and HVAC services throughout the region.
           </p>
         </div>
 

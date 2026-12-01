@@ -13,7 +13,6 @@ const SERVICE_LINKS = [
   { label: 'Dryer Vent Cleaning', href: '/dryer-vent-cleaning' },
   { label: 'Furnace Cleaning', href: '/furnace-cleaning' },
   { label: 'Crawl Space Services', href: '/crawl-space-services' },
-  { label: 'Chimney Cleaning', href: '/chimney-cleaning' },
   { label: 'HVAC Repair & Inspection', href: '/hvac-repair-inspection' },
   { label: 'Furnace Repair', href: '/furnace-repair' },
   { label: 'Furnace Installation', href: '/furnace-installation' },

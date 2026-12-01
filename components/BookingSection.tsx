@@ -10,7 +10,6 @@ import { submitLead } from '@/lib/submitLead';
 const SERVICES = [
   { label: 'Air Duct Cleaning', img: '/service-airduct.jpg' },
   { label: 'Dryer Vent Cleaning', img: '/service-dryer.jpg' },
-  { label: 'Chimney Sweep or Repair', img: '/chimney-service.jpg' },
   { label: 'HVAC Repair & Inspection', img: '/service-furnace.jpg' },
 ];
 

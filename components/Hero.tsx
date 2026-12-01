@@ -117,7 +117,7 @@ export function Hero() {
               fontFamily: 'var(--font-inter), sans-serif', fontSize: isMobile ? '0.85rem' : '0.92rem',
               color: '#111', lineHeight: 1.7, maxWidth: '470px', margin: '0 0 10px', fontWeight: 700,
             }}>
-              Air Ducts • HVAC • Furnaces • Dryer Vents • Chimneys • Repairs • Installations
+              Air Ducts • HVAC • Furnaces • Dryer Vents • Repairs • Installations
             </p>
             <p style={{
               fontFamily: 'var(--font-inter), sans-serif', fontSize: isMobile ? '0.97rem' : '1.05rem',

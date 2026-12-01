@@ -26,19 +26,19 @@ export const CITIES_CONTENT: CityContent[] = [
     spotlight: {
       title: "Built for Multi-Family Newark",
       body: "Two- and three-family houses are Newark's backbone, and their systems are shared in ways single-family homes never deal with. One basement, several furnaces, stacked dryer vents, one roofline. We plan visits around that reality, so every unit gets cleaned, inspected, and documented without three separate service calls.",
-      points: ["One visit covers every unit in the building", "Per-system pricing that owners can plan around", "Shared flues inspected from basement to cap"],
+      points: ["One visit covers every unit in the building", "Per-system pricing that owners can plan around", "Stacked dryer vents cleared from basement to exit"],
     },
     metaTitle: "Air Duct & Dryer Vent Cleaning in Newark, NJ",
     metaDescription:
-      "Air duct, dryer vent, and chimney cleaning for Newark's two- and three-family homes. Furnace and AC service too. Call MOMO Air Care at (838) 888-2626.",
+      "Air duct, dryer vent, and furnace cleaning for Newark's two- and three-family homes. AC service too. Call MOMO Air Care at (838) 888-2626.",
     intro:
-      "Newark homes work hard. In the Ironbound, two- and three-family houses share basements, flues, and decades of history. Forest Hill colonials and the 1920s homes of Weequahic still run on boilers and furnaces that predate most of us. MOMO Air Care cleans air ducts, dryer vents, and chimneys across the city, and we service furnaces, heat pumps, and AC systems built for New Jersey's humid summers and snowy winters. Whether you own one unit or three, we treat the whole system, from the basement mechanicals to the rooftop termination. Call (838) 888-2626 to schedule.",
+      "Newark homes work hard. In the Ironbound, two- and three-family houses share walls, basements, and decades of history. Forest Hill colonials and the 1920s homes of Weequahic still run on boilers and furnaces that predate most of us. MOMO Air Care cleans air ducts and dryer vents across the city, and we service furnaces, heat pumps, and AC systems built for New Jersey's humid summers and snowy winters. Whether you own one unit or three, we treat the whole system, from the basement mechanicals to the rooftop termination. Call (838) 888-2626 to schedule.",
     localNote:
-      "Many Newark multi-families send one shared chimney flue past two or three gas appliances. After a long heating season, a sweep and inspection before fall keeps carbon monoxide risks low and keeps every unit heating safely.",
+      "Many Newark multi-families keep every unit's furnace in one shared basement, with dryer vents stacked toward the same wall. A fall service that covers each system in a single visit keeps every unit heating safely and gives owners one clear record instead of three.",
     neighborhoods: ["Ironbound", "Forest Hill", "Weequahic", "Vailsburg", "Roseville", "University Heights", "Lincoln Park"],
     faqs: [
       { q: "Do you clean ducts in two- and three-family homes?", a: "Yes. We schedule all units in one visit when possible, work with tenants directly if you prefer, and quote per system so owners know costs up front." },
-      { q: "My Newark home has an old chimney that vents the furnace. Should it be swept?", a: "Yes. Gas and oil appliances shed residue and masonry debris into older flues. We sweep, inspect, and flag liner issues before they block venting, which matters most heading into heating season." },
+      { q: "Our furnace sits in a basement shared by all three units. How does service work?", a: "We service each system separately and label what belongs to which unit. Owners get one documented visit covering every furnace, and tenants only need to be present if access runs through their unit." },
       { q: "How fast can you get to Newark?", a: "We serve Newark year-round and can usually offer a same-week appointment. Mornings book fastest in fall and early winter, so call a few days ahead when you can." },
     ],
   },
@@ -49,21 +49,21 @@ export const CITIES_CONTENT: CityContent[] = [
     heroImg: '/city-jersey-city.jpg',
     variant: "yellow-band",
     spotlight: {
-      title: "Brownstone Flues, Done Right",
-      body: "Jersey City's brownstone blocks were built around coal and wood heat, and many flues still carry gas appliances today, lined or not. We inspect with a camera before anything is lit or vented, because what matters in a 140-year-old chimney is what you cannot see from the hearth.",
-      points: ["Camera inspection before any fireplace is used", "Honest answers on lining and draft issues", "Written scope before any repair work starts"],
+      title: "In-Unit Systems, Done Right",
+      body: "Much of Jersey City lives in towers where the equipment that matters sits inside the unit: heat pumps, fan coils, in-unit ducts, and dryer runs that stretch to a distant wall. We service all of it, coordinate access with building management, and arrive with the paperwork front desks ask for before anyone opens a mechanical closet.",
+      points: ["In-unit ducts and dryer vents cleaned without disturbing neighbors", "Heat pump and fan coil service for condo and co-op units", "Building paperwork and access windows handled before arrival"],
     },
     metaTitle: "Air Duct & Dryer Vent Cleaning in Jersey City, NJ",
     metaDescription:
-      "Duct, dryer vent, and chimney service for Jersey City brownstones, rowhouses, and high-rises. MOMO Air Care, (838) 888-2626. Same-week visits available.",
+      "Duct and dryer vent service for Jersey City brownstones, rowhouses, and high-rises. MOMO Air Care, (838) 888-2626. Same-week visits available.",
     intro:
-      "Jersey City runs on contrast. Brownstones in Paulus Hook and Van Vorst Park keep their original flues, while glass towers along the Newport waterfront move air through long shared duct runs. Up in the Heights, frame rowhouses mix radiator heat with window units and, increasingly, mini-splits. MOMO Air Care works across all of it: air duct and dryer vent cleaning, chimney sweeping, furnace and AC repair, and heat pump installation. We know the difference between an 1880s flue and a 2020s vent stack, and we service both. Call (838) 888-2626.",
+      "Jersey City runs on contrast. Brownstones in Paulus Hook and Van Vorst Park keep their original radiators, while glass towers along the Newport waterfront move air through long shared duct runs. Up in the Heights, frame rowhouses mix radiator heat with window units and, increasingly, mini-splits. MOMO Air Care works across all of it: air duct and dryer vent cleaning, furnace and AC repair, and heat pump installation. We know the difference between an 1880s rowhouse and a 2020s vent stack, and we service both. Call (838) 888-2626.",
     localNote:
-      "In downtown brownstones, a fireplace that sat unused for decades is not automatically safe to light. A sweep and camera inspection first tells you whether the flue is lined, clear, and ready for winter.",
+      "In downtown brownstones, ducts and dryer vents were threaded through brick and plaster long after the houses went up. Those retrofit runs bend through tight spaces, collect dust and lint quickly, and deserve a cleaning that respects the old walls around them.",
     neighborhoods: ["Paulus Hook", "Van Vorst Park", "Hamilton Park", "The Heights", "Journal Square", "Bergen-Lafayette", "Greenville", "Newport"],
     faqs: [
       { q: "Do you work in condo and co-op buildings?", a: "Yes. We handle in-unit duct and dryer vent cleaning regularly and can provide the insurance certificates most Jersey City building managers require before work begins." },
-      { q: "Can you make an old brownstone fireplace usable again?", a: "Often, yes. We start with a sweep and inspection to assess the liner and draft. If relining or repairs are needed, you get a clear written scope before any work." },
+      { q: "Can you add real cooling to a brownstone without ducts?", a: "Often, yes. Heat pumps and mini-splits cool these homes well without major construction. We plan line routes to protect plaster and trim, and you get a clear written scope before any work." },
       { q: "Is duct cleaning worth it in a newer high-rise unit?", a: "Usually after renovations, a previous owner with pets, or visible dust at registers. We inspect first and tell you honestly whether cleaning will help your unit." },
     ],
   },
@@ -80,9 +80,9 @@ export const CITIES_CONTENT: CityContent[] = [
     },
     metaTitle: "Dryer Vent & Air Duct Cleaning in Hoboken, NJ",
     metaDescription:
-      "Dryer vent and air duct cleaning for Hoboken rowhouses, walk-ups, and condos. Chimney and HVAC service too. MOMO Air Care, (838) 888-2626.",
+      "Dryer vent and air duct cleaning for Hoboken rowhouses, walk-ups, and condos. Furnace and AC service too. MOMO Air Care, (838) 888-2626.",
     intro:
-      "Hoboken packs a lot of laundry into one square mile. Most of the city's rowhouses and walk-ups were never designed for in-unit washers and dryers, so vents travel long, twisting paths to reach a wall or roof. That makes lint buildup a real fire concern here, not a sales pitch. MOMO Air Care cleans dryer vents and air ducts throughout Hoboken, sweeps chimneys in the city's older buildings, and services furnaces, AC, and heat pumps. From uptown brownstones to new buildings near the waterfront, we work with your super, your HOA, and your schedule. Call (838) 888-2626.",
+      "Hoboken packs a lot of laundry into one square mile. Most of the city's rowhouses and walk-ups were never designed for in-unit washers and dryers, so vents travel long, twisting paths to reach a wall or roof. That makes lint buildup a real fire concern here, not a sales pitch. MOMO Air Care cleans dryer vents and air ducts throughout Hoboken and services furnaces, AC, and heat pumps. From uptown brownstones to new buildings near the waterfront, we work with your super, your HOA, and your schedule. Call (838) 888-2626.",
     localNote:
       "A dryer on the third floor of a Hoboken walk-up can push air through thirty feet of duct with multiple elbows. Runs like that clog faster and deserve a yearly cleaning, not an occasional one.",
     neighborhoods: ["Uptown", "Midtown", "Downtown Hoboken", "The Waterfront", "Southwest Hoboken", "Castle Point"],
@@ -105,9 +105,9 @@ export const CITIES_CONTENT: CityContent[] = [
     },
     metaTitle: "Air Duct & Dryer Vent Cleaning in Paterson, NJ",
     metaDescription:
-      "Furnace, duct, dryer vent, and chimney service for Paterson's two-family homes and colonials. MOMO Air Care, (838) 888-2626. Same-week scheduling.",
+      "Furnace, duct, and dryer vent service for Paterson's two-family homes and colonials. MOMO Air Care, (838) 888-2626. Same-week scheduling.",
     intro:
-      "Paterson built its name on the Great Falls and the mills they powered, and the city's homes carry that same working character. Frame two-family houses in the Eastside and South Paterson, solid colonials in Hillcrest, and apartments near downtown all depend on heating systems that run hard from November through March. MOMO Air Care repairs and replaces furnaces, cleans air ducts and dryer vents, sweeps chimneys, and services AC for the humid months. If your heat is aging, we give you a straight answer about repairing versus replacing, with numbers you can compare. Call (838) 888-2626.",
+      "Paterson built its name on the Great Falls and the mills they powered, and the city's homes carry that same working character. Frame two-family houses in the Eastside and South Paterson, solid colonials in Hillcrest, and apartments near downtown all depend on heating systems that run hard from November through March. MOMO Air Care repairs and replaces furnaces, cleans air ducts and dryer vents, and services AC for the humid months. If your heat is aging, we give you a straight answer about repairing versus replacing, with numbers you can compare. Call (838) 888-2626.",
     localNote:
       "Paterson sits along the Passaic River, and many basements here hold moisture well into spring. Damp basements are hard on furnaces and ductwork, so we check for corrosion and rust whenever we service a system below grade.",
     neighborhoods: ["Eastside", "South Paterson", "Hillcrest", "Lakeview", "Riverside", "Great Falls Historic District", "Sandy Hill"],
@@ -130,9 +130,9 @@ export const CITIES_CONTENT: CityContent[] = [
     },
     metaTitle: "Air Duct & Dryer Vent Cleaning in Clifton, NJ",
     metaDescription:
-      "Air duct, dryer vent, and chimney cleaning for Clifton homes, from Athenia to Botany Village. Call MOMO Air Care at (838) 888-2626 to schedule.",
+      "Air duct, dryer vent, and furnace cleaning for Clifton homes, from Athenia to Botany Village. Call MOMO Air Care at (838) 888-2626 to schedule.",
     intro:
-      "Clifton packs a lot of housing history into its neighborhoods. Post-war capes and split-levels fill Richfield and Allwood, older two-family homes line the streets around Botany Village and Lakeview, and newer townhomes have grown up along the Route 3 corridor. MOMO Air Care serves all of them with air duct cleaning, dryer vent cleaning, chimney sweeping, and furnace service. Many Clifton homes have been heating and cooling families for sixty or seventy years, and the ductwork shows it. We clean out decades of dust, check the system honestly, and tell you exactly what we found. Call (838) 888-2626 to set up a visit.",
+      "Clifton packs a lot of housing history into its neighborhoods. Post-war capes and split-levels fill Richfield and Allwood, older two-family homes line the streets around Botany Village and Lakeview, and newer townhomes have grown up along the Route 3 corridor. MOMO Air Care serves all of them with air duct cleaning, dryer vent cleaning, and furnace service. Many Clifton homes have been heating and cooling families for sixty or seventy years, and the ductwork shows it. We clean out decades of dust, check the system honestly, and tell you exactly what we found. Call (838) 888-2626 to set up a visit.",
     localNote:
       "Clifton capes often vent their dryers through long runs to a side wall, and lint builds fast in the elbows. Spring pollen plus a humid New Jersey summer means filters and coils work overtime here.",
     neighborhoods: ["Athenia", "Allwood", "Botany Village", "Lakeview", "Richfield", "Delawanna", "Montclair Heights"],
@@ -157,7 +157,7 @@ export const CITIES_CONTENT: CityContent[] = [
     metaDescription:
       "Duct, dryer vent, and HVAC cleaning for Hackensack houses, condos, and apartments. Call MOMO Air Care at (838) 888-2626 for same-week scheduling.",
     intro:
-      "Hackensack is the seat of Bergen County, and its housing is as varied as any town in North Jersey. High-rises line Prospect Avenue, new apartment buildings keep rising near Main Street, and quiet blocks in Fairmount still hold older colonials and two-family homes. MOMO Air Care works across all of it: air duct cleaning, dryer vent cleaning, chimney sweeping, and HVAC inspection and repair. We handle single condo units, coordinate with building managers on shared vent lines, and give older houses the deep duct cleaning they usually have never had. Call (838) 888-2626 and tell us what kind of building you are in.",
+      "Hackensack is the seat of Bergen County, and its housing is as varied as any town in North Jersey. High-rises line Prospect Avenue, new apartment buildings keep rising near Main Street, and quiet blocks in Fairmount still hold older colonials and two-family homes. MOMO Air Care works across all of it: air duct cleaning, dryer vent cleaning, and HVAC inspection and repair. We handle single condo units, coordinate with building managers on shared vent lines, and give older houses the deep duct cleaning they usually have never had. Call (838) 888-2626 and tell us what kind of building you are in.",
     localNote:
       "Apartment and condo dryer vents in Hackensack often run long distances to reach an outside wall, and a clogged line in a multi-story building is a real fire concern. We clean them unit by unit.",
     neighborhoods: ["Fairmount", "Prospect Avenue", "Main Street", "Anderson Street", "Summit Avenue", "Essex Street"],
@@ -195,25 +195,25 @@ export const CITIES_CONTENT: CityContent[] = [
   {
     slug: "montclair",
     name: "Montclair",
-    blurb: "Victorians, radiators, and century-old chimneys",
+    blurb: "Victorians, radiators, and modern mini-splits",
     heroImg: '/city-montclair.jpg',
     variant: "bordered",
     spotlight: {
-      title: "Care for Century-Old Chimneys",
-      body: "A Montclair fireplace is often original to the house, with masonry that has seen a hundred winters. We sweep the flue, inspect the liner and crown, and explain the findings in plain language. If the chimney needs more than a sweep, you will know why before any work begins.",
-      points: ["Annual sweeps timed before fireplace season", "Flue, liner, and crown inspected on every visit", "Plain-language findings before any repair is proposed"],
+      title: "Steam Heat, Modern Cooling",
+      body: "Montclair never gave up its radiators, and it should not have to. We add what these homes are missing: mini-splits for the humid months, heat pump coverage for the shoulder seasons, and dryer vent service for the one duct every radiator house still has. The radiators stay. The window units can finally go.",
+      points: ["Mini-splits sized for tall ceilings and generous rooms", "Radiator heat kept as part of the plan, not ripped out", "Window units retired, sills and views opened back up"],
     },
     metaTitle: "Air Duct & Dryer Vent Cleaning in Montclair, NJ",
     metaDescription:
-      "Chimney sweeping, duct and dryer vent cleaning for Montclair's older homes. Call MOMO Air Care at (838) 888-2626 to book a same-week visit.",
+      "Duct and dryer vent cleaning plus mini-split installation for Montclair's older homes. Call MOMO Air Care at (838) 888-2626 to book a same-week visit.",
     intro:
-      "Montclair's housing stock reads like a century of American architecture. Victorians and grand colonials climb the hill toward the Estate Section, pre-war homes surround Watchung Plaza and Walnut Street, and apartments cluster near Montclair Center. Many of these houses still heat with steam or hot-water radiators, cool with window units or newer mini-splits, and burn wood in fireplaces older than anyone living there. MOMO Air Care sweeps chimneys, cleans dryer vents and ducts, and installs and services heat pumps and mini-splits built for homes that never had ductwork. Call (838) 888-2626 and we will talk through what your house actually needs.",
+      "Montclair's housing stock reads like a century of American architecture. Victorians and grand colonials climb the hill toward the Estate Section, pre-war homes surround Watchung Plaza and Walnut Street, and apartments cluster near Montclair Center. Many of these houses still heat with steam or hot-water radiators and cool with window units or newer mini-splits. MOMO Air Care cleans dryer vents and ducts and installs and services heat pumps and mini-splits built for homes that never had ductwork. Call (838) 888-2626 and we will talk through what your house actually needs.",
     localNote:
-      "Many Montclair chimneys date to the early 1900s, and original flues were not built for today's standards. An annual sweep and inspection before fireplace season is the single best habit for these homes.",
+      "Many Montclair homes still heat beautifully with steam or hot-water radiators, but July asks a different question. Mini-splits add quiet, efficient cooling without ductwork, and careful line routing protects the plaster, trim, and proportions that make these houses special.",
     neighborhoods: ["Upper Montclair", "Montclair Center", "Watchung Plaza", "Walnut Street", "South End", "Estate Section"],
     faqs: [
-      { q: "Our Montclair Victorian has its original chimney. How often should it be swept?", a: "Once a year if you burn wood, and before the first fire of the season. Older unlined flues deserve a careful look even in years with light use." },
-      { q: "We have steam radiators and no ducts. Can you still help?", a: "Yes. Radiator homes still have dryer vents and chimneys to clean, and we install heat pumps and mini-splits that add cooling without tearing the house apart." },
+      { q: "Our Montclair Victorian heats with steam radiators. Can you add central cooling?", a: "Yes, without ducts. Mini-splits cool room by room and help in the shoulder seasons too. We size the system to the actual house and plan every line route before any drilling starts." },
+      { q: "We have steam radiators and no ducts. Can you still help?", a: "Yes. Radiator homes still have dryer vents to clean, and we install heat pumps and mini-splits that add cooling without tearing the house apart." },
       { q: "Do you clean dryer vents when the dryer sits in the basement?", a: "We do. Basement dryers often push air through long, winding runs to reach daylight, and those lines clog quietly. We clean the full run and verify airflow at the exit." },
     ],
   },
@@ -226,19 +226,19 @@ export const CITIES_CONTENT: CityContent[] = [
     spotlight: {
       title: "Built Before Ductwork Was Common",
       body: "Much of Elizabeth went up before forced-air heat existed, so ducts, dryer vents, and AC lines were threaded into these buildings long after they were built. Those retrofits bend around brick and plaster in ways new construction never does. We clean them carefully, because shortcuts in an old house cause real damage.",
-      points: ["Gentle cleaning methods for plaster walls and old masonry", "Experience with retrofit duct runs in pre-war buildings", "Honest advice on aging flues, liners, and boiler venting"],
+      points: ["Gentle cleaning methods for plaster walls and old masonry", "Experience with retrofit duct runs in pre-war buildings", "Honest advice on aging boilers, radiators, and retrofit AC"],
     },
     metaTitle: "Air Duct & Dryer Vent Cleaning in Elizabeth, NJ",
     metaDescription:
-      "Duct, dryer vent, and chimney cleaning for Elizabeth's two-family and pre-war homes. Call MOMO Air Care at (838) 888-2626 to book same-week service.",
+      "Duct and dryer vent cleaning for Elizabeth's two-family and pre-war homes. Call MOMO Air Care at (838) 888-2626 to book same-week service.",
     intro:
-      "Elizabeth is one of New Jersey's oldest and densest cities, and its housing shows it: two- and three-family homes in Peterstown and Elizabethport, pre-war apartment buildings along the Midtown corridor, and tidy colonials in Elmora Hills. Many of these buildings still heat with boilers and radiators while window units and newer ductwork handle summer. Add constant traffic from the port and the Turnpike, and filters, ducts, and dryer vents fill up faster here than in quieter towns. MOMO Air Care cleans and services all of it, with crews who are comfortable working in tight basements, shared utility rooms, and older masonry chimneys. Call (838) 888-2626.",
+      "Elizabeth is one of New Jersey's oldest and densest cities, and its housing shows it: two- and three-family homes in Peterstown and Elizabethport, pre-war apartment buildings along the Midtown corridor, and tidy colonials in Elmora Hills. Many of these buildings still heat with boilers and radiators while window units and newer ductwork handle summer. Add constant traffic from the port and the Turnpike, and filters, ducts, and dryer vents fill up faster here than in quieter towns. MOMO Air Care cleans and services all of it, with crews who are comfortable working in tight basements, shared utility rooms, and pre-war mechanical spaces. Call (838) 888-2626.",
     localNote:
       "Many Elizabeth two-family homes run two dryers into vents that were added decades after the house was built. Long, kinked runs through old brick trap lint quickly, so we recommend a cleaning before the heavy winter laundry season.",
     neighborhoods: ["Elmora Hills", "Peterstown", "Elizabethport", "North Elizabeth", "Bayway", "Westminster", "Midtown"],
     faqs: [
       { q: "Can you service a multi-family building in Elizabeth where I only own one unit?", a: "Yes. We regularly work in two- and three-family homes. We only need access to your unit, your dryer run, and the shared basement or utility area if your equipment sits there." },
-      { q: "My house in Peterstown has an original brick chimney. Is sweeping enough?", a: "Sweeping is the first step. On older unlined or deteriorating flues we also do a visual inspection and tell you plainly whether a liner or repair is worth discussing." },
+      { q: "Our pre-war house got central air added decades after it was built. Does that need special care?", a: "Retrofit systems do benefit from regular checks. Ducts added to old houses take tight turns that collect dust, and aging air handlers work harder than they should. We clean and inspect both." },
       { q: "Does living near the port and airport really affect indoor air?", a: "It adds fine dust and soot that settles in ductwork over time. Regular duct cleaning and a good filter schedule make a noticeable difference in homes near Bayway and Elizabethport." },
     ],
   },
@@ -250,14 +250,14 @@ export const CITIES_CONTENT: CityContent[] = [
     variant: "yellow-band",
     spotlight: {
       title: "The Fifty-Year Furnace Question",
-      body: "Union's housing stock was mostly built in one great push after the war, which means thousands of furnaces, ducts, and chimneys are aging on roughly the same schedule. A blower cleaning and inspection now often buys years of reliable heat, and tells you honestly when replacement is the smarter spend.",
-      points: ["Furnace and blower cleaning tuned to post-war systems", "Straight answers on repair versus replacement, no pressure", "Duct and chimney checks done in the same visit"],
+      body: "Union's housing stock was mostly built in one great push after the war, which means thousands of furnaces, ducts, and dryer vents are aging on roughly the same schedule. A blower cleaning and inspection now often buys years of reliable heat, and tells you honestly when replacement is the smarter spend.",
+      points: ["Furnace and blower cleaning tuned to post-war systems", "Straight answers on repair versus replacement, no pressure", "Duct and dryer vent checks done in the same visit"],
     },
-    metaTitle: "Duct, Dryer Vent & Chimney Cleaning in Union, NJ",
+    metaTitle: "Duct & Dryer Vent Cleaning in Union, NJ",
     metaDescription:
-      "MOMO Air Care cleans ducts, dryer vents, and chimneys across Union Township, from Battle Hill to Vauxhall. Call (838) 888-2626 for same-week scheduling.",
+      "MOMO Air Care cleans ducts and dryer vents across Union Township, from Battle Hill to Vauxhall. Call (838) 888-2626 for same-week scheduling.",
     intro:
-      "Union Township grew fast after World War II, and you can read that history on almost every block: cape cods in Battle Hill, split-levels near Putnam Manor, and solid colonials around Connecticut Farms, where the town's story goes back to the Revolution. Most of these houses are on their second or third furnace, and many still use the original duct layout from the 1950s. MOMO Air Care helps Union homeowners get more from those systems with thorough duct cleaning, dryer vent service, chimney sweeping, and honest furnace and AC work. One call to (838) 888-2626 covers all of it.",
+      "Union Township grew fast after World War II, and you can read that history on almost every block: cape cods in Battle Hill, split-levels near Putnam Manor, and solid colonials around Connecticut Farms, where the town's story goes back to the Revolution. Most of these houses are on their second or third furnace, and many still use the original duct layout from the 1950s. MOMO Air Care helps Union homeowners get more from those systems with thorough duct cleaning, dryer vent service, and honest furnace and AC work. One call to (838) 888-2626 covers all of it.",
     localNote:
       "In a classic Union cape, the laundry sits in the basement and the dryer vent travels a long run to daylight. Those long runs clog faster than short ones, and they are the single most common fire risk we find here.",
     neighborhoods: ["Battle Hill", "Vauxhall", "Connecticut Farms", "Townley", "Putnam Manor", "Galloping Hill"],
@@ -282,7 +282,7 @@ export const CITIES_CONTENT: CityContent[] = [
     metaDescription:
       "Duct, dryer vent, and HVAC service for Edison homes, from Clara Barton to North Edison. Call MOMO Air Care at (838) 888-2626 to schedule this week.",
     intro:
-      "Edison stretches from the older streets of Clara Barton and Bonhamtown to the wooded colonials of North Edison and the townhome communities that keep rising near the train lines. That range means we see everything here: 1950s ranches with original ductwork, split-levels with rooms that never cool evenly, and newer construction where builder-grade ducts still hold drywall dust. MOMO Air Care services all of it, cleaning ducts and dryer vents, sweeping chimneys, and repairing or replacing furnaces, AC systems, heat pumps, and mini-splits. Call (838) 888-2626 and tell us what kind of house you have.",
+      "Edison stretches from the older streets of Clara Barton and Bonhamtown to the wooded colonials of North Edison and the townhome communities that keep rising near the train lines. That range means we see everything here: 1950s ranches with original ductwork, split-levels with rooms that never cool evenly, and newer construction where builder-grade ducts still hold drywall dust. MOMO Air Care services all of it, cleaning ducts and dryer vents and repairing or replacing furnaces, AC systems, heat pumps, and mini-splits. Call (838) 888-2626 and tell us what kind of house you have.",
     localNote:
       "Spring hits Edison hard. Oak and maple pollen from the township's older tree-lined sections works into ductwork and filters by May, so late spring is the smartest time for a duct cleaning before the AC runs all summer.",
     neighborhoods: ["Clara Barton", "Menlo Park", "Oak Tree", "North Edison", "Bonhamtown", "Nixon"],
@@ -305,9 +305,9 @@ export const CITIES_CONTENT: CityContent[] = [
     },
     metaTitle: "Air Duct & Dryer Vent Cleaning in Woodbridge, NJ",
     metaDescription:
-      "Duct, dryer vent, and chimney service across Woodbridge Township, Iselin, Colonia, Fords, and Avenel included. Call MOMO Air Care at (838) 888-2626.",
+      "Duct and dryer vent service across Woodbridge Township, Iselin, Colonia, Fords, and Avenel included. Call MOMO Air Care at (838) 888-2626.",
     intro:
-      "Woodbridge is really ten towns wearing one name, and each section has its own housing character: commuter capes in Iselin near Metropark, broad colonials in Colonia, post-war homes in Fords and Avenel, and older streets around downtown Woodbridge proper. What they share is age, basements, and heating systems that work hard through New Jersey winters. MOMO Air Care covers the whole township with duct and dryer vent cleaning, chimney sweeping, furnace and AC repair, and heat pump installation. Wherever you are in Woodbridge, call (838) 888-2626 and we will know the housing on your street.",
+      "Woodbridge is really ten towns wearing one name, and each section has its own housing character: commuter capes in Iselin near Metropark, broad colonials in Colonia, post-war homes in Fords and Avenel, and older streets around downtown Woodbridge proper. What they share is age, basements, and heating systems that work hard through New Jersey winters. MOMO Air Care covers the whole township with duct and dryer vent cleaning, furnace and AC repair, and heat pump installation. Wherever you are in Woodbridge, call (838) 888-2626 and we will know the housing on your street.",
     localNote:
       "Sections near the water, Sewaren and Port Reading especially, deal with damp basements for much of the year. Moisture feeds mold in ductwork and insulation, so we check both whenever we work in a waterfront-adjacent home.",
     neighborhoods: ["Iselin", "Colonia", "Avenel", "Fords", "Sewaren", "Port Reading", "Menlo Park Terrace", "Woodbridge proper"],
@@ -330,9 +330,9 @@ export const CITIES_CONTENT: CityContent[] = [
     },
     metaTitle: "Air Duct & Dryer Vent Cleaning in New Brunswick, NJ",
     metaDescription:
-      "Air duct, dryer vent, and chimney cleaning for New Brunswick homes and rentals. Careful work and honest answers. Call MOMO Air Care at (838) 888-2626.",
+      "Air duct and dryer vent cleaning for New Brunswick homes and rentals. Careful work and honest answers. Call MOMO Air Care at (838) 888-2626.",
     intro:
-      "New Brunswick is a working city with a lot going on above and below its rooflines. Student rentals near College Avenue turn over every spring, older two and three family homes line the Fifth Ward, and new apartment buildings keep rising downtown. All of that housing breathes through ducts, dryer vents, and flues that rarely get a second look. MOMO Air Care cleans and services them properly: air ducts, dryer vents, chimneys, furnaces, and the heating and cooling equipment behind them. Whether you own one home near Buccleuch Park or a row of rentals off Easton Avenue, we show up, do careful work, and explain what we found.",
+      "New Brunswick is a working city with a lot going on above and below its rooflines. Student rentals near College Avenue turn over every spring, older two and three family homes line the Fifth Ward, and new apartment buildings keep rising downtown. All of that housing breathes through ducts, dryer vents, and filters that rarely get a second look. MOMO Air Care cleans and services them properly: air ducts, dryer vents, furnaces, and the heating and cooling equipment behind them. Whether you own one home near Buccleuch Park or a row of rentals off Easton Avenue, we show up, do careful work, and explain what we found.",
     localNote:
       "Many New Brunswick basements hold the laundry for an entire two or three family house. When one vent line serves back to back loads all week, lint builds fast, and humid Raritan Valley summers only slow drying further.",
     neighborhoods: ["Downtown New Brunswick", "College Avenue", "Hiram Market", "Fifth Ward", "Esperanza", "Feaster Park"],
@@ -345,32 +345,32 @@ export const CITIES_CONTENT: CityContent[] = [
   {
     slug: "morristown",
     name: "Morristown",
-    blurb: "Where history keeps its hearths warm",
+    blurb: "Where history keeps its homes warm",
     heroImg: '/city-morristown.jpg',
     variant: "yellow-band",
     spotlight: {
-      title: "Respect for Historic Chimneys",
-      body: "A chimney that has stood since the 1800s needs more than a quick brushing. In Morristown's older neighborhoods we take time with each flue: camera inspection, careful sweeping, and honest advice about liners and caps. The goal is simple, keep original chimneys working safely for another generation.",
-      points: ["Camera inspections before any fireplace gets the green light", "Gentle sweeping methods suited to aging masonry", "Boiler flues checked along with the fireplace"],
+      title: "Respect for Historic Homes",
+      body: "A house that has stood since the 1800s needs more than a quick once-over. In Morristown's older neighborhoods we take time with each visit: careful work around plaster and original trim, and honest advice about what is worth doing now and what can wait. The goal is simple, keep historic homes comfortable for another generation.",
+      points: ["Gentle methods suited to plaster and original trim", "Plain language findings, with photos when useful", "Radiator and boiler homes serviced with equal care"],
     },
-    metaTitle: "Chimney Sweep & Air Duct Cleaning in Morristown, NJ",
+    metaTitle: "Air Duct & Dryer Vent Cleaning in Morristown, NJ",
     metaDescription:
-      "Chimney sweeping, duct and dryer vent cleaning, and furnace service for Morristown's historic homes. Call MOMO Air Care at (838) 888-2626.",
+      "Duct and dryer vent cleaning, furnace service, and heat pump installs for Morristown's historic homes. Call MOMO Air Care at (838) 888-2626.",
     intro:
-      "Morristown wears its history well. Victorian and colonial era homes ring the Green, The Hollow climbs the blocks off Spring Street with some of the town's oldest housing, and new apartments near the train station fill with commuters. That mix means original masonry chimneys, steam and hot water radiators, and heating equipment of every age, often on the same block. MOMO Air Care serves all of it: chimney sweeping and inspection, air duct and dryer vent cleaning, furnace service, and modern heat pump installation. We treat older homes with the patience they require and leave every work area as clean as we found it.",
+      "Morristown wears its history well. Victorian and colonial era homes ring the Green, The Hollow climbs the blocks off Spring Street with some of the town's oldest housing, and new apartments near the train station fill with commuters. That mix means steam and hot water radiators, retrofit ductwork, and heating equipment of every age, often on the same block. MOMO Air Care serves all of it: air duct and dryer vent cleaning, furnace service, and modern heat pump installation. We treat older homes with the patience they require and leave every work area as clean as we found it.",
     localNote:
-      "Plenty of Morristown homes still heat with steam or hot water radiators, so the chimney vents the boiler as well as the fireplace. Both flues deserve a look before the first cold nor'easter of the season.",
+      "Plenty of Morristown homes still heat with steam or hot water radiators, and the boilers behind them run hard from the first cold nor'easter until spring. A service visit before the heating season keeps that warmth steady through the coldest nights.",
     neighborhoods: ["The Green", "The Hollow", "Speedwell Avenue", "Burnham Park", "Downtown Morristown"],
     faqs: [
-      { q: "We have not used our fireplace since we bought the house. Is it safe to light?", a: "Not until it is inspected. Older Morristown chimneys can hide cracked liners, nesting debris, or decades of creosote. We sweep and inspect first, then tell you exactly where it stands." },
-      { q: "Our house has radiators, not ducts. What services apply to us?", a: "Quite a few. Chimney sweeping, dryer vent cleaning, and boiler flue checks all apply, and we install heat pumps and mini-splits that add cooling without tearing walls open." },
-      { q: "How soon can you get to Morristown?", a: "We can usually offer same-week appointments. Mornings go quickly in fall, when fireplace season starts, so booking a few days ahead is the safest bet." },
+      { q: "We just bought an older home near the Green. Where should we start?", a: "Start with an inspection. We look over the heating equipment, the dryer vent, and any ductwork, then give you a plain list of what needs attention now and what can wait a season." },
+      { q: "Our house has radiators, not ducts. What services apply to us?", a: "Quite a few. Dryer vent cleaning and heating system service apply, and we install heat pumps and mini-splits that add cooling without tearing walls open." },
+      { q: "How soon can you get to Morristown?", a: "We can usually offer same-week appointments. Mornings go quickly in fall, when heating season starts, so booking a few days ahead is the safest bet." },
     ],
   },
   {
     slug: "princeton",
     name: "Princeton",
-    blurb: "Old trees, older chimneys, fresh air",
+    blurb: "Old trees, older houses, fresh air",
     heroImg: '/city-princeton.jpg',
     variant: "split",
     spotlight: {
@@ -380,16 +380,16 @@ export const CITIES_CONTENT: CityContent[] = [
     },
     metaTitle: "Air Duct & Dryer Vent Cleaning in Princeton, NJ",
     metaDescription:
-      "Duct cleaning, chimney care, and mini-split installation for Princeton's older homes. Honest inspections first. Call MOMO Air Care at (838) 888-2626.",
+      "Duct cleaning, dryer vent care, and mini-split installation for Princeton's older homes. Honest inspections first. Call MOMO Air Care at (838) 888-2626.",
     intro:
-      "Princeton homes are rarely simple. A stone colonial in the Western Section might carry three flues and a century of additions, while a mid-century ranch in Littlebrook runs ductwork its builder never imagined supporting central air. We work comfortably across that range. MOMO Air Care cleans air ducts and dryer vents, sweeps and inspects chimneys, services furnaces, and installs heat pumps and mini-splits in homes that never had ducts at all. We explain our findings plainly, with photos when useful, and we respect the plaster, floors, and gardens that make these houses worth caring for.",
+      "Princeton homes are rarely simple. A stone colonial in the Western Section might carry a century of additions and three generations of heating equipment, while a mid-century ranch in Littlebrook runs ductwork its builder never imagined supporting central air. We work comfortably across that range. MOMO Air Care cleans air ducts and dryer vents, services furnaces, and installs heat pumps and mini-splits in homes that never had ducts at all. We explain our findings plainly, with photos when useful, and we respect the plaster, floors, and gardens that make these houses worth caring for.",
     localNote:
       "Princeton's tree canopy is beautiful and generous with pollen. Every spring, oak and maple dust works its way into returns and filters, which is why many local families schedule duct cleaning for late spring or early summer.",
     neighborhoods: ["Witherspoon-Jackson", "Western Section", "Riverside", "Littlebrook", "Jugtown", "Palmer Square"],
     faqs: [
       { q: "Our pre-war home has radiators and window units. Are mini-splits realistic here?", a: "Yes, and they suit older Princeton homes well. Mini-splits cool and heat without ductwork, and we plan line routes carefully to protect plaster walls and original trim." },
       { q: "Spring allergies hit our family hard. Does duct cleaning actually help?", a: "It helps most when ducts are genuinely dirty. We inspect first and show you what is inside. Fresh filters and clean returns reduce the pollen and dust your system recirculates." },
-      { q: "Our chimney serves the fireplace and an old boiler. Do both flues need attention?", a: "Yes. Each flue collects its own deposits and ages differently. We sweep and inspect them separately, then give you one clear report covering the whole chimney." },
+      { q: "The rooms above our crawl space never warm up. Can you fix that?", a: "Usually, yes. An uninsulated crawl space pulls heat from the floors above it. We inspect the space, air seal and insulate where it counts, and the rooms upstairs finally hold their temperature." },
     ],
   },
   {
@@ -405,16 +405,16 @@ export const CITIES_CONTENT: CityContent[] = [
     },
     metaTitle: "Dryer Vent & Air Duct Cleaning in Westfield, NJ",
     metaDescription:
-      "Dryer vent, air duct, and chimney cleaning plus furnace service for Westfield homes. Same-week scheduling. Call MOMO Air Care at (838) 888-2626.",
+      "Dryer vent and air duct cleaning plus furnace service for Westfield homes. Same-week scheduling. Call MOMO Air Care at (838) 888-2626.",
     intro:
-      "Westfield is a town of front porches, train schedules, and houses that have been loved for generations. Center-hall colonials and Tudors fill Wychwood and The Gardens, while capes and split-levels from the post-war years line the streets farther from downtown. Those homes share a few quiet needs: dryer vents that snake through basements, furnaces working long winters, and air conditioning that earns its keep in humid July. MOMO Air Care handles all of it, from duct and dryer vent cleaning to chimney sweeping, furnace service, and full heating and cooling repair. We arrive on time and treat your home like our own.",
+      "Westfield is a town of front porches, train schedules, and houses that have been loved for generations. Center-hall colonials and Tudors fill Wychwood and The Gardens, while capes and split-levels from the post-war years line the streets farther from downtown. Those homes share a few quiet needs: dryer vents that snake through basements, furnaces working long winters, and air conditioning that earns its keep in humid July. MOMO Air Care handles all of it, from duct and dryer vent cleaning to furnace service and full heating and cooling repair. We arrive on time and treat your home like our own.",
     localNote:
       "In Westfield's post-war capes and split-levels, the laundry often sits a full floor below grade, so dryer vents run long and turn several corners before reaching daylight. Those runs need cleaning more often than short, straight ones.",
     neighborhoods: ["Wychwood", "The Gardens", "Stoneleigh Park", "Indian Forest", "Manor Park", "Downtown Westfield"],
     faqs: [
       { q: "Our split-level's dryer vent runs the width of the basement. How often should it be cleaned?", a: "Once a year is right for long runs like that. Every elbow slows airflow and traps lint, so Westfield's stretched basement vents clog faster than short ones." },
       { q: "We just finished our basement. Anything we should watch with the furnace down there?", a: "Yes, keep returns unblocked and filters fresh. Finished basements change airflow around the furnace, so a quick inspection confirms the system still breathes and vents the way it should." },
-      { q: "Can you look at our Tudor's fireplace before the holidays?", a: "We would be glad to. Fall books up quickly in Westfield, so call a week or two ahead and we can usually find a same-week slot." },
+      { q: "Can you look at our furnace before the holidays?", a: "We would be glad to. Fall books up quickly in Westfield, so call a week or two ahead and we can usually find a same-week slot." },
     ],
   },
 ];

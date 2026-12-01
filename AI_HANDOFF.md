@@ -1,5 +1,11 @@
 # AI_HANDOFF — MOMO Air Care Website
 
+## !! CHIMNEY SERVICE REMOVED 2026-11-30 (owner request) !!
+MOMO no longer offers chimney/fireplace services (owner runs separate chimney businesses).
+Removed: /chimney-cleaning page (301 -> /), nav/footer/city links, booking tile, hero
+bullet, all city-content references (rewritten with alternate local themes), images.
+Do NOT reintroduce chimney content. Furnace-venting "flue" physics in guides is fine.
+
 ## !! MARKET RELOCATION 2026-11-30 (supersedes all Seattle references below) !!
 The business moved its target market to NORTH & CENTRAL NEW JERSEY (owner decision).
 - Phone everywhere: (838) 888-2626 / tel:+18388882626 (old 425 number fully removed).
