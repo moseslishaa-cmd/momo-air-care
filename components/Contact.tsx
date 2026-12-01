@@ -1,8 +1,10 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { GlowCard } from './GlowCard';
 import { useIsMobile } from './useIsMobile';
+import { AddressAutocomplete } from './AddressAutocomplete';
+import { buildDays, TIME_WINDOWS } from '@/lib/scheduling';
 import { SITE } from '@/lib/site';
 
 const inputStyle: React.CSSProperties = {
@@ -47,6 +49,12 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [errorMsg, setErrorMsg] = useState('');
   const [service, setService] = useState('');
+  const [address, setAddress] = useState('');
+  const [city, setCity] = useState('');
+  const [zip, setZip] = useState('');
+  const [dayIdx, setDayIdx] = useState(-1);
+  const [timeWindow, setTimeWindow] = useState('');
+  const days = useMemo(buildDays, []);
 
   const isDuct = service === 'Air Duct Cleaning';
   const isDryer = service === 'Dryer Vent Cleaning';
@@ -55,8 +63,15 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
     e.preventDefault();
     if (status === 'sending') return;
     const form = e.currentTarget;
+    if (dayIdx < 0 || !timeWindow) {
+      setErrorMsg('Please pick a preferred day and a time window below.');
+      setStatus('error');
+      return;
+    }
     const fd = new FormData(form);
     const payload: Record<string, unknown> = Object.fromEntries(fd.entries());
+    payload.preferred_date = days[dayIdx].human;
+    payload.time_window = timeWindow;
     payload.page = page;
     setStatus('sending');
     setErrorMsg('');
@@ -71,6 +86,8 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
         setStatus('success');
         form.reset();
         setService('');
+        setAddress(''); setCity(''); setZip('');
+        setDayIdx(-1); setTimeWindow('');
       } else if (json?.fallback && json?.payload) {
         // Server validated the lead but upstream delivery was blocked for
         // datacenter traffic, deliver straight from the browser instead.
@@ -150,19 +167,26 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
             <input id={`q-email-${page}`} name="email" type="email" autoComplete="email" placeholder="you@email.com" style={inputStyle} />
           </div>
           <div>
-            <label style={labelStyle} htmlFor={`q-address-${page}`}>Service Address</label>
-            <input id={`q-address-${page}`} name="address" type="text" autoComplete="street-address" placeholder="Street address" style={inputStyle} />
+            <label style={labelStyle} htmlFor={`q-address-${page}`}>Service Address *</label>
+            <AddressAutocomplete
+              id={`q-address-${page}`}
+              required
+              value={address}
+              onChange={setAddress}
+              onPick={({ city: c, zip: z }) => { if (c) setCity(c); if (z) setZip(z); }}
+              inputStyle={inputStyle}
+            />
           </div>
         </div>
 
         <div className="grid grid-cols-2 gap-4">
           <div>
             <label style={labelStyle} htmlFor={`q-city-${page}`}>City</label>
-            <input id={`q-city-${page}`} name="city" type="text" autoComplete="address-level2" placeholder="Newark" style={inputStyle} />
+            <input id={`q-city-${page}`} name="city" type="text" autoComplete="address-level2" placeholder="Newark" value={city} onChange={(e) => setCity(e.target.value)} style={inputStyle} />
           </div>
           <div>
             <label style={labelStyle} htmlFor={`q-zip-${page}`}>ZIP</label>
-            <input id={`q-zip-${page}`} name="zip" type="text" inputMode="numeric" autoComplete="postal-code" placeholder="07102" style={inputStyle} />
+            <input id={`q-zip-${page}`} name="zip" type="text" inputMode="numeric" autoComplete="postal-code" placeholder="07102" value={zip} onChange={(e) => setZip(e.target.value)} style={inputStyle} />
           </div>
         </div>
 
@@ -236,21 +260,66 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
           </div>
         )}
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div>
-            <label style={labelStyle} htmlFor={`q-date-${page}`}>Preferred Date</label>
-            <input id={`q-date-${page}`} name="preferred_date" type="date" style={inputStyle} />
+        <div>
+          <span style={labelStyle}>Preferred Day *</span>
+          <div style={{ display: 'flex', gap: '8px', overflowX: 'auto', paddingBottom: '6px', WebkitOverflowScrolling: 'touch' }}>
+            {days.map((d, i) => {
+              const selected = dayIdx === i;
+              return (
+                <button
+                  key={d.human}
+                  type="button"
+                  onClick={() => setDayIdx(i)}
+                  aria-pressed={selected}
+                  style={{
+                    flexShrink: 0, minWidth: '84px',
+                    padding: '10px 6px', borderRadius: '11px', cursor: 'pointer',
+                    background: selected ? '#FFD400' : '#fff',
+                    border: selected ? '1.5px solid #e6bf00' : '1.5px solid #e2e2dc',
+                    boxShadow: selected ? '0 6px 16px rgba(255,212,0,0.45)' : 'none',
+                    textAlign: 'center',
+                  }}
+                >
+                  <span style={{ display: 'block', fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.7rem', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#111' }}>
+                    {d.top}
+                  </span>
+                  <span style={{ display: 'block', fontFamily: 'var(--font-inter), sans-serif', fontWeight: 600, fontSize: '0.76rem', color: selected ? '#3d3300' : '#777', marginTop: '2px' }}>
+                    {d.sub}
+                  </span>
+                </button>
+              );
+            })}
           </div>
-          <div>
-            <label style={labelStyle} htmlFor={`q-window-${page}`}>Time Window</label>
-            <select id={`q-window-${page}`} name="time_window" defaultValue="" style={{ ...inputStyle, appearance: 'none', cursor: 'pointer' }}>
-              <option value="" disabled>Select…</option>
-              <option>Morning (8–12)</option>
-              <option>Afternoon (12–4)</option>
-              <option>Evening (4–8)</option>
-              <option>Flexible / ASAP</option>
-            </select>
+        </div>
+
+        <div>
+          <span style={labelStyle}>Time Window *</span>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '8px' }}>
+            {TIME_WINDOWS.map((t) => {
+              const selected = timeWindow === t;
+              return (
+                <button
+                  key={t}
+                  type="button"
+                  onClick={() => setTimeWindow(t)}
+                  aria-pressed={selected}
+                  style={{
+                    padding: '12px 8px', borderRadius: '11px', cursor: 'pointer',
+                    background: selected ? '#FFD400' : '#fff',
+                    border: selected ? '1.5px solid #e6bf00' : '1.5px solid #e2e2dc',
+                    boxShadow: selected ? '0 6px 16px rgba(255,212,0,0.45)' : 'none',
+                    fontFamily: 'var(--font-inter), sans-serif', fontWeight: 700,
+                    fontSize: '0.8rem', color: '#111',
+                  }}
+                >
+                  {t}
+                </button>
+              );
+            })}
           </div>
+          <p style={{ fontFamily: 'var(--font-inter), sans-serif', fontSize: '0.76rem', color: '#888', margin: '8px 0 0' }}>
+            We&apos;ll confirm your exact arrival time by phone.
+          </p>
         </div>
 
         <div>

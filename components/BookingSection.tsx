@@ -6,6 +6,8 @@ import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
 import { SITE, YELLOW } from '@/lib/site';
 import { submitLead } from '@/lib/submitLead';
+import { buildDays, TIME_WINDOWS } from '@/lib/scheduling';
+import { AddressAutocomplete } from './AddressAutocomplete';
 
 const SERVICES = [
   { label: 'Air Duct Cleaning', img: '/service-airduct.jpg' },
@@ -13,30 +15,9 @@ const SERVICES = [
   { label: 'HVAC Repair & Inspection', img: '/service-furnace.jpg' },
 ];
 
-const TIME_WINDOWS = ['Morning (8–12)', 'Afternoon (12–4)', 'Evening (4–8)', 'Flexible / ASAP'];
-
 const PROPERTY_TYPES = ['House', 'Townhome', 'Condo / Apartment', 'Commercial'];
 
 const STEPS = ['Service', 'Day & Time', 'Your Details'];
-
-type Day = { human: string; top: string; sub: string };
-
-// Next 14 bookable days, starting TOMORROW (same-day booking is not offered. // owner request 2026-07-28), labeled for the picker.
-function buildDays(): Day[] {
-  const days: Day[] = [];
-  for (let i = 1; i <= 14; i++) {
-    const d = new Date();
-    d.setDate(d.getDate() + i);
-    const top =
-      i === 1 ? 'Tomorrow' : d.toLocaleDateString('en-US', { weekday: 'short' });
-    const sub = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
-    const human = d.toLocaleDateString('en-US', {
-      weekday: 'long', month: 'short', day: 'numeric', year: 'numeric',
-    });
-    days.push({ human, top, sub });
-  }
-  return days;
-}
 
 const labelStyle: React.CSSProperties = {
   display: 'block',
@@ -104,6 +85,9 @@ export function BookingSection() {
   const [dayIdx, setDayIdx] = useState(-1);
   const [timeWindow, setTimeWindow] = useState('');
   const [propertyType, setPropertyType] = useState('');
+  const [address, setAddress] = useState('');
+  const [city, setCity] = useState('');
+  const [zip, setZip] = useState('');
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [errorMsg, setErrorMsg] = useState('');
   const [sentName, setSentName] = useState('');
@@ -496,16 +480,23 @@ export function BookingSection() {
                               <input id="bk-email" name="email" type="email" autoComplete="email" placeholder="you@email.com" style={inputStyle} />
                             </div>
                             <div>
-                              <label style={labelStyle} htmlFor="bk-address">Service Address</label>
-                              <input id="bk-address" name="address" type="text" autoComplete="street-address" placeholder="Street address" style={inputStyle} />
+                              <label style={labelStyle} htmlFor="bk-address">Service Address *</label>
+                              <AddressAutocomplete
+                                id="bk-address"
+                                required
+                                value={address}
+                                onChange={setAddress}
+                                onPick={({ city: c, zip: z }) => { if (c) setCity(c); if (z) setZip(z); }}
+                                inputStyle={inputStyle}
+                              />
                             </div>
                             <div>
                               <label style={labelStyle} htmlFor="bk-city">City</label>
-                              <input id="bk-city" name="city" type="text" autoComplete="address-level2" placeholder="Newark" style={inputStyle} />
+                              <input id="bk-city" name="city" type="text" autoComplete="address-level2" placeholder="Newark" value={city} onChange={(e) => setCity(e.target.value)} style={inputStyle} />
                             </div>
                             <div>
                               <label style={labelStyle} htmlFor="bk-zip">ZIP</label>
-                              <input id="bk-zip" name="zip" type="text" inputMode="numeric" autoComplete="postal-code" placeholder="07102" style={inputStyle} />
+                              <input id="bk-zip" name="zip" type="text" inputMode="numeric" autoComplete="postal-code" placeholder="07102" value={zip} onChange={(e) => setZip(e.target.value)} style={inputStyle} />
                             </div>
                           </div>
 

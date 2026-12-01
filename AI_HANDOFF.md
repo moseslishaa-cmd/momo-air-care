@@ -1,5 +1,14 @@
 # AI_HANDOFF — MOMO Air Care Website
 
+## !! BOOKING REQUIREMENTS 2026-11-30 (owner request) !!
+No lead may be submitted without phone, service address, preferred day, AND time window.
+Enforced three ways: HTML required fields, JS guards in both forms, and server-side 400s
+in app/api/quote/route.ts. Both forms (BookingSection wizard + Contact QuoteForm) now share
+lib/scheduling.ts (14-day chips starting tomorrow + time-window pills) and
+components/AddressAutocomplete.tsx (free Photon/OSM suggestions biased to NJ; selecting a
+suggestion auto-fills city+ZIP; the field still works as plain text if the API is down).
+Do not weaken these requirements.
+
 ## !! CHIMNEY SERVICE REMOVED 2026-11-30 (owner request) !!
 MOMO no longer offers chimney/fireplace services (owner runs separate chimney businesses).
 Removed: /chimney-cleaning page (301 -> /), nav/footer/city links, booking tile, hero

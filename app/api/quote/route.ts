@@ -62,6 +62,16 @@ export async function POST(req: NextRequest) {
     if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
       return NextResponse.json({ ok: false, error: 'Please enter a valid email address.' }, { status: 400 });
     }
+    // A booking must always carry an address, a day, and a time window.
+    if (clean(body.address, 160).length < 5) {
+      return NextResponse.json({ ok: false, error: 'Please enter your service address.' }, { status: 400 });
+    }
+    if (clean(body.preferred_date, 60).length < 3) {
+      return NextResponse.json({ ok: false, error: 'Please pick a preferred day.' }, { status: 400 });
+    }
+    if (clean(body.time_window, 40).length < 3) {
+      return NextResponse.json({ ok: false, error: 'Please pick a time window.' }, { status: 400 });
+    }
 
     const payload: Record<string, string> = {
       _subject: '🔔 New MOMO Air Care Lead!',
