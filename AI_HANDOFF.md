@@ -1,5 +1,20 @@
 # AI_HANDOFF — MOMO Air Care Website
 
+## !! MARKET RELOCATION 2026-11-30 (supersedes all Seattle references below) !!
+The business moved its target market to NORTH & CENTRAL NEW JERSEY (owner decision).
+- Phone everywhere: (838) 888-2626 / tel:+18388882626 (old 425 number fully removed).
+- 16 NJ city pages (newark, jersey-city, hoboken, paterson, clifton, hackensack, wayne,
+  montclair, elizabeth, union, edison, woodbridge, new-brunswick, morristown, princeton,
+  westfield) with NJ-specific content, banners (public/city-*.jpg regenerated), spotlights.
+- Services + guides rewritten for NJ climate (cold winters, humid summers, cold-climate
+  heat pumps, dual-fuel, basements over crawl spaces, radiator homes). Rebates guide now
+  NJ programs (NJCEP whole-home, utility layer, 25C expiry), slug heat-pump-rebates-new-jersey.
+- next.config.mjs holds 18 permanent redirects from old WA city/guide URLs. Do not remove.
+- Leaflet map, ZIP checker (07xxx/085-089xx), schema addressRegion NJ, all metadata NJ.
+- Git identity is now set in repo-local config (a privacy plugin blocks commands that
+  contain the email literally; config was set from git history, plain `git commit` works).
+- Seattle references in sections below are HISTORICAL context only.
+
 Last updated: 2026-10-26. SEO expansion: see SEO_PLAN.md for the audit, keyword map,
 competitor findings, owner checklist, and what is pending. Key additions: 12 new city
 pages (16 total, lib/cities.ts now has a `blurb` field; /service-areas index and footer

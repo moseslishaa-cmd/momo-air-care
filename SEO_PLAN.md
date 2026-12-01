@@ -159,3 +159,17 @@ page) + call-button clicks (add GA4 event once property exists).
    genuinely distinct content.
 3. More guides: AC sizing, mini-split vs central, crawl space moisture, wildfire smoke IAQ.
 4. Owner-gated: maintenance membership page, license number, GBP/GSC/GA4, financing (if any).
+
+
+---
+
+## PHASE 3 — 2026-11-30: MARKET RELOCATION TO NEW JERSEY
+Owner relocated the business to North & Central New Jersey. Everything in Phases 1-2
+was re-targeted the same day: 16 NJ city pages (same quality bar, NJ housing stock:
+multi-families, brownstones, rowhouses, post-war capes, radiator homes), all service
+and guide content rewritten around NJ climate logic, NJ rebates guide (NJCEP whole-home
+up to assessment-tiered maximums, utility equipment rebates, 25C federal expiry), NJ map,
+NJ ZIP checker, 18 x 301s from WA URLs, phone (838) 888-2626. Owner checklist (GBP, GSC,
+GA4, license number) now applies to NEW JERSEY: a NJ GBP must be created fresh, and the
+WA one (if any) should not be reused. Next batches: remaining SITE.cities without pages
+(Bloomfield, Nutley, Livingston, Summit, Cranford, Piscataway, Parsippany, Rahway).
