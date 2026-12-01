@@ -58,51 +58,15 @@ export function AboutPage() {
                 and leaving them genuinely clean.
               </p>
               <p style={{ margin: 0 }}>
-                We&apos;re local, licensed, and insured, and we serve the whole I-5 corridor. {' '}
+                We&apos;re local, licensed, and insured, and we serve North &amp; Central New Jersey. {' '}
                 <Link href="/service-areas/newark" style={{ color: '#8f7300', fontWeight: 700 }}>Newark</Link>,{' '}
-                <Link href="/service-areas/bellevue" style={{ color: '#8f7300', fontWeight: 700 }}>Bellevue</Link>,{' '}
+                <Link href="/service-areas/jersey-city" style={{ color: '#8f7300', fontWeight: 700 }}>Jersey City</Link>,{' '}
                 <Link href="/service-areas/edison" style={{ color: '#8f7300', fontWeight: 700 }}>Edison</Link>,{' '}
-                <Link href="/service-areas/renton" style={{ color: '#8f7300', fontWeight: 700 }}>Renton</Link>{' '}
+                <Link href="/service-areas/morristown" style={{ color: '#8f7300', fontWeight: 700 }}>Morristown</Link>{' '}
                 and <Link href="/service-areas" style={{ color: '#8f7300', fontWeight: 700 }}>beyond</Link>.
               </p>
             </div>
           </Reveal>
-        </section>
-
-        {/* Team & fleet photos */}
-        <section style={{ maxWidth: '1060px', margin: '0 auto', padding: isMobile ? '4px 20px 40px' : '8px 24px 60px' }}>
-          <Reveal>
-            <div style={{ borderRadius: '20px', overflow: 'hidden', border: '1px solid #ebebe7', boxShadow: '0 22px 54px rgba(0,0,0,0.13)' }}>
-              <img
-                src="/team.jpg"
-                alt="The MOMO Air Care technician team standing in front of a branded yellow service van"
-                loading="lazy"
-                style={{ width: '100%', display: 'block', aspectRatio: '16/9', objectFit: 'cover' }}
-              />
-            </div>
-          </Reveal>
-          <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '1fr 1fr', gap: isMobile ? '14px' : '20px', marginTop: isMobile ? '14px' : '20px' }}>
-            <Reveal delay={0.06}>
-              <div style={{ borderRadius: '18px', overflow: 'hidden', border: '1px solid #ebebe7', boxShadow: '0 14px 36px rgba(0,0,0,0.10)' }}>
-                <img
-                  src="/fleet.jpg"
-                  alt="A row of yellow MOMO Air Care service vans at golden hour"
-                  loading="lazy"
-                  style={{ width: '100%', display: 'block', aspectRatio: '16/10', objectFit: 'cover' }}
-                />
-              </div>
-            </Reveal>
-            <Reveal delay={0.12}>
-              <div style={{ borderRadius: '18px', overflow: 'hidden', border: '1px solid #ebebe7', boxShadow: '0 14px 36px rgba(0,0,0,0.10)' }}>
-                <img
-                  src="/family-home.jpg"
-                  alt="A relaxed family with their dog enjoying a bright, clean living room"
-                  loading="lazy"
-                  style={{ width: '100%', display: 'block', aspectRatio: '16/10', objectFit: 'cover' }}
-                />
-              </div>
-            </Reveal>
-          </div>
         </section>
 
         {/* Values */}
