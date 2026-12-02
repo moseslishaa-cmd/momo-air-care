@@ -12,9 +12,10 @@ EMAIL ACTIVE 2026-12-02: owner signed up to Resend with momoaircare@gmail.com (G
 login). API key "momo-leads-website" (Sending access) in RESEND_API_KEY on all Vercel envs
 + .env.local. LEAD_NOTIFY_EMAIL=momoaircare@gmail.com everywhere; code fallbacks updated
 too. E2E verified: Resend dashboard showed the lead email Delivered to momoaircare@gmail.com.
-SANDBOX LIMIT: sender is onboarding@resend.dev, deliverable ONLY to momoaircare@gmail.com.
-To send from the business domain (and to any address), verify momoaircare.com under
-Resend > Domains (DNS records in GoDaddy) and change the `from` in app/api/quote/route.ts.
+DOMAIN VERIFIED 2026-12-02: momoaircare.com is verified in Resend (3 records added in
+GoDaddy: TXT resend._domainkey DKIM + CNAME rsend/send -> *.forge.rmta.net; the apex
+Microsoft 365 MX/SPF records were NOT touched). Sender is now
+"(MOMO) NEW JOB ! <newjob@momoaircare.com>"; delivery to any address works.
 Vercel CLI is authenticated on this machine (scope moses88) and the repo is linked.
 
 ## !! VERCEL BUILD CACHE GOTCHA 2026-12-02 !!

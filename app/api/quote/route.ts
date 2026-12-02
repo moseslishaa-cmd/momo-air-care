@@ -34,7 +34,7 @@ async function sendViaResend(payload: Record<string, string>): Promise<boolean> 
         Authorization: `Bearer ${RESEND_API_KEY}`,
       },
       body: JSON.stringify({
-        from: '(MOMO) NEW JOB ! <onboarding@resend.dev>',
+        from: '(MOMO) NEW JOB ! <newjob@momoaircare.com>',
         to: [NOTIFY_EMAIL],
         subject: payload._subject || 'New MOMO Air Care Lead',
         html: leadHtml(payload),
