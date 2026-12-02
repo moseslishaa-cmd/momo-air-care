@@ -29,7 +29,7 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: 'Air Duct & Dryer Vent Cleaning in New Jersey | MOMO Air Care',
+    default: 'MOMO Air Care',
     template: '%s | MOMO Air Care',
   },
   description:
