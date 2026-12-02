@@ -1,5 +1,24 @@
 # AI_HANDOFF — MOMO Air Care Website
 
+## !! LEAD STORAGE ACTIVE + PRIVATE INBOX 2026-12-02 (supersedes the outage note below) !!
+Leads can no longer be lost. app/api/quote/route.ts stores EVERY valid lead in Vercel Blob
+FIRST (store momo-leads, store_PrYytvuQXMC4IwCi, linked to the project; BLOB_READ_WRITE_TOKEN
+in all Vercel envs + .env.local). A stored lead returns ok:true even if every email provider
+is down, so customers always see the success card. The owner reads leads at
+https://momoaircare.com/leads?key=<LEADS_ADMIN_KEY> (key in .env.local and all Vercel envs;
+page is noindex, force-dynamic, newest 60). E2E verified live 2026-12-02: API POST stored,
+browser wizard on /contact showed the success card, lead rendered in /leads. Email via
+Resend remains PENDING OWNER (signup with the LEAD_NOTIFY_EMAIL inbox, then RESEND_API_KEY
+into Vercel env via `vercel env add`); until then leads live in the inbox only.
+Vercel CLI is authenticated on this machine (scope moses88) and the repo is linked.
+
+## !! VERCEL BUILD CACHE GOTCHA 2026-12-02 !!
+Two production deploys silently FAILED (vercel ls showed Error, ~15s) with
+"next/font/google queries have exactly one entry" from Turbopack. Same corrupted-cache
+disease as the local stale .next issue, but in Vercel's restored build cache. The code was
+fine (clean local build). Fix: `npx vercel --prod --force --yes` (skips build cache).
+ALWAYS check `npx vercel ls momo-air-care` after pushing; a push is NOT proof of deploy.
+
 ## !! LEAD DELIVERY OUTAGE + FIX 2026-12-02 !!
 FormSubmit put its endpoints behind a Cloudflare bot challenge (reproduced: browser fetch
 hangs, curl gets a 403 challenge page). Legacy delivery is effectively DEAD. Fixes shipped:
