@@ -1,5 +1,17 @@
 # AI_HANDOFF — MOMO Air Care Website
 
+## !! LEAD DELIVERY OUTAGE + FIX 2026-12-02 !!
+FormSubmit put its endpoints behind a Cloudflare bot challenge (reproduced: browser fetch
+hangs, curl gets a 403 challenge page). Legacy delivery is effectively DEAD. Fixes shipped:
+- app/api/quote/route.ts prefers Resend when RESEND_API_KEY is set. The Resend sandbox
+  sender only delivers to the inbox the Resend account was created with, so the owner must
+  sign up to Resend with the LEAD_NOTIFY_EMAIL inbox. FormSubmit attempt kept, 6s timeout.
+- All client lead fetches carry AbortSignal timeouts (20s api / 8s fallback): no hangs.
+- Both forms show rescue CTAs on failure: a call button plus a prefilled sms: link to the
+  business number, so a failed email never loses the customer.
+PENDING OWNER (urgent): Resend signup + RESEND_API_KEY into Vercel env. Until then email
+delivery fails fast and customers get the call/SMS rescue path.
+
 ## !! LEAD ENGINE 2026-12-02 !!
 Published offers (owner-stated, single source lib/site.ts OFFERS): $179 whole-home duct
 cleaning / $98 dryer vent. 24 combo pages at /service-areas/{city}/{service}
