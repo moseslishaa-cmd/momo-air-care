@@ -117,10 +117,11 @@ export async function POST(req: NextRequest) {
 
     const sourcePage = clean(body.page, 120) || 'site';
     const payload: Record<string, string> = {
-      _subject: `🔔 New MOMO Lead (${sourcePage})`,
+      _subject: '(MOMO) new job!',
       _template: 'table',
       name,
       phone,
+      page: sourcePage,
     };
 
     const optional: Array<[string, number]> = [
