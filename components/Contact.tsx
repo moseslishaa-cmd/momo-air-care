@@ -81,6 +81,7 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
+        signal: AbortSignal.timeout(20000),
       });
       const json = await res.json().catch(() => null);
       if (res.ok && json?.ok) {
@@ -97,6 +98,7 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify(json.payload),
+          signal: AbortSignal.timeout(8000),
         });
         const dj = await direct.json().catch(() => null);
         if (dj && (dj.success === true || dj.success === 'true')) {
@@ -342,9 +344,29 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
         </label>
 
         {status === 'error' && (
-          <p role="alert" style={{ margin: 0, fontSize: '0.85rem', fontWeight: 700, color: '#b3261e', textAlign: 'center' }}>
-            {errorMsg}
-          </p>
+          <div role="alert" style={{ margin: 0, textAlign: 'center' }}>
+            <p style={{ margin: '0 0 10px', fontSize: '0.85rem', fontWeight: 700, color: '#b3261e' }}>
+              {errorMsg}
+            </p>
+            <div style={{ display: 'flex', gap: '8px', justifyContent: 'center', flexWrap: 'wrap' }}>
+              <a href={SITE.phoneHref} className="btn-ripple" style={{
+                fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.8rem',
+                letterSpacing: '0.07em', textTransform: 'uppercase',
+                background: '#111', color: '#FFD400', textDecoration: 'none',
+                padding: '11px 18px', borderRadius: '10px',
+              }}>Call {SITE.phoneDisplay}</a>
+              <a
+                href={`sms:+18388882626?&body=${encodeURIComponent(`Hi MOMO Air Care, I'd like a quote for ${service || 'service'}${dayIdx >= 0 ? ` on ${days[dayIdx].human}` : ''}${timeWindow ? ` (${timeWindow})` : ''} at ${address || 'my address'}${city ? ', ' + city : ''}. My name is `)}`}
+                className="btn-ripple"
+                style={{
+                  fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.8rem',
+                  letterSpacing: '0.07em', textTransform: 'uppercase',
+                  background: '#FFD400', color: '#111', textDecoration: 'none',
+                  padding: '11px 18px', borderRadius: '10px',
+                }}
+              >Text Us Your Request</a>
+            </div>
+          </div>
         )}
 
         <button

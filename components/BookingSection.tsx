@@ -551,9 +551,31 @@ export function BookingSection() {
                           </label>
 
                           {status === 'error' && (
-                            <p role="alert" style={{ margin: '14px 0 0', fontSize: '0.85rem', fontWeight: 700, color: '#b3261e', textAlign: 'center' }}>
-                              {errorMsg}
-                            </p>
+                            <div role="alert" style={{ margin: '14px 0 0', textAlign: 'center' }}>
+                              <p style={{ margin: '0 0 10px', fontSize: '0.85rem', fontWeight: 700, color: '#b3261e' }}>
+                                {errorMsg}
+                              </p>
+                              <div style={{ display: 'flex', gap: '8px', justifyContent: 'center', flexWrap: 'wrap' }}>
+                                <a href={SITE.phoneHref} className="btn-ripple" style={{
+                                  fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.8rem',
+                                  letterSpacing: '0.07em', textTransform: 'uppercase',
+                                  background: '#111', color: YELLOW, textDecoration: 'none',
+                                  padding: '11px 18px', borderRadius: '10px',
+                                }}>Call {SITE.phoneDisplay}</a>
+                                {isMobile && (
+                                  <a
+                                    href={`sms:+18388882626?&body=${encodeURIComponent(`Hi MOMO Air Care, I'd like to book: ${services.join(' + ')} on ${dayIdx >= 0 ? days[dayIdx].human : ''} (${timeWindow}). My name is `)}`}
+                                    className="btn-ripple"
+                                    style={{
+                                      fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.8rem',
+                                      letterSpacing: '0.07em', textTransform: 'uppercase',
+                                      background: YELLOW, color: '#111', textDecoration: 'none',
+                                      padding: '11px 18px', borderRadius: '10px',
+                                    }}
+                                  >Text Us Your Request</a>
+                                )}
+                              </div>
+                            </div>
                           )}
 
                           <div style={{ display: 'flex', gap: '10px', marginTop: '18px' }}>

@@ -16,6 +16,7 @@ export async function submitLead(
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(20000),
     });
     const json = await res.json().catch(() => null);
     if (res.ok && json?.ok) return done();
@@ -24,6 +25,7 @@ export async function submitLead(
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(json.payload),
+        signal: AbortSignal.timeout(8000),
       });
       const dj = await direct.json().catch(() => null);
       if (dj && (dj.success === true || dj.success === 'true')) return done();

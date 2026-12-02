@@ -1,9 +1,50 @@
 import { NextRequest, NextResponse } from 'next/server';
 
-// Lead delivery: forwards validated submissions to the business inbox via
-// FormSubmit (the existing, already-activated integration for this site).
-// The destination is configurable via env so it never has to live in client code.
+// Lead delivery, in order of preference:
+// 1. Resend (RESEND_API_KEY env): first-class email straight from our server.
+//    NOTE: with the sandbox sender (onboarding@resend.dev) Resend only delivers
+//    to the email the Resend account was created with, so sign up with the
+//    NOTIFY address below.
+// 2. FormSubmit (legacy): put behind Cloudflare bot protection in Dec 2026, so
+//    it usually fails now; kept as a bounded-timeout attempt + client fallback.
 const NOTIFY_EMAIL = process.env.LEAD_NOTIFY_EMAIL || 'moses.lishaa@gmail.com';
+const RESEND_API_KEY = process.env.RESEND_API_KEY || '';
+
+function leadHtml(payload: Record<string, string>): string {
+  const esc = (s: string) =>
+    s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const rows = Object.entries(payload)
+    .filter(([k]) => !k.startsWith('_'))
+    .map(
+      ([k, v]) =>
+        `<tr><td style="padding:6px 12px;border:1px solid #eee;font-weight:bold;text-transform:capitalize">${esc(k.replace(/_/g, ' '))}</td><td style="padding:6px 12px;border:1px solid #eee">${esc(v)}</td></tr>`,
+    )
+    .join('');
+  return `<h2 style="font-family:Arial,sans-serif">New MOMO Air Care lead</h2><table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px">${rows}</table>`;
+}
+
+async function sendViaResend(payload: Record<string, string>): Promise<boolean> {
+  if (!RESEND_API_KEY) return false;
+  try {
+    const res = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${RESEND_API_KEY}`,
+      },
+      body: JSON.stringify({
+        from: 'MOMO Leads <onboarding@resend.dev>',
+        to: [NOTIFY_EMAIL],
+        subject: payload._subject || 'New MOMO Air Care Lead',
+        html: leadHtml(payload),
+      }),
+      signal: AbortSignal.timeout(8000),
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
 
 // --- Simple in-memory rate limiter (per serverless instance, best-effort) ---
 const WINDOW_MS = 60 * 60 * 1000; // 1 hour
@@ -94,25 +135,36 @@ export async function POST(req: NextRequest) {
       if (v) payload[key] = v;
     }
 
-    const res = await fetch(`https://formsubmit.co/ajax/${NOTIFY_EMAIL}`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Accept: 'application/json',
-        // FormSubmit requires a web origin. NOTE: activation is per email+domain
-        // pair — the activated pair for this inbox is the apex domain.
-        Origin: 'https://momoaircare.com',
-        Referer: 'https://momoaircare.com/',
-        'User-Agent':
-          'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
-      },
-      body: JSON.stringify(payload),
-    });
-    const json = await res.json().catch(() => null);
-    const success = !!json && (json.success === true || json.success === 'true');
+    // Preferred path: Resend (works from datacenter IPs, no bot challenges).
+    if (await sendViaResend(payload)) {
+      console.log('[quote] lead delivered via resend', { city: payload.city || '-', service: payload.service || '-' });
+      return NextResponse.json({ ok: true });
+    }
+
+    // Legacy path: FormSubmit, bounded so the request can never hang.
+    let success = false;
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${NOTIFY_EMAIL}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+          Origin: 'https://momoaircare.com',
+          Referer: 'https://momoaircare.com/',
+          'User-Agent':
+            'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
+        },
+        body: JSON.stringify(payload),
+        signal: AbortSignal.timeout(6000),
+      });
+      const json = await res.json().catch(() => null);
+      success = !!json && (json.success === true || json.success === 'true');
+    } catch {
+      success = false;
+    }
 
     if (!success) {
-      console.error('[quote] delivery failed', { status: res.status, body: JSON.stringify(json)?.slice(0, 300) });
+      console.error('[quote] upstream delivery failed (no resend key, formsubmit blocked/timeout)');
       // Validation passed but upstream delivery failed (e.g. datacenter IP blocked).
       // Tell the client it may deliver directly from the browser instead.
       return NextResponse.json(
