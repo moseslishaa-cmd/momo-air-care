@@ -47,6 +47,85 @@ async function sendViaResend(payload: Record<string, string>): Promise<boolean> 
   }
 }
 
+// Confirmation email to the customer, sent right after their booking request.
+// Best-effort: a failure here never affects the booking itself.
+async function sendCustomerConfirmation(payload: Record<string, string>): Promise<void> {
+  if (!RESEND_API_KEY || !payload.email) return;
+  const esc = (s: string) =>
+    s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const firstName = esc((payload.name || '').split(' ')[0] || 'there');
+  const rows = [
+    ['Service', payload.service],
+    ['Day', payload.preferred_date],
+    ['Time', payload.time_window],
+    ['Address', [payload.address, payload.city, payload.zip].filter(Boolean).join(', ')],
+  ]
+    .filter(([, v]) => v)
+    .map(
+      ([k, v]) =>
+        `<tr><td style="padding:8px 14px;color:#777;font-size:13px;white-space:nowrap">${k}</td><td style="padding:8px 14px;color:#111;font-size:14px;font-weight:bold">${esc(v as string)}</td></tr>`,
+    )
+    .join('');
+  const html = `
+<div style="margin:0;padding:0;background:#f6f6f3">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f6f6f3;padding:24px 0">
+<tr><td align="center">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" style="max-width:560px;width:100%;background:#ffffff;border-radius:16px;overflow:hidden;font-family:Arial,Helvetica,sans-serif">
+  <tr><td style="background:#FFD400;padding:26px 32px;text-align:center">
+    <div style="font-size:26px;font-weight:900;color:#111;letter-spacing:0.5px">Thank You for Choosing Us, ${firstName}!</div>
+    <div style="font-size:14px;color:#111;margin-top:6px">Your booking request just landed safely in our hands.</div>
+  </td></tr>
+  <tr><td style="padding:28px 32px 10px">
+    <p style="margin:0 0 14px;font-size:15px;color:#333;line-height:1.7">
+      We know you have options, and you picked us. That means a lot!
+      Here is what we received:
+    </p>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FAFAF7;border:1px solid #eeeeea;border-radius:12px">${rows}</table>
+    <p style="margin:18px 0 0;font-size:15px;color:#333;line-height:1.7"><b>What happens next?</b></p>
+    <p style="margin:8px 0 0;font-size:14px;color:#555;line-height:1.8">
+      1. Our team gives you a quick call to confirm your visit.<br>
+      2. A friendly, background-checked technician arrives on time.<br>
+      3. You breathe easier. Literally.
+    </p>
+    <p style="margin:18px 0 0;font-size:14px;color:#555;line-height:1.7">
+      Need anything in the meantime? Just reply to this email or give us a ring. A real human answers.
+    </p>
+  </td></tr>
+  <tr><td style="padding:24px 32px 28px;border-top:1px solid #f0f0ed;text-align:center">
+    <img src="https://momoaircare.com/logo-nav.png" width="150" alt="MOMO Air Care" style="display:inline-block;border:0;max-width:150px;height:auto">
+    <div style="margin-top:12px;font-size:15px">
+      <a href="tel:+18002602626" style="color:#111;font-weight:bold;text-decoration:none">+1 (800) 260-2626</a>
+    </div>
+    <div style="margin-top:4px;font-size:13px">
+      <a href="mailto:info@momoaircare.com" style="color:#8f7300;text-decoration:none">info@momoaircare.com</a>
+    </div>
+    <div style="margin-top:4px;font-size:12px;color:#999">MOMO Air Care · Proudly serving North &amp; Central New Jersey</div>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</div>`;
+  try {
+    await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${RESEND_API_KEY}`,
+      },
+      body: JSON.stringify({
+        from: 'MOMO Air Care <info@momoaircare.com>',
+        to: [payload.email],
+        reply_to: ['info@momoaircare.com'],
+        subject: 'Thank you for choosing MOMO Air Care! We got your request',
+        html,
+      }),
+      signal: AbortSignal.timeout(8000),
+    });
+  } catch {
+    // never let the thank-you email break the booking
+  }
+}
+
 // --- Simple in-memory rate limiter (per serverless instance, best-effort) ---
 const WINDOW_MS = 60 * 60 * 1000; // 1 hour
 const MAX_PER_WINDOW = 6;
@@ -158,6 +237,7 @@ export async function POST(req: NextRequest) {
     // Preferred path: Resend (works from datacenter IPs, no bot challenges).
     if (await sendViaResend(payload)) {
       console.log('[quote] lead delivered via resend', { city: payload.city || '-', service: payload.service || '-' });
+      await sendCustomerConfirmation(payload);
       return NextResponse.json({ ok: true });
     }
 
@@ -187,6 +267,7 @@ export async function POST(req: NextRequest) {
       // The lead is safely captured in our own storage; that IS a successful
       // booking request even when every email provider is down.
       console.log('[quote] lead stored (email pending transport)', { city: payload.city || '-', service: payload.service || '-' });
+      await sendCustomerConfirmation(payload);
       return NextResponse.json({ ok: true });
     }
 
@@ -206,6 +287,7 @@ export async function POST(req: NextRequest) {
     }
 
     console.log('[quote] lead delivered', { city: payload.city || '-', service: payload.service || '-' });
+    await sendCustomerConfirmation(payload);
     return NextResponse.json({ ok: true });
   } catch (err) {
     console.error('[quote] error', err);
