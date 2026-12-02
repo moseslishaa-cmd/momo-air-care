@@ -7,9 +7,14 @@ in all Vercel envs + .env.local). A stored lead returns ok:true even if every em
 is down, so customers always see the success card. The owner reads leads at
 https://momoaircare.com/leads?key=<LEADS_ADMIN_KEY> (key in .env.local and all Vercel envs;
 page is noindex, force-dynamic, newest 60). E2E verified live 2026-12-02: API POST stored,
-browser wizard on /contact showed the success card, lead rendered in /leads. Email via
-Resend remains PENDING OWNER (signup with the LEAD_NOTIFY_EMAIL inbox, then RESEND_API_KEY
-into Vercel env via `vercel env add`); until then leads live in the inbox only.
+browser wizard on /contact showed the success card, lead rendered in /leads.
+EMAIL ACTIVE 2026-12-02: owner signed up to Resend with momoaircare@gmail.com (Google
+login). API key "momo-leads-website" (Sending access) in RESEND_API_KEY on all Vercel envs
++ .env.local. LEAD_NOTIFY_EMAIL=momoaircare@gmail.com everywhere; code fallbacks updated
+too. E2E verified: Resend dashboard showed the lead email Delivered to momoaircare@gmail.com.
+SANDBOX LIMIT: sender is onboarding@resend.dev, deliverable ONLY to momoaircare@gmail.com.
+To send from the business domain (and to any address), verify momoaircare.com under
+Resend > Domains (DNS records in GoDaddy) and change the `from` in app/api/quote/route.ts.
 Vercel CLI is authenticated on this machine (scope moses88) and the repo is linked.
 
 ## !! VERCEL BUILD CACHE GOTCHA 2026-12-02 !!
