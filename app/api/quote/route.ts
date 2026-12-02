@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { put } from '@vercel/blob';
 
 // Lead delivery, in order of preference:
 // 1. Resend (RESEND_API_KEY env): first-class email straight from our server.
@@ -135,6 +136,24 @@ export async function POST(req: NextRequest) {
       if (v) payload[key] = v;
     }
 
+    // Durable capture FIRST: store the lead in our own Vercel Blob storage so a
+    // broken email provider can never lose a customer. The /leads page lists these.
+    let stored = false;
+    if (process.env.BLOB_READ_WRITE_TOKEN) {
+      try {
+        const id = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+        await put(`leads/${id}.json`, JSON.stringify({ ...payload, received_at: new Date().toISOString() }), {
+          access: 'public',
+          contentType: 'application/json',
+          addRandomSuffix: true,
+        });
+        stored = true;
+      } catch (err) {
+        console.error('[quote] blob store failed', err);
+      }
+    }
+
+    // Email delivery is best-effort on top of storage.
     // Preferred path: Resend (works from datacenter IPs, no bot challenges).
     if (await sendViaResend(payload)) {
       console.log('[quote] lead delivered via resend', { city: payload.city || '-', service: payload.service || '-' });
@@ -161,6 +180,13 @@ export async function POST(req: NextRequest) {
       success = !!json && (json.success === true || json.success === 'true');
     } catch {
       success = false;
+    }
+
+    if (stored && !success) {
+      // The lead is safely captured in our own storage; that IS a successful
+      // booking request even when every email provider is down.
+      console.log('[quote] lead stored (email pending transport)', { city: payload.city || '-', service: payload.service || '-' });
+      return NextResponse.json({ ok: true });
     }
 
     if (!success) {
