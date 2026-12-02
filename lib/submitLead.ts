@@ -21,7 +21,7 @@ export async function submitLead(
     const json = await res.json().catch(() => null);
     if (res.ok && json?.ok) return done();
     if (json?.fallback && json?.payload) {
-      const direct = await fetch('https://formsubmit.co/ajax/moses.lishaa@gmail.com', {
+      const direct = await fetch('https://formsubmit.co/ajax/momoaircare@gmail.com', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(json.payload),

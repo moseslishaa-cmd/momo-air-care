@@ -8,7 +8,7 @@ import { put } from '@vercel/blob';
 //    NOTIFY address below.
 // 2. FormSubmit (legacy): put behind Cloudflare bot protection in Dec 2026, so
 //    it usually fails now; kept as a bounded-timeout attempt + client fallback.
-const NOTIFY_EMAIL = process.env.LEAD_NOTIFY_EMAIL || 'moses.lishaa@gmail.com';
+const NOTIFY_EMAIL = process.env.LEAD_NOTIFY_EMAIL || 'momoaircare@gmail.com';
 const RESEND_API_KEY = process.env.RESEND_API_KEY || '';
 
 function leadHtml(payload: Record<string, string>): string {
