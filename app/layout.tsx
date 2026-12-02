@@ -29,8 +29,8 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: 'MOMO Air Care',
-    template: '%s | MOMO Air Care',
+    default: 'MOMO Air Care - Home',
+    template: 'MOMO Air Care - %s',
   },
   description:
     'Professional air duct cleaning, dryer vent cleaning, furnace & blower cleaning, and HVAC services across North & Central New Jersey. Call (838) 888-2626 for a free quote.',
