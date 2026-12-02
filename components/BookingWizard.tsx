@@ -11,7 +11,7 @@ import { AddressAutocomplete } from './AddressAutocomplete';
 const SERVICES = [
   { label: 'Air Duct Cleaning', img: '/service-airduct.jpg', note: '$179 whole home' },
   { label: 'Dryer Vent Cleaning', img: '/service-dryer.jpg', note: '$98 flat' },
-  { label: 'HVAC Repair & Inspection', img: '/service-furnace.jpg', note: '' },
+  { label: 'HVAC Repair & Inspection', img: '/service-furnace.jpg', note: 'Free estimate' },
 ];
 
 const PROPERTY_TYPES = ['House', 'Townhome', 'Condo / Apartment', 'Commercial'];

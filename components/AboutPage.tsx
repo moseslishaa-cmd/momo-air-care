@@ -120,7 +120,7 @@ export function AboutPage() {
                 letterSpacing: '0.08em', textTransform: 'uppercase',
                 color: '#111', textDecoration: 'none', padding: '15px 24px', borderRadius: '11px',
                 border: '1.5px solid #1a1a1a',
-              }}>Get a Free Quote</Link>
+              }}>Book Now</Link>
             </div>
           </Reveal>
         </section>

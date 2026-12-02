@@ -57,7 +57,7 @@ export function Footer() {
           <Link href="/#quote" style={COL_LINK}>All Services</Link>
           <Link href="/about" style={COL_LINK}>About Us</Link>
           <Link href="/guides" style={COL_LINK}>Homeowner Guides</Link>
-          <Link href="/contact" style={COL_LINK}>Get a Free Quote</Link>
+          <Link href="/contact" style={COL_LINK}>Book Now</Link>
         </nav>
 
         {/* Services */}

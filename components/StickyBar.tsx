@@ -45,7 +45,7 @@ export function StickyBar() {
         background: 'transparent', color: '#fff', borderRadius: '11px', padding: '14px 8px',
         border: '1.5px solid rgba(255,255,255,0.4)',
       }}>
-        Get Quote
+        Book Now
       </a>
     </div>
   );

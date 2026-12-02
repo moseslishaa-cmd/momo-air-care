@@ -116,7 +116,7 @@ export function CityServicePage({
                 letterSpacing: '0.08em', textTransform: 'uppercase',
                 background: YELLOW, color: '#111', textDecoration: 'none',
                 padding: '15px 28px', borderRadius: '11px', boxShadow: '0 8px 26px rgba(255,212,0,0.45)',
-              }}>Get a Free Quote</a>
+              }}>Book Now</a>
               <a href={SITE.phoneHref} style={{
                 fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.95rem',
                 letterSpacing: '0.08em', textTransform: 'uppercase',

@@ -183,7 +183,7 @@ export function NavBar() {
               padding: isMobile ? '10px 12px' : '11px 20px', borderRadius: '9px',
               boxShadow: '0 4px 16px rgba(255,212,0,0.5)', whiteSpace: 'nowrap',
             }}>
-              {isMobile ? 'Free Quote' : 'Get a Free Quote'}
+              Book Now
             </Link>
 
             {isMobile && (
@@ -256,7 +256,7 @@ export function NavBar() {
                     padding: '14px 10px', borderRadius: '12px', whiteSpace: 'nowrap',
                     boxShadow: '0 6px 18px rgba(255,212,0,0.4)',
                   }}>
-                    Free Quote
+                    Book Now
                   </Link>
                 </div>
               </div>
