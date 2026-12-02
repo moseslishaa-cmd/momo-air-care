@@ -34,7 +34,7 @@ async function sendViaResend(payload: Record<string, string>): Promise<boolean> 
         Authorization: `Bearer ${RESEND_API_KEY}`,
       },
       body: JSON.stringify({
-        from: 'MOMO Leads <onboarding@resend.dev>',
+        from: '(MOMO) <onboarding@resend.dev>',
         to: [NOTIFY_EMAIL],
         subject: payload._subject || 'New MOMO Air Care Lead',
         html: leadHtml(payload),
@@ -117,7 +117,7 @@ export async function POST(req: NextRequest) {
 
     const sourcePage = clean(body.page, 120) || 'site';
     const payload: Record<string, string> = {
-      _subject: '(MOMO) new job!',
+      _subject: 'NEW JOB',
       _template: 'table',
       name,
       phone,

@@ -40,10 +40,10 @@ delivery fails fast and customers get the call/SMS rescue path.
 Published offers (owner-stated, single source lib/site.ts OFFERS): $179 whole-home duct
 cleaning / $98 dryer vent. 24 combo pages at /service-areas/{city}/{service}
 (lib/cityServices.ts + CityServicePage.tsx), all 24 cities have pages, 10 guides.
-GA4 ready (NEXT_PUBLIC_GA4_ID env; TrackCalls + lib/track.ts events). Lead email subject is
-exactly "(MOMO) new job!" (owner's wording, 2026-12-02 — do not change); the source page
-still appears in the email body table and in /leads. See SEO_PLAN.md Phase 4. Never change
-prices without the owner's word.
+GA4 ready (NEXT_PUBLIC_GA4_ID env; TrackCalls + lib/track.ts events). Lead email: sender
+name "(MOMO)", subject exactly "NEW JOB" (owner's wording, 2026-12-02 — do not change);
+the source page appears in the email body table and in /leads. See SEO_PLAN.md Phase 4.
+Never change prices without the owner's word.
 
 ## !! BOOKING REQUIREMENTS 2026-11-30 (owner request) !!
 No lead may be submitted without phone, service address, preferred day, AND time window.
