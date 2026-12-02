@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { NavBar } from './NavBar';
 import { Footer } from './Footer';
 import { StickyBar } from './StickyBar';
-import { QuoteForm } from './Contact';
+import { BookingWizard } from './BookingWizard';
 import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
 import { SITE } from '@/lib/site';
@@ -292,7 +292,7 @@ export function ServicePage({ svc, otherServices }: { svc: ServiceContent; other
               </p>
             </Reveal>
             <div id="quote">
-              <QuoteForm page={svc.slug} />
+              <BookingWizard page={svc.slug} fixedService={svc.nav} />
             </div>
           </div>
         </section>

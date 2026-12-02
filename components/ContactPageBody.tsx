@@ -3,7 +3,7 @@
 import { NavBar } from './NavBar';
 import { Footer } from './Footer';
 import { StickyBar } from './StickyBar';
-import { QuoteForm } from './Contact';
+import { BookingWizard } from './BookingWizard';
 import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
 import { SITE } from '@/lib/site';
@@ -107,7 +107,7 @@ export function ContactPageBody() {
               </p>
             </Reveal>
             <div id="quote">
-              <QuoteForm page="contact" />
+              <BookingWizard page="contact" />
             </div>
           </div>
         </section>

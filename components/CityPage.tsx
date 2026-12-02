@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { NavBar } from './NavBar';
 import { Footer } from './Footer';
 import { StickyBar } from './StickyBar';
-import { QuoteForm } from './Contact';
+import { BookingWizard } from './BookingWizard';
 import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
 import { OFFERS, SITE } from '@/lib/site';
@@ -325,7 +325,7 @@ export function CityPage({ city }: { city: CityContent }) {
               </p>
             </Reveal>
             <div id="quote">
-              <QuoteForm page={`city-${city.slug}`} />
+              <BookingWizard page={`city-${city.slug}`} />
             </div>
           </div>
         </section>
