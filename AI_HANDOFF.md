@@ -41,7 +41,7 @@ Published offers (owner-stated, single source lib/site.ts OFFERS): $179 whole-ho
 cleaning / $98 dryer vent. 24 combo pages at /service-areas/{city}/{service}
 (lib/cityServices.ts + CityServicePage.tsx), all 24 cities have pages, 10 guides.
 GA4 ready (NEXT_PUBLIC_GA4_ID env; TrackCalls + lib/track.ts events). Lead email: sender
-name "(MOMO)", subject exactly "NEW JOB" (owner's wording, 2026-12-02 — do not change);
+name "(MOMO) NEW JOB !", subject "NEW JOB" (owner's exact wording, 2026-12-02 — do not change);
 the source page appears in the email body table and in /leads. See SEO_PLAN.md Phase 4.
 Never change prices without the owner's word.
 
