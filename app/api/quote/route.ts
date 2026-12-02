@@ -73,8 +73,9 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ ok: false, error: 'Please pick a time window.' }, { status: 400 });
     }
 
+    const sourcePage = clean(body.page, 120) || 'site';
     const payload: Record<string, string> = {
-      _subject: '🔔 New MOMO Air Care Lead!',
+      _subject: `🔔 New MOMO Lead (${sourcePage})`,
       _template: 'table',
       name,
       phone,

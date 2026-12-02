@@ -44,6 +44,11 @@ export default async function Page({ params }: { params: Promise<{ service: stri
     provider: { '@id': `${SITE.url}/#business` },
     areaServed: SITE.cities.map((c) => ({ '@type': 'City', name: c })),
     url: `${SITE.url}/${svc.slug}`,
+    ...(svc.slug === 'air-duct-cleaning'
+      ? { offers: { '@type': 'Offer', price: '179', priceCurrency: 'USD', description: 'Whole-home air duct cleaning: every duct, rotary brush full length, before/after photos of each duct.' } }
+      : svc.slug === 'dryer-vent-cleaning'
+        ? { offers: { '@type': 'Offer', price: '98', priceCurrency: 'USD', description: 'Full-line dryer vent cleaning.' } }
+        : {}),
   };
 
   const faqSchema = {

@@ -173,3 +173,25 @@ NJ ZIP checker, 18 x 301s from WA URLs, phone (838) 888-2626. Owner checklist (G
 GA4, license number) now applies to NEW JERSEY: a NJ GBP must be created fresh, and the
 WA one (if any) should not be reused. Next batches: remaining SITE.cities without pages
 (Bloomfield, Nutley, Livingston, Summit, Cranford, Piscataway, Parsippany, Rahway).
+
+
+---
+
+## PHASE 4 — 2026-12-02: LEAD ENGINE
+- **Offers published sitewide** (owner-stated): $179 whole-home duct cleaning (every duct,
+  rotary brush full length under vacuum, before/after photos of every duct) and $98 dryer
+  vent cleaning. Hero chip, banners, booking tile chips, city offer strips, service pages,
+  Offer schema on /air-duct-cleaning and /dryer-vent-cleaning. All legacy $69 removed.
+- **24 city x service pages** at /service-areas/{city}/{service} for duct/dryer/heat-pump
+  x top-8 cities. Each genuinely distinct (housing stock x service), 3 unique FAQs,
+  Service+FAQ+Breadcrumb schema, offer card, cross-linked from city pages and service
+  pages (lib/cityServices.ts; template components/CityServicePage.tsx).
+- **All 24 SITE.cities now have pages** (8 new: Bloomfield, Nutley, Livingston, Summit,
+  Cranford, Piscataway, Parsippany, Rahway, with banners and spotlights).
+- **3 new guides**: what-179-duct-cleaning-includes (offer anchor + anti-bait-and-switch
+  education), radiator-homes-cooling-options, basement-moisture-indoor-air. 10 guides total.
+- **Measurement**: GA4 loader gated on NEXT_PUBLIC_GA4_ID; generate_lead on both forms,
+  call_click on every tel: link (components/TrackCalls.tsx, lib/track.ts); lead email
+  subject now carries the source page. Build = 74 pages, en-dash sweep completed.
+- STILL OWNER-GATED: GBP (New Jersey profile), GSC verify + sitemap submit, GA4 property id,
+  real Google review link, WA license number -> NJ license number.

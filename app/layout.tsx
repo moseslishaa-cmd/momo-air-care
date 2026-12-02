@@ -1,4 +1,6 @@
 import type { Metadata, Viewport } from 'next';
+import Script from 'next/script';
+import { TrackCalls } from '@/components/TrackCalls';
 import { Inter, Oswald, Fraunces } from 'next/font/google';
 import { SITE } from '@/lib/site';
 import './globals.css';
@@ -105,7 +107,24 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <GlobalSchema />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <TrackCalls />
+        {process.env.NEXT_PUBLIC_GA4_ID && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA4_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="ga4-init" strategy="afterInteractive">
+              {`window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', '${process.env.NEXT_PUBLIC_GA4_ID}');`}
+            </Script>
+          </>
+        )}
+      </body>
     </html>
   );
 }

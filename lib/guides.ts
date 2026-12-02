@@ -469,6 +469,173 @@ export const GUIDES_CONTENT: GuideContent[] = [
     ],
     related: ["air-duct-cleaning", "furnace-cleaning", "crawl-space-services"],
   },
+  {
+    slug: "what-179-duct-cleaning-includes",
+    title: "What a $179 Whole-Home Duct Cleaning Should Include",
+    metaTitle: "What a $179 Duct Cleaning Should Include | MOMO Air Care",
+    metaDescription:
+      "See what $179 should buy: every duct brushed full length under vacuum, with before and after photos. MOMO Air Care, North and Central NJ, (838) 888-2626.",
+    category: "Air Quality & Safety",
+    intro:
+      "A $179 whole-home duct cleaning sounds almost too good to be true, and in this industry, low advertised prices often are. Too many homeowners in North and Central New Jersey have answered a bargain ad, then watched the price climb once the crew was inside. This guide explains exactly what MOMO Air Care's $179 whole-home cleaning includes, why some low offers balloon on site, and the questions that will protect you no matter which company you call.",
+    sections: [
+      {
+        h2: "What $179 Buys at MOMO Air Care",
+        paragraphs: [
+          "Our $179 price covers every duct in your home: every supply run, every return, the trunk lines, all of it. There is no per-vent counting and no list of add-ons waiting for you at the door. The crew connects the system to a vacuum so each duct is cleaned under negative pressure, then drives a rotary brush head down the full length of every run. The brush scrubs the duct walls while the vacuum pulls loosened dust out of the system instead of into your rooms.",
+          "You also get proof. Before the crew packs up, you receive before and after photos of every single duct, not a sample shot of the worst one. If a duct looks the same in both photos, you will see that too, and we would rather show you than hide it. That is the whole offer: one price, every duct, photographed evidence of the work.",
+        ],
+      },
+      {
+        h2: "Why the Advertised Price Often Grows on Site",
+        paragraphs: [
+          "The duct cleaning industry has a well-known bait-and-switch problem. A company advertises a very low price, then the technician arrives and the number starts climbing: a fee per vent beyond the first few, a charge for the return side, a charge for the main trunk, a surprise decontamination treatment. None of that means every low price is a trick, but it does mean the advertised number and the final bill can be very different things. The pattern works because homeowners rarely know how many vents and returns they have, so a per-vent price is impossible to compare.",
+          "The other common shortcut is the work itself. Some crews clean only the few feet of duct they can reach from each register with a shop vacuum, which leaves most of the run untouched. From the hallway, that visit looks identical to a real cleaning. That is why photos of every duct matter: they are the only easy way for a homeowner to know what actually happened inside the walls.",
+        ],
+      },
+      {
+        h2: "Questions to Ask Any Duct Cleaning Company",
+        paragraphs: [
+          "You do not need to be an HVAC expert to protect yourself. A few direct questions on the phone will separate a flat, honest price from a teaser rate. Ask them before anyone comes to your home, and ask for the answers in writing if anything feels vague. Any reputable company will answer them without hesitation, because a crew that plans to do the full job has nothing to dance around.",
+        ],
+        bullets: [
+          "Is the price for the whole house, including every supply, every return, and the trunk lines, or is it per vent?",
+          "Will you run a brush or agitation tool the full length of each duct, or clean only near the registers?",
+          "Is the system under vacuum while you clean, so dust is not pushed into the house?",
+          "Will I get before and after photos of every duct, not just a few?",
+          "Are there any charges that could be added once you are on site?",
+        ],
+      },
+      {
+        h2: "When Duct Cleaning Is Actually Worth Doing",
+        paragraphs: [
+          "Honesty cuts both ways, so here it is: not every home needs its ducts cleaned every year. The U.S. EPA recommends cleaning when there is visible mold inside the ducts or equipment, when ducts are infested with rodents or insects, or when they are clogged with enough dust and debris that particles blow out of the supply registers. Renovation dust, a home that has never had its ducts cleaned, or a system in an older house are also sensible reasons to look inside.",
+          "North and Central Jersey housing gives ducts a workout. Many homes in towns like Montclair, Maplewood, Westfield, and Morristown have decades of renovations behind them, and construction dust tends to settle in ductwork and stay there. If you are unsure whether cleaning is worth it in your house, ask us to look first. We would rather tell you that your ducts are fine than sell you a cleaning you do not need.",
+        ],
+      },
+      {
+        h2: "What to Expect on Cleaning Day",
+        paragraphs: [
+          "Most whole-home cleanings take a few hours, depending on the size of the house and the number of runs. The crew protects floors, opens each register, cleans every duct under vacuum with the rotary brush, and photographs each one before and after. You see the photos before we leave, and the price you were quoted is the price you pay. We can usually schedule within the week, though never same-day, because a rushed crew is how corners get cut.",
+          "Many customers add a dryer vent cleaning to the same visit for $98. The dryer vent is a separate line from your HVAC ducts, and a lint-clogged vent makes the dryer run long, hot, and inefficient. Since the crew is already in the house with the right tools, the same appointment is the practical time to handle both. A clogged vent is also a fire risk: lint burns easily, and a blocked line traps the heat the dryer needs to push outside.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is the $179 price really for the whole house?", a: "Yes. It covers every supply duct, every return, and the trunk lines in a single-family home, with no per-vent charges. The rotary brush runs the full length of each duct under vacuum, and you get photos of every one." },
+      { q: "How do I know the ducts were actually cleaned?", a: "You receive before and after photos of every single duct before the crew leaves. Dust and debris are visible in the before shots, so you can compare each run yourself rather than taking anyone's word for it." },
+      { q: "Can you clean my dryer vent during the same visit?", a: "Yes, dryer vent cleaning is $98 and pairs well with a duct cleaning appointment. Call (838) 888-2626 and we can usually schedule both for the same visit within the week." },
+    ],
+    related: ["air-duct-cleaning", "hvac-repair-inspection", "dryer-vent-cleaning"],
+  },
+  {
+    slug: "radiator-homes-cooling-options",
+    title: "Steam Radiators, No Ducts: Cooling Options for Older NJ Homes",
+    metaTitle: "Cooling Options for NJ Homes With Radiators | MOMO Air Care",
+    metaDescription:
+      "Window units, ductless mini-splits, or a ducted retrofit? Honest cooling options for older NJ radiator homes. Call MOMO Air Care at (838) 888-2626.",
+    category: "Cooling & Heat Pumps",
+    intro:
+      "If your home heats with steam or hot-water radiators, summer is the season you notice what is missing: ductwork. Many houses across North and Central New Jersey, from Montclair and Maplewood to Westfield and Metuchen, were built before central air existed, and their plaster walls were never meant to hide ducts. That does not mean you are stuck with box fans. This guide walks through the three realistic options: window units, ductless mini-splits, and ducted retrofits, with honest tradeoffs for each.",
+    sections: [
+      {
+        h2: "Why Older NJ Homes Have Radiators and No Ducts",
+        paragraphs: [
+          "Much of the housing in towns like Montclair, South Orange, Ridgewood, Cranford, and Highland Park went up before World War II, when steam and hot-water heat were the standard. A boiler in the basement pushes steam or hot water to cast iron radiators in each room, and the whole system works without a single duct. It is durable, quiet once balanced, and comfortable in a cold NJ winter. The catch is that there is no air path to reuse for cooling, so adding air conditioning means choosing how to get cold air into rooms that were never designed for it.",
+        ],
+      },
+      {
+        h2: "Window Units: Cheap Upfront, Costly to Live With",
+        paragraphs: [
+          "Window air conditioners are the default answer because they need no installation beyond lifting them into place. For one or two rooms used a few weeks a year, they are a reasonable choice. The tradeoffs show up when you try to cool a whole house with them: they block windows and light, they are loud, they drip, hauling them in and out every season is a chore, and running several at once strains both your electric panel and your bill. They also cool unevenly, so hallways and stairwells stay muggy through a humid Jersey summer.",
+        ],
+      },
+      {
+        h2: "Ductless Mini-Splits: The Usual Best Fit",
+        paragraphs: [
+          "A ductless mini-split pairs an outdoor compressor with slim indoor units mounted high on a wall. The two connect through a hole about three inches wide, so there is no ductwork to bury in your walls. Each indoor unit cools its own zone with its own thermostat, runs quietly, and dehumidifies as it cools, which matters in a state with sticky summers. Because most mini-splits are heat pumps, they also provide efficient heating, useful in spring and fall when firing the whole boiler for one chilly morning feels wasteful.",
+          "In a plaster home, installation is careful work rather than invasive work. The installer drills one small opening per indoor unit, runs the refrigerant lines and wiring along the exterior in a slim cover or through a closet chase, and mounts the unit on a bracket. Plaster and lath drill cleanly with the right bits and patience. The honest downsides: the indoor units are visible, each zone adds cost, and a large house may need several units to cover every room.",
+        ],
+      },
+      {
+        h2: "Ducted Retrofits: Real Central Air in an Old House",
+        paragraphs: [
+          "If you want cooling you cannot see, a ducted retrofit puts an air handler in the attic or basement and snakes ducts through closets, soffits, and joist bays. Conventional ducted systems work well when there is room to run full-size ducts, usually cooling the second floor from the attic and the first floor from the basement. Small-duct high-velocity systems use flexible two-inch tubing that threads through wall cavities, which suits plaster homes where opening walls is off the table.",
+          "Be clear-eyed about what a retrofit involves. It is the most expensive and most disruptive option, it sacrifices closet space, and it takes days rather than hours. In return you get whole-home cooling with nothing on the walls, and if the system is a ducted heat pump, a second heat source that can carry the shoulder seasons. For many owners of older homes, a mix wins: mini-splits in the main living spaces and a window unit in the rarely used guest room.",
+        ],
+      },
+      {
+        h2: "How to Choose for Your House",
+        paragraphs: [
+          "Start with how you actually live. Count the rooms you need cool every day, not the rooms you own. A couple using three rooms has a different answer than a family of five spread across every floor. Then look at your electric panel, your attic and basement space, and how you feel about seeing a unit on the wall. A good installer will size equipment with a load calculation based on your home's construction, not a guess from square footage, and will tell you plainly when a cheaper option fits your situation.",
+          "MOMO Air Care installs ductless mini-splits, heat pumps, and central air across North and Central New Jersey, and we are happy to walk an old house with you and lay out the options room by room. Call (838) 888-2626 and we can usually get an estimate visit on the calendar within the week. Bring your questions about radiators too: the right cooling plan works with the heating you already have, not against it.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can I keep my radiators if I add a mini-split or central air?", a: "Yes. Cooling systems install alongside radiator heat without touching the boiler or pipes. Many owners keep radiators as primary winter heat and use heat pump mini-splits for cooling plus gentler heating in spring and fall." },
+      { q: "Will installing a mini-split damage my plaster walls?", a: "Done carefully, no. Each indoor unit needs one opening of about three inches, drilled with bits suited to plaster and lath. Lines run outside in a slim cover or through closets, so walls stay closed." },
+      { q: "Do heat pumps work in New Jersey winters?", a: "Modern cold-climate heat pumps heat effectively in NJ winter temperatures, though output drops in deep cold. In a radiator home the question is simpler: the boiler stays, so the heat pump only needs to carry cooling and the milder months." },
+    ],
+    related: ["heat-pump-services", "air-conditioning", "hvac-repair-inspection"],
+  },
+  {
+    slug: "basement-moisture-indoor-air",
+    title: "Basement Moisture and the Air Upstairs",
+    metaTitle: "Basement Moisture and Indoor Air in NJ | MOMO Air Care",
+    metaDescription:
+      "Musty basement smell drifting upstairs? How NJ basement moisture affects your air, and what to fix first. Call MOMO Air Care at (838) 888-2626.",
+    category: "Air Quality & Safety",
+    intro:
+      "That musty smell when you open the basement door is not staying in the basement. In New Jersey, where basements are common and summers run humid, damp basement air rises through the house all day and carries moisture and odors with it. Your furnace and ductwork usually live down there too, which gives basement air a direct ride to every room. This guide explains how the moisture gets in, how it travels, and the order to fix things in so you do not pay twice.",
+    sections: [
+      {
+        h2: "How Basement Air Becomes Upstairs Air",
+        paragraphs: [
+          "Houses breathe from the bottom up. Warm air rising through the upper floors pulls replacement air from the lowest level, a pattern called the stack effect, so a share of the air you breathe in the living room started in the basement. If that basement air is damp and musty, the smell and the humidity travel with it. This is why a finished first floor can feel sticky and smell faintly of cellar even when every window upstairs is clean and dry.",
+          "New Jersey makes this worse than most places. Summers are humid, so warm outdoor air condenses on cool foundation walls and cold water pipes. Winters are cold and snowy, and melting snow plus spring rain keeps soil against the foundation wet for months. Older homes in towns like Bloomfield, Nutley, Rahway, and New Brunswick often have stone or early concrete foundations that let moisture wick straight through the walls.",
+        ],
+      },
+      {
+        h2: "Your HVAC System Lives in That Moisture",
+        paragraphs: [
+          "In many NJ homes the furnace, the air handler, and much of the ductwork sit in the basement. When the basement runs damp, the system pulls that moist air in through every gap and leaky joint, then delivers it upstairs every time the blower runs. Cool metal ducts also sweat in humid air, and condensation on or inside ductwork gives dust a way to cake on and mold a place to start. A damp basement does not just smell: it turns your heating and cooling system into a distribution network for the problem.",
+        ],
+      },
+      {
+        h2: "Getting the Humidity Under Control",
+        paragraphs: [
+          "The U.S. EPA advises keeping indoor humidity below 60 percent, ideally between 30 and 50 percent. Basements usually need help to get there in a Jersey summer. A properly sized dehumidifier with a drain hose, so no one has to empty a bucket twice a day, is the workhorse fix. Pair it with a cheap humidity gauge so you are managing a number instead of a smell. A dehumidifier treats the symptom, though, so also cut off water at its source. The usual suspects sit outside the house, and most cost little to fix.",
+        ],
+        bullets: [
+          "Clean gutters and extend downspouts so roof water lands several feet from the foundation",
+          "Regrade soil so the ground slopes away from the house",
+          "Wrap cold water pipes and insulate ducts that sweat in summer",
+          "Vent the clothes dryer fully outside, never into the basement",
+          "Run a drain hose from the dehumidifier to a floor drain or sink",
+        ],
+      },
+      {
+        h2: "Insulation, Crawl Spaces, and Sealing the Path",
+        paragraphs: [
+          "Insulation and air sealing decide how much basement air actually reaches your living space. Sealing the rim joist, the band where the house frame meets the foundation, closes one of the biggest leak paths in an older home. Insulating ducts in unconditioned spaces stops the sweating that feeds mold and keeps the air inside them at the temperature you paid for. In homes with a crawl space instead of, or in addition to, a basement, a ground vapor barrier and sealed vents can turn a chronically damp cavity into a dry one. MOMO Air Care handles crawl space and insulation work along with the HVAC side, so the fix can be planned as one job instead of three.",
+        ],
+      },
+      {
+        h2: "When Duct Cleaning Helps, and When It Comes Second",
+        paragraphs: [
+          "Here is the honest order of operations: fix the moisture first, then clean. The U.S. EPA notes that if the conditions that caused mold in a duct system are not corrected, the mold simply comes back after cleaning. Spending money on cleaning while the basement is still damp buys you a few fresh weeks, not a fix, and we would rather not sell you that.",
+          "Once the basement is dry, cleaning makes real sense, because the dust and residue from the damp years are still sitting in the runs. Our $179 whole-home cleaning covers every duct, with a rotary brush driven the full length of each run under vacuum and before and after photos of every single duct, so you can see exactly what came out. If you are not sure which step your house needs first, call (838) 888-2626. We will look at the basement, the ducts, and the equipment, tell you the honest order, and we can usually get out to you within the week.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Will duct cleaning get rid of the musty smell in my house?", a: "Only if the moisture is handled first. Cleaning removes the dust and residue ducts have collected, but if the basement stays damp, the smell returns. Dry the space, then clean, and the result lasts." },
+      { q: "What humidity level should my basement hold?", a: "Aim for the EPA's guidance: below 60 percent relative humidity, ideally 30 to 50 percent. A basic humidity gauge costs little, and a drained dehumidifier can hold that range through a New Jersey summer." },
+      { q: "Can MOMO Air Care handle both the moisture work and the duct cleaning?", a: "Yes. We do crawl space and insulation work, HVAC inspection and repair, and whole-home duct cleaning, so one visit can map the full plan. Call (838) 888-2626 and we can usually schedule within the week." },
+    ],
+    related: ["air-duct-cleaning", "crawl-space-services", "furnace-cleaning"],
+  },
 ];
 
 export function getGuide(slug: string): GuideContent | undefined {

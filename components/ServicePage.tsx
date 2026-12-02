@@ -11,6 +11,8 @@ import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
 import { SITE } from '@/lib/site';
 import type { ServiceContent } from '@/lib/services';
+import { getCombosForService } from '@/lib/cityServices';
+import { getCity } from '@/lib/cities';
 
 const YELLOW = '#FFD400';
 
@@ -259,6 +261,26 @@ export function ServicePage({ svc, otherServices }: { svc: ServiceContent; other
         </section>
 
         {/* Quote form */}
+        {getCombosForService(svc.slug).length > 0 && (
+          <section style={{ maxWidth: '860px', margin: '0 auto', padding: isMobile ? '6px 20px 26px' : '8px 24px 34px' }}>
+            <h2 style={{ fontFamily: 'var(--font-fraunces), serif', fontWeight: 900, fontSize: isMobile ? '1.2rem' : '1.4rem', color: '#111', margin: '0 0 12px' }}>
+              {svc.nav} near you
+            </h2>
+            <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+              {getCombosForService(svc.slug).map((p) => {
+                const c = getCity(p.city);
+                return (
+                  <Link key={p.city} href={`/service-areas/${p.city}/${p.service}`} style={{
+                    fontFamily: 'var(--font-inter), sans-serif', fontWeight: 700, fontSize: '0.78rem', color: '#111',
+                    background: '#FFFBE6', border: '1.5px solid #f0e6b3', borderRadius: '999px',
+                    padding: '8px 15px', textDecoration: 'none',
+                  }}>{c?.name ?? p.city} →</Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
         <section style={{ background: '#F6F6F3', padding: isMobile ? '44px 20px 56px' : '64px 24px 72px' }}>
           <div style={{ maxWidth: '760px', margin: '0 auto' }}>
             <Reveal>

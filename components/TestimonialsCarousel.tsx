@@ -29,7 +29,7 @@ const REVIEWS = [
   },
   {
     name: 'Kevin H.', city: 'Morristown, NJ',
-    text: "Booked the $69 dryer vent special expecting an upsell ambush, got the opposite. Honest crew, did exactly what was promised, showed me the pile of lint they pulled out, and were gone in 45 minutes. This is how you earn a customer for life.",
+    text: "Booked the $98 dryer vent cleaning expecting an upsell ambush, got the opposite. Honest crew, did exactly what was promised, showed me the pile of lint they pulled out, and were gone in 45 minutes. This is how you earn a customer for life.",
   },
 ];
 

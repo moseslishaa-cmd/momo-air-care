@@ -7,14 +7,16 @@ import { StickyBar } from './StickyBar';
 import { QuoteForm } from './Contact';
 import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
-import { SITE } from '@/lib/site';
+import { OFFERS, SITE } from '@/lib/site';
 import type { CityContent } from '@/lib/cities';
+import { getCombosForCity } from '@/lib/cityServices';
+import { getService } from '@/lib/services';
 
 const YELLOW = '#FFD400';
 
 const SERVICE_LINKS = [
-  { label: 'Air Duct Cleaning', href: '/air-duct-cleaning', desc: 'Whole-system deep clean with negative pressure' },
-  { label: 'Dryer Vent Cleaning', href: '/dryer-vent-cleaning', desc: 'Full-line lint removal, from $69' },
+  { label: 'Air Duct Cleaning', href: '/air-duct-cleaning', desc: '$179 whole home, photo-proofed' },
+  { label: 'Dryer Vent Cleaning', href: '/dryer-vent-cleaning', desc: '$98 full-line lint removal' },
   { label: 'Furnace & Blower Cleaning', href: '/furnace-cleaning', desc: 'Blower removed and cleaned blade by blade' },
   { label: 'Crawl Space & Insulation', href: '/crawl-space-services', desc: 'Cleanup, removal, and fresh installation' },
   { label: 'HVAC Repair & Inspection', href: '/hvac-repair-inspection', desc: 'Airflow diagnostics and honest findings' },
@@ -240,7 +242,22 @@ export function CityPage({ city }: { city: CityContent }) {
         {/* Services in city */}
         <section style={{ maxWidth: '900px', margin: '0 auto', padding: isMobile ? '40px 20px' : '56px 24px' }}>
           <Reveal>
-            <h2 style={{ fontFamily: 'var(--font-fraunces), serif', fontWeight: 900, fontSize: isMobile ? '1.5rem' : '1.9rem', color: '#111', margin: '0 0 20px', textAlign: 'center' }}>
+            <div style={{
+                display: 'flex', flexDirection: isMobile ? 'column' : 'row', gap: '10px',
+                marginBottom: '18px',
+              }}>
+                {[OFFERS.duct, OFFERS.dryer].map((o) => (
+                  <a key={o.label} href={o === OFFERS.duct ? '/air-duct-cleaning' : '/dryer-vent-cleaning'} style={{
+                    flex: 1, display: 'block', textDecoration: 'none',
+                    background: '#111', borderRadius: '14px', padding: '14px 18px',
+                    border: '1.5px solid rgba(255,212,0,0.4)',
+                  }}>
+                    <span style={{ display: 'block', fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '1rem', letterSpacing: '0.05em', color: '#FFD400', textTransform: 'uppercase' }}>{o.label}</span>
+                    <span style={{ display: 'block', fontFamily: 'var(--font-inter), sans-serif', fontSize: '0.76rem', color: 'rgba(255,255,255,0.7)', marginTop: '3px', lineHeight: 1.5 }}>{o.detail}</span>
+                  </a>
+                ))}
+              </div>
+              <h2 style={{ fontFamily: 'var(--font-fraunces), serif', fontWeight: 900, fontSize: isMobile ? '1.5rem' : '1.9rem', color: '#111', margin: '0 0 20px', textAlign: 'center' }}>
               Services available in {city.name}
             </h2>
           </Reveal>
@@ -258,6 +275,21 @@ export function CityPage({ city }: { city: CityContent }) {
               </Reveal>
             ))}
           </div>
+        
+          {getCombosForCity(city.slug).length > 0 && (
+            <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginTop: '16px' }}>
+              {getCombosForCity(city.slug).map((p) => {
+                const s = getService(p.service);
+                return (
+                  <Link key={p.service} href={`/service-areas/${p.city}/${p.service}`} style={{
+                    fontFamily: 'var(--font-inter), sans-serif', fontWeight: 700, fontSize: '0.78rem', color: '#111',
+                    background: '#FFFBE6', border: '1.5px solid #f0e6b3', borderRadius: '999px',
+                    padding: '8px 15px', textDecoration: 'none',
+                  }}>{s?.nav} in {city.name} →</Link>
+                );
+              })}
+            </div>
+          )}
         </section>
 
         {/* City FAQ */}

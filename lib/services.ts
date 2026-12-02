@@ -25,13 +25,13 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'air-duct-cleaning',
     nav: 'Air Duct Cleaning',
-    metaTitle: 'Air Duct Cleaning in New Jersey',
+    metaTitle: 'Air Duct Cleaning in New Jersey: $179 Whole Home',
     metaDescription:
-      'Whole-home air duct cleaning across North & Central New Jersey. Negative-pressure equipment, every vent and trunk line, before/after photos. Free quotes, call (838) 888-2626.',
+      '$179 whole-home air duct cleaning in New Jersey. Every duct, rotary brush the full run, before/after photos of each duct. Call (838) 888-2626.',
     eyebrow: 'Air Duct Cleaning',
     h1: 'Air Duct Cleaning That Reaches Every Line',
     lead:
-      'Your duct system quietly collects dust, pet dander, pollen, and construction debris for years, and your HVAC pushes air through it every single day. Our whole-system cleaning removes that buildup at the source with truck-grade negative-pressure equipment, so the air moving through your home flows through clean metal, not years of settled dust.',
+      'One flat price, the whole house: $179 covers air duct cleaning for every duct in your home. We connect a negative-pressure vacuum, then drive a rotary brush head through the full length of each duct, supply and return, so buildup is scrubbed loose and captured instead of settling back. When we finish, you get before and after photos of every single duct, not a sample, so you can see exactly what you paid for.',
     signsTitle: 'Signs your ducts may need cleaning',
     signs: [
       'Visible dust puffing from vents when the system turns on',
@@ -68,9 +68,10 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     ],
     media: { type: 'image', src: '/service-airduct.jpg' },
     faqs: [
-      { q: 'How long does a full air duct cleaning take?', a: 'Most homes take 2–4 hours depending on size and the number of vents. We work carefully, every line gets the same attention.' },
+      { q: 'What exactly does the $179 cover?', a: 'Every duct in the home: each supply and return line gets the rotary brush through its full length under vacuum, and you receive before/after photos of every duct. One flat price for the whole house, not per vent.' },
+      { q: 'How long does a full air duct cleaning take?', a: 'Most homes take 2-4 hours depending on size and the number of vents. We work carefully, every line gets the same attention.' },
       { q: 'Will it make a mess in my house?', a: 'No. The system stays under negative pressure the entire time, so dislodged dust is pulled into our equipment instead of your rooms. We also protect floors and corners.' },
-      { q: 'How often should ducts be cleaned?', a: 'Every 1–2 years for most homes. Homes with pets, allergies, or recent renovation benefit from annual cleaning.' },
+      { q: 'How often should ducts be cleaned?', a: 'Every 1-2 years for most homes. Homes with pets, allergies, or recent renovation benefit from annual cleaning.' },
       { q: 'Do you clean the return ducts too?', a: 'Yes, returns collect the most debris of any part of the system, and they are always included.' },
       { q: 'Will this help my allergies?', a: 'We do not make medical claims. Cleaning may help reduce the accumulated dust, dander, and pollen that circulate from the duct system, which many customers find noticeable.' },
     ],
@@ -78,9 +79,9 @@ export const SERVICES_CONTENT: ServiceContent[] = [
   {
     slug: 'dryer-vent-cleaning',
     nav: 'Dryer Vent Cleaning',
-    metaTitle: 'Dryer Vent Cleaning in New Jersey. $69 Special',
+    metaTitle: 'Dryer Vent Cleaning in New Jersey: $98 Flat',
     metaDescription:
-      'Dryer vent cleaning from $69 across North & Central New Jersey. Clear packed lint, dry clothes faster, reduce fire risk. Same-week appointments, call (838) 888-2626.',
+      '$98 dryer vent cleaning across North & Central New Jersey. Clear packed lint, dry clothes faster, reduce fire risk. Same-week appointments, call (838) 888-2626.',
     eyebrow: 'Dryer Vent Cleaning',
     h1: 'Dryer Vent Cleaning. Fast, Thorough, From $69',
     lead:
@@ -121,8 +122,8 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     ],
     media: { type: 'image', src: '/service-dryer.jpg' },
     faqs: [
-      { q: 'How often should the dryer vent be cleaned?', a: 'Once a year for most homes, every 6–9 months for large families, pet owners, or long/roof-terminating vent runs.' },
-      { q: 'How long does it take?', a: 'Usually 30–60 minutes depending on the length and route of the vent line.' },
+      { q: 'How often should the dryer vent be cleaned?', a: 'Once a year for most homes, every 6-9 months for large families, pet owners, or long/roof-terminating vent runs.' },
+      { q: 'How long does it take?', a: 'Usually 30-60 minutes depending on the length and route of the vent line.' },
       { q: 'My dryer is new. Do I still need this?', a: 'Yes, the vent line belongs to the house, not the dryer. A new dryer pushing into a clogged line still runs hot and slow.' },
       { q: 'Can you fix a damaged vent line?', a: 'We flag crushed, disconnected, or code-risk lines with photos during inspection and will recommend the right fix before any extra work.' },
       { q: 'Is the $69 special really $69?', a: 'Yes, standard single-line cleanings at accessible terminations are $69. If your setup needs more (unusually long runs, roof access), we tell you the exact price before we start.' },
@@ -175,8 +176,8 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     media: { type: 'image', src: '/service-furnace.jpg' },
     faqs: [
       { q: 'Is this the same as an HVAC tune-up?', a: 'No. This is a deep cleaning service for the blower and cabinet. We do not perform licensed repair, gas, or refrigerant work, and we will never pretend a cleaning replaces a needed repair.' },
-      { q: 'How often should the blower be cleaned?', a: 'Every 2–3 years for most systems, or sooner if you can see buildup on the blades or airflow has dropped.' },
-      { q: 'Will my heat be off for long?', a: 'The system is off only during the service itself, typically 1–2 hours.' },
+      { q: 'How often should the blower be cleaned?', a: 'Every 2-3 years for most systems, or sooner if you can see buildup on the blades or airflow has dropped.' },
+      { q: 'Will my heat be off for long?', a: 'The system is off only during the service itself, typically 1-2 hours.' },
       { q: 'Do you clean the coil too?', a: 'Yes, evaporator coil cleaning is available and often pairs well with blower service. Ask when you book.' },
       { q: 'Can this fix a noisy furnace?', a: 'If the noise comes from dirt-imbalanced blades, cleaning usually helps noticeably. If we find a mechanical fault instead, we tell you honestly, no invented repairs.' },
     ],
@@ -282,7 +283,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     faqs: [
       { q: 'Is this the same as a furnace tune-up?', a: 'It covers more. A tune-up focuses on the furnace itself; our inspection covers the full air side, ducts, blower, filter, vents, and airflow, plus cleaning and minor repairs where needed.' },
       { q: 'Do you repair furnaces and air conditioners?', a: 'We handle the air side: blower cleaning, airflow restoration, duct repairs, and minor component fixes. For major mechanical or refrigerant work, we document the issue and tell you exactly what to ask a specialist for.' },
-      { q: 'How long does an inspection take?', a: 'Usually 60–90 minutes for a full system check, including the written summary and photos.' },
+      { q: 'How long does an inspection take?', a: 'Usually 60-90 minutes for a full system check, including the written summary and photos.' },
       { q: 'What if you find nothing wrong?', a: "Then you'll know that, with photos to prove it. We'd rather tell you your system is fine than invent work." },
       { q: 'Can you do the inspection and a duct cleaning in one visit?', a: 'Yes, and most customers combine them. The inspection confirms whether a cleaning is actually needed before any work starts.' },
     ],
@@ -352,7 +353,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
       "When a furnace is past saving, the install matters more than the brand on the box. An oversized unit short-cycles and wears out early; a sloppy connection to old ductwork wastes the efficiency you paid for. We measure your home, size the system honestly, connect it properly to clean ducts, and test the whole thing under load before we leave, with photos of every step.",
     signsTitle: 'Signs it may be replacement time',
     signs: [
-      'The furnace is 15–20+ years old and repairs are getting frequent',
+      'The furnace is 15-20+ years old and repairs are getting frequent',
       'A repair quote approaching half the cost of a new unit',
       'Heat exchanger damage or repeated CO concerns',
       'Rooms never reach temperature even after repairs',

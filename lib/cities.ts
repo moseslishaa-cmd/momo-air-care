@@ -417,6 +417,206 @@ export const CITIES_CONTENT: CityContent[] = [
       { q: "Can you look at our furnace before the holidays?", a: "We would be glad to. Fall books up quickly in Westfield, so call a week or two ahead and we can usually find a same-week slot." },
     ],
   },
+  {
+    slug: "bloomfield",
+    name: "Bloomfield",
+    blurb: "Cleaner air for Bloomfield's older homes",
+    heroImg: '/city-bloomfield.jpg',
+    variant: "dark-card",
+    spotlight: {
+      title: "Ducts Added to Pre-War Homes",
+      body: "A large share of Bloomfield houses were built for radiator heat, then had forced-air furnaces and central AC added in the 1960s through the 1990s. Those retrofit ducts bend through old joist bays and wall cavities, and most have never been opened since the day they were installed. Decades of dust sit inside them.",
+      points: ["Rotary brush reaches every bend in retrofit ductwork", "Before and after photos prove each duct came clean", "One flat price for the whole home"],
+    },
+    metaTitle: "Air Duct & Dryer Vent Cleaning in Bloomfield, NJ",
+    metaDescription:
+      "Whole-home air duct cleaning and $98 dryer vent cleaning in Bloomfield, NJ. Before and after photos of every duct. Call MOMO Air Care at (838) 888-2626.",
+    intro:
+      "Bloomfield's housing runs the full range of older New Jersey construction: 1920s colonials near Watsessing Park, two-family homes off Bloomfield Avenue, and postwar Capes up in Brookdale. Many of these houses started with radiators and picked up forced-air systems decades later, which means ducts squeezed through old framing that have never been opened and cleaned. MOMO Air Care cleans every duct in the home for $179, running a rotary brush head the full length of each duct under vacuum, and sends you before and after photos of every single one. We serve all of Bloomfield with same-week scheduling. Call (838) 888-2626.",
+    localNote:
+      "Bloomfield basements tend to run damp in July and August, and a furnace blower pulls that humid basement air through the return side. Clean ducts and a clean blower keep that musty smell out of the bedrooms.",
+    neighborhoods: ["Brookdale", "Watsessing", "Halcyon Park", "Oak View", "Bloomfield Center", "Ampere North"],
+    faqs: [
+      { q: "Do you clean ducts in Bloomfield two-family homes?", a: "Yes. We clean each unit's system separately and photograph every duct in both, so each household sees exactly what came out of its own vents. Landlords and owner-occupants both book us this way." },
+      { q: "My Bloomfield colonial still has some radiators. Is duct cleaning worth it?", a: "If part of the house runs on forced air or central AC, yes. Retrofitted ducts in older homes are usually the dirtiest we see, because they were never cleaned after installation." },
+      { q: "How much is dryer vent cleaning in Bloomfield?", a: "Dryer vent cleaning is $98. We clear the full run from the dryer to the exterior exit, which matters in older Bloomfield homes where vents travel a long way through the basement." },
+    ],
+  },
+  {
+    slug: "nutley",
+    name: "Nutley",
+    blurb: "Fresh air for Nutley's classic homes",
+    heroImg: '/city-nutley.jpg',
+    variant: "yellow-band",
+    spotlight: {
+      title: "The Long Basement Dryer Run",
+      body: "Nutley's compact pre-war homes almost always keep the washer and dryer in the basement, far from an exterior wall. The vent line snakes across the ceiling, turns several corners, and only then reaches daylight. Every corner slows the airflow and traps lint, which is why dryers here run hot and towels take two cycles.",
+      points: ["Full run cleared, dryer to exterior exit, for $98", "Every elbow and corner brushed, not just the ends", "Shorter dry times and a cooler running machine"],
+    },
+    metaTitle: "Air Duct & Dryer Vent Cleaning in Nutley, NJ",
+    metaDescription:
+      "MOMO Air Care cleans air ducts and dryer vents across Nutley, NJ. $98 dryer vent cleaning, photos of every duct. Same-week visits. Call (838) 888-2626.",
+    intro:
+      "Nutley grew up fast in the 1910s and 1920s, and the town is still full of the Dutch Colonials, foursquares, and tidy two-story homes from that era, set close together on compact lots. Houses like these hold on to dust: original framing, plaster walls, and ductwork added long after the house was built. MOMO Air Care cleans every duct in the home for $179, driving a rotary brush head the full length of each run under vacuum, with before and after photos of every duct. We schedule Nutley visits within the week, from Yantacaw to Avondale. Call (838) 888-2626.",
+    localNote:
+      "In most older Nutley homes the laundry sits in the basement, so the dryer vent runs a long way before it reaches outside air. After a cold snowy winter of heavy loads, those long runs are usually packed with lint.",
+    neighborhoods: ["Yantacaw", "Spring Garden", "Radcliffe", "Avondale", "Kingsland Manor", "Downtown Nutley"],
+    faqs: [
+      { q: "How much does dryer vent cleaning cost in Nutley?", a: "It is $98, and it covers the whole run from the dryer connection to the outside exit. In Nutley's older homes that run often crosses most of the basement ceiling." },
+      { q: "Can you clean ducts in a 1920s Nutley house without damaging plaster?", a: "Yes. We work through the existing vent openings and the main trunk lines, so there is no cutting into plaster walls or ceilings. The rotary brush travels inside the duct itself." },
+      { q: "Do you serve all of Nutley?", a: "Yes, every section of the township, from Yantacaw and Spring Garden down to Avondale and Kingsland Manor. Most Nutley appointments are available within the same week you call." },
+    ],
+  },
+  {
+    slug: "livingston",
+    name: "Livingston",
+    blurb: "Even, clean airflow on every level",
+    heroImg: '/city-livingston.jpg',
+    variant: "split",
+    spotlight: {
+      title: "Sixty-Year-Old Ducts, Three Levels",
+      body: "The classic Livingston split-level sends one duct system across three staggered floors, and the original sheet metal from the 1950s and 1960s is still doing the work in most homes. Decades of dust narrow the runs, so the family room freezes while the bedrooms bake. A full-length cleaning restores the airflow the system was designed for.",
+      points: ["Every duct brushed end to end under vacuum", "Photo proof for each run on all levels", "Helps heating and cooling reach the farthest rooms"],
+    },
+    metaTitle: "Air Duct Cleaning in Livingston, NJ | MOMO Air Care",
+    metaDescription:
+      "Air duct cleaning with photo proof of every duct, plus $98 dryer vent cleaning in Livingston, NJ. Call MOMO Air Care at (838) 888-2626 for same-week visits.",
+    intro:
+      "Livingston filled in during the 1950s and 1960s, and the split-levels, ranches, and expanded colonials from those years still make up most of the township. Nearly all of them run central heat and air through ductwork that is now sixty or seventy years old. MOMO Air Care cleans every duct in the home for $179: a rotary brush head travels the full length of each duct under vacuum, and you get before and after photos of every one. From Riker Hill to Collins, we book Livingston homes on a same-week basis. Call (838) 888-2626 to set a time.",
+    localNote:
+      "Livingston's humid summers are hard on split-levels: the lowest rooms turn clammy while upstairs bedrooms stay warm. Clean ducts and a clean blower help the system push air evenly to all three levels.",
+    neighborhoods: ["Riker Hill", "Burnet Hill", "Collins", "Hillside", "Broadlawn", "Livingston Town Center"],
+    faqs: [
+      { q: "We just renovated our Livingston home. Should we clean the ducts?", a: "Yes, renovation dust is the most common reason Livingston homeowners call us. Drywall and sanding dust settle deep in the ducts and keep blowing back out for months if left there." },
+      { q: "Can duct cleaning help uneven temperatures in a split-level?", a: "It often helps. Lint, dust, and crushed flex lines restrict airflow to the farthest rooms. We clean every run and point out any damaged sections we find along the way." },
+      { q: "Do you service heat pumps and mini-splits in Livingston?", a: "Yes. Many Livingston additions and converted garages use mini-splits, and we handle cleaning, inspection, and repair for them, along with the main ducted system in the rest of the house." },
+    ],
+  },
+  {
+    slug: "summit",
+    name: "Summit",
+    blurb: "Thorough care for Summit's grand homes",
+    heroImg: '/city-summit.jpg',
+    variant: "bordered",
+    spotlight: {
+      title: "A Century of Renovations, One System",
+      body: "Summit homes built in the early 1900s have usually been renovated three or four times, and every renovation left its mark inside the ducts: plaster dust, sawdust, insulation fibers. The system keeps circulating that history through the house. Opening every run, brushing it full length, and photographing the result is the only way to truly reset it.",
+      points: ["Multi-system homes covered under one whole-home price", "Renovation debris brushed out of every duct run", "Before and after photos document the whole job"],
+    },
+    metaTitle: "Dryer Vent & Air Duct Cleaning in Summit, NJ",
+    metaDescription:
+      "Duct cleaning for Summit's larger older homes, with before and after photos of every duct. Dryer vents too. Call MOMO Air Care at (838) 888-2626.",
+    intro:
+      "Summit's housing stock leans old and large: Victorian and shingle-style houses from the resort era near downtown, center-hall colonials across the Northside, and newer construction mixed in along the way. Big older homes like these often run two or three separate systems, with air handlers tucked into attics and basements and ductwork threaded through a century of renovations. MOMO Air Care cleans every duct in the home for $179, brushing each run full-length under vacuum and documenting every duct with before and after photos. We schedule Summit visits on a same-week basis. Call (838) 888-2626.",
+    localNote:
+      "Many Summit houses from the early 1900s still heat with radiators and cool with ducted systems added later in the attic. Those cooling-only ducts collect dust all winter, then blow it around on the first hot day of June.",
+    neighborhoods: ["Northside", "Downtown Summit", "Brayton section", "Franklin section", "Lincoln-Hubbard section", "Canoe Brook area"],
+    faqs: [
+      { q: "Our Summit home has two separate HVAC systems. Can you clean both?", a: "Yes. Our whole-home cleaning covers every duct in the house, whichever system it belongs to. Each duct gets the full rotary brush treatment and its own before and after photos." },
+      { q: "Can you reach ducts from an attic air handler?", a: "Yes. Attic systems are common in Summit, and we clean those runs the same way, full length under vacuum. We protect attic access points and leave the space as we found it." },
+      { q: "How often should a large Summit home have its dryer vent cleaned?", a: "Once a year is a good rule, and our dryer vent cleaning is $98. Larger homes often have second-floor laundry rooms with long vertical vent runs, which clog faster than short ones." },
+    ],
+  },
+  {
+    slug: "cranford",
+    name: "Cranford",
+    blurb: "River town charm, healthy home air",
+    heroImg: '/city-cranford.jpg',
+    variant: "dark-card",
+    spotlight: {
+      title: "Air Care for a River Town",
+      body: "The Rahway River gives Cranford its character and, some years, its basement water. Furnaces, ducts, and dryer runs that live below grade here deserve extra attention. We look for rust, sediment, and moisture damage on every visit, clean what water left behind, and help rebuilt basements breathe clean again.",
+      points: ["Below-grade ducts checked for rust and storm sediment", "Post-flood cleanings that remove odors, not mask them", "Honest advice on replacing equipment water has reached"],
+    },
+    metaTitle: "Air Duct & Dryer Vent Cleaning in Cranford, NJ",
+    metaDescription:
+      "Air duct and dryer vent cleaning for Cranford's river town homes, furnace and AC service too. Call MOMO Air Care at (838) 888-2626 for a same-week visit.",
+    intro:
+      "Cranford grew up along the Rahway River, and its homes show it: Victorians and colonials near the downtown train station, Sears kit houses in Sunny Acres, and capes and splits on the quieter streets toward the Clark line. Most of them keep the furnace, the ductwork, and the laundry in the basement, which in this town has sometimes meant water. MOMO Air Care cleans air ducts and dryer vents, services furnaces and AC, and installs heat pumps across Cranford. Our $179 whole-home duct cleaning covers every duct in the house, with before and after photos of each one. Call (838) 888-2626.",
+    localNote:
+      "Cranford basements have met the Rahway River more than once, and plenty of furnaces and duct runs here were replaced after past storms. We check below-grade systems for rust and lingering moisture on every visit.",
+    neighborhoods: ["Downtown Cranford", "Indian Village", "Sunny Acres", "Osceola Park", "Lincoln Park", "Fairview Manor"],
+    faqs: [
+      { q: "Our basement flooded during a past storm. Should the ducts be checked?", a: "Yes. Ducts and furnaces that sat in floodwater can hold sediment, rust, and odors long after the cleanup. We inspect below-grade runs, clean what can be saved, and tell you plainly what cannot." },
+      { q: "How much is dryer vent cleaning in Cranford?", a: "Dryer vent cleaning is $98. We clean the full run from the dryer to the exterior hood and verify airflow at the end, which matters in basement-laundry homes like Cranford's." },
+      { q: "Do you work on the Sears kit houses in Sunny Acres?", a: "Often, and we enjoy them. These 1920s homes have tight joist bays and retrofit ductwork, so we adjust our equipment and work carefully around original plaster and trim." },
+    ],
+  },
+  {
+    slug: "piscataway",
+    name: "Piscataway",
+    blurb: "Boom-era homes, Rutgers roots, clean air",
+    heroImg: '/city-piscataway.jpg',
+    variant: "yellow-band",
+    spotlight: {
+      title: "Original Ductwork, Six Decades Later",
+      body: "Most of Piscataway went up in one great wave, and the ductwork from that era is still on the job. Sixty-year-old sheet metal loosens at the joints, leaks into joist bays, and carries decades of dust. We clean it gently, seal what we find loose, and tell you honestly when a section needs more than cleaning.",
+      points: ["Gentle rotary cleaning suited to aging sheet metal ducts", "Loose joints sealed before conditioned air escapes the system", "Straight answers on when ductwork deserves replacement"],
+    },
+    metaTitle: "Air Duct & Dryer Vent Cleaning in Piscataway, NJ",
+    metaDescription:
+      "Duct and dryer vent cleaning for Piscataway homes and Society Hill townhomes. Furnace and AC service too. Call MOMO Air Care at (838) 888-2626.",
+    intro:
+      "Piscataway filled out in the 1960s and 70s, and the ranches, split-levels, and colonials from that boom still line New Market, Randolphville, and North Stelton. Many run on their original ductwork. Add the townhomes and condos of Society Hill and the rentals that serve Rutgers families, and you get a township with every kind of heating and cooling need. MOMO Air Care cleans air ducts and dryer vents, repairs furnaces and AC, and installs heat pumps across Piscataway. Our $179 whole-home duct cleaning covers every duct in the house and includes before and after photos. Call (838) 888-2626 to schedule a same-week visit.",
+    localNote:
+      "Many Piscataway homes from the 1960s boom still run their original sheet metal ductwork. After sixty years of summers and winters, joints loosen and dust settles deep, so a careful cleaning makes a difference you can feel.",
+    neighborhoods: ["New Market", "Society Hill", "Possumtown", "Randolphville", "North Stelton", "Arbor", "Fieldville"],
+    faqs: [
+      { q: "Do you service Society Hill townhomes and condos?", a: "Yes, regularly. Utility closets there are compact and many furnaces date to the original construction, so we bring the right equipment and coordinate with associations when access requires it." },
+      { q: "How much does dryer vent cleaning cost in Piscataway?", a: "It is $98, whether the run is a short ground-floor exit or a longer basement line. If the dryer has been slow to finish loads, cleaning usually restores normal drying times." },
+      { q: "We rent our Piscataway house to Rutgers students. Can you work with tenants?", a: "Yes. With your okay we schedule directly with tenants, service the ducts, dryer vent, or furnace, and send you a written record of what was done." },
+    ],
+  },
+  {
+    slug: "parsippany",
+    name: "Parsippany",
+    blurb: "Lake sections, leafy hills, clean air",
+    heroImg: '/city-parsippany.jpg',
+    variant: "split",
+    spotlight: {
+      title: "Lake Cottages, Year-Round Homes",
+      body: "Whole sections of Parsippany began as summer colonies, and the houses still carry the story: bungalows with added second floors, heating systems installed in stages, and crawl spaces that were never meant for winter. We clean the retrofit ducts, insulate the crawl spaces, and help lake cottages hold their heat like the year-round homes they became.",
+      points: ["Retrofit duct runs cleaned through tight crawl spaces", "Crawl space insulation that keeps bungalow floors warm", "Heating sized for real Morris County winters"],
+    },
+    metaTitle: "Air Duct & Dryer Vent Cleaning in Parsippany, NJ",
+    metaDescription:
+      "Duct and dryer vent cleaning for Parsippany, Lake Hiawatha, and Mount Tabor homes. Call MOMO Air Care at (838) 888-2626 for a same-week visit.",
+    intro:
+      "Parsippany is a township of sections, and each one was built its own way. Lake Hiawatha and Lake Parsippany began as summer lake colonies, and many of their bungalows were winterized room by room over the decades. Mount Tabor's Victorian cottages sit nearly porch to porch, while Troy Hills and Powder Mill carry the colonials and split-levels of the post-war years. MOMO Air Care serves them all with air duct and dryer vent cleaning, furnace and AC repair, and heat pump installation sized for Morris County winters. Call (838) 888-2626 and tell us which section you call home.",
+    localNote:
+      "Converted lake bungalows in Lake Hiawatha and Lake Parsippany often heat through ducts added long after the house was built. Those retrofit runs squeeze through tight crawl spaces, so they collect dust quickly and reward a thorough cleaning.",
+    neighborhoods: ["Lake Hiawatha", "Lake Parsippany", "Mount Tabor", "Troy Hills", "Powder Mill", "Rainbow Lakes", "Glacier Hills"],
+    faqs: [
+      { q: "Our Lake Hiawatha bungalow was winterized decades ago. Can you check how it is holding up?", a: "Gladly. We inspect the crawl space, the insulation, and any retrofit ductwork, then give you a plain list of what is working, what leaks heat, and what is worth fixing first." },
+      { q: "Can you heat and cool a Mount Tabor cottage without big ductwork?", a: "Yes. Mini-splits suit these small Victorians well. We size each unit to the actual rooms and route lines carefully, because these cottages sit close together and their trim deserves respect." },
+      { q: "What does dryer vent cleaning cost in Parsippany?", a: "It is $98 for the full line, cleaned from the dryer to the outside termination. Lake-section homes with additions often have longer runs than their owners expect, and we clean all of it." },
+    ],
+  },
+  {
+    slug: "rahway",
+    name: "Rahway",
+    blurb: "Arts district energy, pre-war comfort",
+    heroImg: '/city-rahway.jpg',
+    variant: "bordered",
+    spotlight: {
+      title: "Careful Work on Close-Set Blocks",
+      body: "Rahway's older streets were laid out when houses stood shoulder to shoulder, and service work here has to respect that. We carry equipment through narrow driveways without scraping siding, place condensers where they will not hum at a neighbor's window, and leave shared fences and side yards exactly as we found them.",
+      points: ["Equipment moved carefully through narrow shared driveways", "Condensers placed with the neighbors' windows in mind", "Side-yard vent hoods cleaned and checked for proper closure"],
+    },
+    metaTitle: "Dryer Vent & Air Duct Cleaning in Rahway, NJ",
+    metaDescription:
+      "Air duct and dryer vent cleaning for Rahway's pre-war homes and downtown apartments. Call MOMO Air Care at (838) 888-2626. Same-week visits available.",
+    intro:
+      "Rahway packs real variety into four square miles: 1920s colonials and capes on tree-lined blocks, two-family homes near the river, and new apartment buildings rising around the train station and the arts district. Most of the older houses sit close to their neighbors, with narrow driveways and basements that hold the furnace, the ductwork, and the laundry. MOMO Air Care works comfortably in those tight spaces. We clean air ducts and dryer vents, service furnaces and AC, and install heat pumps. Our $179 whole-home duct cleaning covers every duct and comes with before and after photos of each run. Call (838) 888-2626.",
+    localNote:
+      "On Rahway's close-set blocks, many dryer vents exit into narrow side yards just steps from the neighbor's house. When those hoods clog, moist air lingers between the homes, so we verify the flap opens and seals properly.",
+    neighborhoods: ["Downtown Rahway", "The Arts District", "Milton Lake", "Cape Cod section", "East Rahway", "Transit Village"],
+    faqs: [
+      { q: "Our houses are close together and the dryer vent exits the side wall. Can you still clean it?", a: "Yes. Tight side yards are normal in Rahway and we work in them all the time. Dryer vent cleaning is $98, including the exterior hood and an airflow check." },
+      { q: "We live in a new apartment near the train station. Do you service those buildings?", a: "Yes. We clean in-unit ducts and dryer vents in Rahway's newer buildings and can provide the insurance paperwork management companies ask for before work begins." },
+      { q: "Our 1920s colonial has radiators downstairs and ducts in the attic. Is that normal?", a: "Very common in Rahway. Cooling was often added through attic ductwork years later. We clean those attic runs, check their insulation, and service both systems in one visit." },
+    ],
+  },
 ];
 
 export function getCity(slug: string): CityContent | undefined {

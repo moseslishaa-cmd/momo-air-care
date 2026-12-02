@@ -1,5 +1,12 @@
 # AI_HANDOFF — MOMO Air Care Website
 
+## !! LEAD ENGINE 2026-12-02 !!
+Published offers (owner-stated, single source lib/site.ts OFFERS): $179 whole-home duct
+cleaning / $98 dryer vent. 24 combo pages at /service-areas/{city}/{service}
+(lib/cityServices.ts + CityServicePage.tsx), all 24 cities have pages, 10 guides.
+GA4 ready (NEXT_PUBLIC_GA4_ID env; TrackCalls + lib/track.ts events; email subject carries
+source page). See SEO_PLAN.md Phase 4. Never change prices without the owner's word.
+
 ## !! BOOKING REQUIREMENTS 2026-11-30 (owner request) !!
 No lead may be submitted without phone, service address, preferred day, AND time window.
 Enforced three ways: HTML required fields, JS guards in both forms, and server-side 400s

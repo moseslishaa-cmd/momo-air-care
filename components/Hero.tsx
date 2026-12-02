@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
 import { SITE } from '@/lib/site';
@@ -102,6 +103,20 @@ export function Hero() {
         padding: isMobile ? '44px 20px 210px' : '96px 24px 110px',
       }}>
         <div style={{ maxWidth: isMobile ? '100%' : '540px' }}>
+          <Reveal>
+            <Link href="/air-duct-cleaning" style={{
+              display: 'inline-flex', alignItems: 'center', gap: '8px',
+              background: '#111', borderRadius: '999px', textDecoration: 'none',
+              padding: '8px 18px', marginBottom: '18px',
+              border: '1.5px solid rgba(255,212,0,0.5)',
+            }}>
+              <span style={{ fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.72rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: '#FFD400' }}>
+                $179 Whole-Home Duct Cleaning
+              </span>
+              <span aria-hidden="true" style={{ color: '#FFD400', fontSize: '0.8rem' }}>→</span>
+            </Link>
+          </Reveal>
+
           <Reveal delay={0.06}>
             <h1 style={{
               fontFamily: 'var(--font-fraunces), serif', fontWeight: 900,

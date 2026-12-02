@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { SERVICES_CONTENT } from '@/lib/services';
 import { CITIES_CONTENT } from '@/lib/cities';
 import { GUIDES_CONTENT } from '@/lib/guides';
+import { CITY_SERVICES_CONTENT } from '@/lib/cityServices';
 import { SITE } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -31,6 +32,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
+  const comboPages: MetadataRoute.Sitemap = CITY_SERVICES_CONTENT.map((p) => ({
+    url: `${SITE.url}/service-areas/${p.city}/${p.service}`,
+    lastModified: now,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }));
+
   const cityPages: MetadataRoute.Sitemap = CITIES_CONTENT.map((c) => ({
     url: `${SITE.url}/service-areas/${c.slug}`,
     lastModified: now,
@@ -38,5 +46,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticPages, ...servicePages, ...cityPages, ...guidePages];
+  return [...staticPages, ...servicePages, ...cityPages, ...comboPages, ...guidePages];
 }

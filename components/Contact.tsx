@@ -4,6 +4,7 @@ import { useMemo, useState } from 'react';
 import { GlowCard } from './GlowCard';
 import { useIsMobile } from './useIsMobile';
 import { AddressAutocomplete } from './AddressAutocomplete';
+import { trackLead } from '@/lib/track';
 import { buildDays, TIME_WINDOWS } from '@/lib/scheduling';
 import { SITE } from '@/lib/site';
 
@@ -83,6 +84,7 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
       });
       const json = await res.json().catch(() => null);
       if (res.ok && json?.ok) {
+        trackLead(page);
         setStatus('success');
         form.reset();
         setService('');
@@ -98,6 +100,7 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
         });
         const dj = await direct.json().catch(() => null);
         if (dj && (dj.success === true || dj.success === 'true')) {
+          trackLead(page);
           setStatus('success');
           form.reset();
           setService('');

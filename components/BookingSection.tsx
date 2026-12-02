@@ -10,9 +10,9 @@ import { buildDays, TIME_WINDOWS } from '@/lib/scheduling';
 import { AddressAutocomplete } from './AddressAutocomplete';
 
 const SERVICES = [
-  { label: 'Air Duct Cleaning', img: '/service-airduct.jpg' },
-  { label: 'Dryer Vent Cleaning', img: '/service-dryer.jpg' },
-  { label: 'HVAC Repair & Inspection', img: '/service-furnace.jpg' },
+  { label: 'Air Duct Cleaning', img: '/service-airduct.jpg', note: '$179 whole home' },
+  { label: 'Dryer Vent Cleaning', img: '/service-dryer.jpg', note: '$98 flat' },
+  { label: 'HVAC Repair & Inspection', img: '/service-furnace.jpg', note: '' },
 ];
 
 const PROPERTY_TYPES = ['House', 'Townhome', 'Condo / Apartment', 'Commercial'];
@@ -288,6 +288,14 @@ export function BookingSection() {
                                     loading="lazy"
                                     style={{ width: '100%', aspectRatio: '16/9', objectFit: 'cover', display: 'block' }}
                                   />
+                                  {s.note && (
+                                    <span style={{
+                                      position: 'absolute', top: '10px', left: '10px',
+                                      background: '#111', color: YELLOW, borderRadius: '999px',
+                                      padding: '5px 12px', fontFamily: 'var(--font-oswald), sans-serif',
+                                      fontWeight: 700, fontSize: '0.7rem', letterSpacing: '0.08em', textTransform: 'uppercase',
+                                    }}>{s.note}</span>
+                                  )}
                                   {selected && (
                                     <span style={{
                                       position: 'absolute', top: '8px', right: '8px',
