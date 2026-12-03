@@ -36,10 +36,8 @@ function CompareCard({ pair, isMobile }: { pair: BeforeAfterPair; isMobile: bool
   };
 
   const labelStyle: React.CSSProperties = {
-    position: 'absolute', top: '14px', zIndex: 3,
-    fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700,
-    fontSize: '0.68rem', letterSpacing: '0.16em', textTransform: 'uppercase',
-    borderRadius: '999px', padding: '6px 13px', pointerEvents: 'none',
+    position: 'absolute', top: '12px', zIndex: 3, height: '38px', width: 'auto',
+    pointerEvents: 'none', filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.35))',
   };
 
   return (
@@ -80,8 +78,10 @@ function CompareCard({ pair, isMobile }: { pair: BeforeAfterPair; isMobile: bool
           />
         </div>
 
-        <span style={{ ...labelStyle, left: '14px', background: 'rgba(17,17,17,0.85)', color: '#fff' }}>Before</span>
-        <span style={{ ...labelStyle, right: '14px', background: YELLOW, color: '#111' }}>After</span>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/results/label-before.png" alt="Before" draggable={false} style={{ ...labelStyle, left: '14px' }} />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/results/label-after.png" alt="After" draggable={false} style={{ ...labelStyle, right: '14px' }} />
 
         {/* Divider + handle */}
         <div style={{
