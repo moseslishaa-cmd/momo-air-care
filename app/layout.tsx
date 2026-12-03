@@ -108,6 +108,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <GlobalSchema />
       </head>
       <body>
+        {/* A page refresh always starts at the top: drop any #anchor left in
+            the URL before the body parses (so the browser never jumps to it)
+            and turn off scroll-position restore. In-page anchor clicks still
+            scroll normally. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search)}catch(e){}",
+          }}
+        />
         {children}
         <TrackCalls />
         {process.env.NEXT_PUBLIC_GA4_ID && (
