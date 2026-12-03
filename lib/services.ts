@@ -27,7 +27,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     nav: 'Air Duct Cleaning',
     metaTitle: 'Air Duct Cleaning in New Jersey: $179 Whole Home',
     metaDescription:
-      '$179 whole-home air duct cleaning in New Jersey. Every duct, rotary brush the full run, before/after photos of each duct. Call (838) 888-2626.',
+      '$179 whole-home air duct cleaning in New Jersey. Every duct, rotary brush the full run, before/after photos of each duct. Call (800) 260-2626.',
     eyebrow: 'Air Duct Cleaning',
     h1: 'Air Duct Cleaning That Reaches Every Line',
     lead:
@@ -81,7 +81,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     nav: 'Dryer Vent Cleaning',
     metaTitle: 'Dryer Vent Cleaning in New Jersey: $98 Flat',
     metaDescription:
-      '$98 dryer vent cleaning across North & Central New Jersey. Clear packed lint, dry clothes faster, reduce fire risk. Same-week appointments, call (838) 888-2626.',
+      '$98 dryer vent cleaning across North & Central New Jersey. Clear packed lint, dry clothes faster, reduce fire risk. Same-week appointments, call (800) 260-2626.',
     eyebrow: 'Dryer Vent Cleaning',
     h1: 'Dryer Vent Cleaning. Fast, Thorough, From $69',
     lead:
@@ -134,7 +134,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     nav: 'Furnace Cleaning',
     metaTitle: 'Furnace & Blower Cleaning in New Jersey',
     metaDescription:
-      'Furnace cabinet and blower wheel deep cleaning across North & Central New Jersey. Restore airflow, reduce strain, extend equipment life. Free quotes. (838) 888-2626.',
+      'Furnace cabinet and blower wheel deep cleaning across North & Central New Jersey. Restore airflow, reduce strain, extend equipment life. Free quotes. (800) 260-2626.',
     eyebrow: 'Furnace & Air Handler Cleaning',
     h1: 'Furnace & Blower Cleaning, Down to the Blades',
     lead:
@@ -187,7 +187,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     nav: 'Crawl Space Services',
     metaTitle: 'Crawl Space Cleaning & Insulation in New Jersey',
     metaDescription:
-      'Crawl space cleanup, insulation removal and installation, and vapor barrier service across North & Central New Jersey. Photo-documented work, call (838) 888-2626.',
+      'Crawl space cleanup, insulation removal and installation, and vapor barrier service across North & Central New Jersey. Photo-documented work, call (800) 260-2626.',
     eyebrow: 'Crawl Space & Insulation',
     h1: 'Crawl Space Cleaning & Insulation Done Right',
     lead:
@@ -240,7 +240,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     nav: 'HVAC Repair & Inspection',
     metaTitle: 'HVAC Inspection & Repair in New Jersey',
     metaDescription:
-      'HVAC system inspection, airflow diagnostics, tune-ups and honest repair guidance for New Jersey homes. Camera-documented findings. Call (838) 888-2626.',
+      'HVAC system inspection, airflow diagnostics, tune-ups and honest repair guidance for New Jersey homes. Camera-documented findings. Call (800) 260-2626.',
     eyebrow: 'HVAC Repair & Inspection',
     h1: 'Know Exactly What Your HVAC Needs',
     lead:
@@ -293,7 +293,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     nav: 'Furnace Repair',
     metaTitle: 'Furnace Repair in New Jersey',
     metaDescription:
-      'Furnace not heating? Diagnostic-first furnace repair for New Jersey homes, honest findings, clear pricing before work starts. Call (838) 888-2626.',
+      'Furnace not heating? Diagnostic-first furnace repair for New Jersey homes, honest findings, clear pricing before work starts. Call (800) 260-2626.',
     eyebrow: 'Furnace Repair',
     h1: 'Furnace Repair, Diagnosed Before Fixed',
     lead:
@@ -334,7 +334,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     ],
     media: { type: 'image', src: '/service-furnace-repair.jpg' },
     faqs: [
-      { q: 'My furnace stopped working, how fast can you come?', a: 'Usually within the same week, and sooner when schedules allow. Call (838) 888-2626 and we will give you an honest arrival window on the spot.' },
+      { q: 'My furnace stopped working, how fast can you come?', a: 'Usually within the same week, and sooner when schedules allow. Call (800) 260-2626 and we will give you an honest arrival window on the spot.' },
       { q: 'Do you charge for the diagnosis?', a: 'We quote the diagnostic fee up front when you book, and you always see the repair price before any work starts, no surprises on the invoice.' },
       { q: 'Repair or replace, how do you decide?', a: "We weigh the repair cost against the furnace's age and condition and tell you plainly which we would choose in your house. Many furnaces have years left after an affordable fix." },
       { q: 'Is a loud boom at startup dangerous?', a: 'It can be, delayed ignition burns off gas that has pooled in the burner compartment. Stop using the furnace and have it looked at promptly.' },
@@ -346,7 +346,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     nav: 'Furnace Installation & Replacement',
     metaTitle: 'Furnace Installation & Replacement in New Jersey',
     metaDescription:
-      'Right-sized furnace installation and replacement for New Jersey homes. Honest sizing, clean installs, full system testing. Call (838) 888-2626.',
+      'Right-sized furnace installation and replacement for New Jersey homes. Honest sizing, clean installs, full system testing. Call (800) 260-2626.',
     eyebrow: 'Furnace Installation & Replacement',
     h1: 'A New Furnace, Sized and Installed Right',
     lead:
@@ -399,7 +399,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     nav: 'Heat Pump Installation & Repair',
     metaTitle: 'Heat Pump Installation & Repair in New Jersey',
     metaDescription:
-      'Heat pump installation, repair, and mini-split service for New Jersey homes, heating and cooling in one efficient system. Call (838) 888-2626.',
+      'Heat pump installation, repair, and mini-split service for New Jersey homes, heating and cooling in one efficient system. Call (800) 260-2626.',
     eyebrow: 'Heat Pumps & Mini-Splits',
     h1: 'Heat Pumps That Handle New Jersey Winters',
     lead:
@@ -452,7 +452,7 @@ export const SERVICES_CONTENT: ServiceContent[] = [
     nav: 'AC Repair & Installation',
     metaTitle: 'AC Repair & Installation in New Jersey',
     metaDescription:
-      'Air conditioning repair and installation for New Jersey homes. Honest diagnostics, right-sized systems, clean installs. Call (838) 888-2626.',
+      'Air conditioning repair and installation for New Jersey homes. Honest diagnostics, right-sized systems, clean installs. Call (800) 260-2626.',
     eyebrow: 'Air Conditioning',
     h1: 'Air Conditioning, Repaired and Replaced Honestly',
     lead:

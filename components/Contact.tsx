@@ -107,15 +107,15 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
           form.reset();
           setService('');
         } else {
-          setErrorMsg('Something went wrong. Please call us at (838) 888-2626.');
+          setErrorMsg('Something went wrong. Please call us at (800) 260-2626.');
           setStatus('error');
         }
       } else {
-        setErrorMsg(json?.error || 'Something went wrong. Please call us at (838) 888-2626.');
+        setErrorMsg(json?.error || 'Something went wrong. Please call us at (800) 260-2626.');
         setStatus('error');
       }
     } catch {
-      setErrorMsg('Something went wrong. Please call us at (838) 888-2626.');
+      setErrorMsg('Something went wrong. Please call us at (800) 260-2626.');
       setStatus('error');
     }
   };
@@ -162,7 +162,7 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
           </div>
           <div>
             <label style={labelStyle} htmlFor={`q-phone-${page}`}>Phone *</label>
-            <input id={`q-phone-${page}`} name="phone" type="tel" required autoComplete="tel" placeholder="(838) 000-0000" style={inputStyle} />
+            <input id={`q-phone-${page}`} name="phone" type="tel" required autoComplete="tel" placeholder="(800) 000-0000" style={inputStyle} />
           </div>
         </div>
 
@@ -356,7 +356,7 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
                 padding: '11px 18px', borderRadius: '10px',
               }}>Call {SITE.phoneDisplay}</a>
               <a
-                href={`sms:+18388882626?&body=${encodeURIComponent(`Hi MOMO Air Care, I'd like a quote for ${service || 'service'}${dayIdx >= 0 ? ` on ${days[dayIdx].human}` : ''}${timeWindow ? ` (${timeWindow})` : ''} at ${address || 'my address'}${city ? ', ' + city : ''}. My name is `)}`}
+                href={`sms:+18002602626?&body=${encodeURIComponent(`Hi MOMO Air Care, I'd like a quote for ${service || 'service'}${dayIdx >= 0 ? ` on ${days[dayIdx].human}` : ''}${timeWindow ? ` (${timeWindow})` : ''} at ${address || 'my address'}${city ? ', ' + city : ''}. My name is `)}`}
                 className="btn-ripple"
                 style={{
                   fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.8rem',

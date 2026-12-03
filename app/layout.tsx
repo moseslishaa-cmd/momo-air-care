@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: 'MOMO Air Care - %s',
   },
   description:
-    'Professional air duct cleaning, dryer vent cleaning, furnace & blower cleaning, and HVAC services across North & Central New Jersey. Call (838) 888-2626 for a free quote.',
+    'Professional air duct cleaning, dryer vent cleaning, furnace & blower cleaning, and HVAC services across North & Central New Jersey. Call (800) 260-2626 for a free quote.',
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',

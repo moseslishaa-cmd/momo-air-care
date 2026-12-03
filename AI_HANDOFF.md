@@ -21,7 +21,7 @@ also sends the customer a branded thank-you email from "MOMO Air Care
 <info@momoaircare.com>" (reply_to info@, which is the owner's real Microsoft mailbox).
 Footer shows logo + phone "+1 (800) 260-2626" + info@momoaircare.com. NOTE: the owner
 explicitly dictated the 800 number for this email even though the site shows
-(838) 888-2626; do not "fix" it without asking him. Best-effort: wrapped in try/catch,
+(800) 260-2626; do not "fix" it without asking him. Best-effort: wrapped in try/catch,
 never affects the booking response.
 Vercel CLI is authenticated on this machine (scope moses88) and the repo is linked.
 
@@ -70,7 +70,7 @@ Do NOT reintroduce chimney content. Furnace-venting "flue" physics in guides is 
 
 ## !! MARKET RELOCATION 2026-11-30 (supersedes all Seattle references below) !!
 The business moved its target market to NORTH & CENTRAL NEW JERSEY (owner decision).
-- Phone everywhere: (838) 888-2626 / tel:+18388882626 (old 425 number fully removed).
+- Phone everywhere: (800) 260-2626 / tel:+18002602626 (old 425 number fully removed).
 - 16 NJ city pages (newark, jersey-city, hoboken, paterson, clifton, hackensack, wayne,
   montclair, elizabeth, union, edison, woodbridge, new-brunswick, morristown, princeton,
   westfield) with NJ-specific content, banners (public/city-*.jpg regenerated), spotlights.

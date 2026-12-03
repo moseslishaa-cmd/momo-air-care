@@ -529,7 +529,7 @@ export function BookingWizard({ page, fixedService }: { page: string; fixedServi
                     </div>
                     <div>
                       <label style={labelStyle} htmlFor={`bk-phone-${page}`}>Phone *</label>
-                      <input id={`bk-phone-${page}`} name="phone" type="tel" required autoComplete="tel" placeholder="(838) 000-0000" style={inputStyle} />
+                      <input id={`bk-phone-${page}`} name="phone" type="tel" required autoComplete="tel" placeholder="(800) 000-0000" style={inputStyle} />
                     </div>
                     <div>
                       <label style={labelStyle} htmlFor={`bk-email-${page}`}>Email</label>
@@ -612,7 +612,7 @@ export function BookingWizard({ page, fixedService }: { page: string; fixedServi
                         }}>Call {SITE.phoneDisplay}</a>
                         {isMobile && (
                           <a
-                            href={`sms:+18388882626?&body=${encodeURIComponent(`Hi MOMO Air Care, I'd like to book: ${services.join(' + ')} on ${dayIdx >= 0 ? days[dayIdx].human : ''} (${timeWindow}). My name is `)}`}
+                            href={`sms:+18002602626?&body=${encodeURIComponent(`Hi MOMO Air Care, I'd like to book: ${services.join(' + ')} on ${dayIdx >= 0 ? days[dayIdx].human : ''} (${timeWindow}). My name is `)}`}
                             className="btn-ripple"
                             style={{
                               fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.8rem',

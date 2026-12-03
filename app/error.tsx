@@ -20,12 +20,12 @@ export default function ErrorPage({ reset }: { error: Error & { digest?: string 
           background: '#FFD400', color: '#111', border: 'none', cursor: 'pointer',
           padding: '15px 28px', borderRadius: '11px', boxShadow: '0 8px 26px rgba(255,212,0,0.45)',
         }}>Try Again</button>
-        <a href="tel:+18388882626" style={{
+        <a href="tel:+18002602626" style={{
           fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.95rem',
           letterSpacing: '0.08em', textTransform: 'uppercase',
           color: '#111', textDecoration: 'none', padding: '15px 24px', borderRadius: '11px',
           border: '1.5px solid #1a1a1a',
-        }}>(838) 888-2626</a>
+        }}>(800) 260-2626</a>
       </div>
     </div>
   );

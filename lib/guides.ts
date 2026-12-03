@@ -29,7 +29,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: 'Heat Pump Rebates in New Jersey: What Actually Applies in 2026',
     metaTitle: 'Heat Pump Rebates in New Jersey (2026 Guide)',
     metaDescription:
-      'Which heat pump rebates actually apply to New Jersey homes in 2026: NJ Clean Energy Program, utility rebates, and what ended. MOMO Air Care, (838) 888-2626.',
+      'Which heat pump rebates actually apply to New Jersey homes in 2026: NJ Clean Energy Program, utility rebates, and what ended. MOMO Air Care, (800) 260-2626.',
     category: 'Cooling & Heat Pumps',
     verifiedNote:
       'Program details checked against published sources in November 2026. New Jersey programs change during the year and depend on funding, we re-confirm what applies to your home during the assessment.',
@@ -81,7 +81,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: "Furnace Repair or Replace? How New Jersey Homeowners Should Decide",
     metaTitle: "Furnace Repair or Replace? A New Jersey Guide",
     metaDescription:
-      "Repair or replace your furnace? A plain-English decision guide for New Jersey homeowners from MOMO Air Care. Call (838) 888-2626.",
+      "Repair or replace your furnace? A plain-English decision guide for New Jersey homeowners from MOMO Air Care. Call (800) 260-2626.",
     category: "Heating",
     intro:
       "A furnace that quits on a cold January night forces a question nobody enjoys: fix it again, or start over with new equipment? There is no single right answer, but there is a sound way to think it through. Age, repair history, the nature of the fault, and how long you plan to stay in your home all pull on the decision. This guide walks New Jersey homeowners through the same framework our technicians use, including the cases where a simple repair is honestly the better call.",
@@ -130,7 +130,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
       {
         h2: "A Simple Way to Put It All Together",
         paragraphs: [
-          "Put the pieces in order. First, safety: a damaged heat exchanger or recurring carbon monoxide concern means replace, full stop. Second, age and pattern: an older furnace with a thickening repair file is a replacement candidate even if today's fix is small. Third, the math: weigh the repair quote against the 50 percent guideline, your home's future, and what new equipment adds in comfort and efficiency. If you want a second set of eyes, MOMO Air Care serves North & Central New Jersey and will lay out both options plainly, call (838) 888-2626.",
+          "Put the pieces in order. First, safety: a damaged heat exchanger or recurring carbon monoxide concern means replace, full stop. Second, age and pattern: an older furnace with a thickening repair file is a replacement candidate even if today's fix is small. Third, the math: weigh the repair quote against the 50 percent guideline, your home's future, and what new equipment adds in comfort and efficiency. If you want a second set of eyes, MOMO Air Care serves North & Central New Jersey and will lay out both options plainly, call (800) 260-2626.",
         ],
       },
     ],
@@ -146,7 +146,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: "Why Is My Furnace Blowing Cold Air? Causes and Fixes",
     metaTitle: "Furnace Blowing Cold Air? Causes and Fixes",
     metaDescription:
-      "Furnace blowing cold air? Simple checks to try first and the faults that need a pro. MOMO Air Care serves North & Central New Jersey. (838) 888-2626.",
+      "Furnace blowing cold air? Simple checks to try first and the faults that need a pro. MOMO Air Care serves North & Central New Jersey. (800) 260-2626.",
     category: "Heating",
     intro:
       "Few things are more deflating than standing over a vent in January waiting for warmth that never comes. The good news: when a furnace blows cold air, the cause is often something simple you can check in five minutes. The catch: a few of the possible causes are genuinely serious, and the furnace's own safety systems may be shutting the heat off on purpose. This guide works from the harmless end of the list to the hazardous end, and tells you plainly where to stop and call for help.",
@@ -187,7 +187,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
       {
         h2: "What to Check Yourself, and When to Stop",
         paragraphs: [
-          "A sensible dividing line: settings, filters, switches, and anything visible without opening the burner compartment are yours; gas, flame, and wiring belong to a licensed technician. Work through the quick checks below, and if heat has not returned, or anything smells like gas, stop there. MOMO Air Care diagnoses and repairs furnaces across North & Central New Jersey; call (838) 888-2626 and describe what you observed, because the pattern of the failure often tells us half the story before we arrive.",
+          "A sensible dividing line: settings, filters, switches, and anything visible without opening the burner compartment are yours; gas, flame, and wiring belong to a licensed technician. Work through the quick checks below, and if heat has not returned, or anything smells like gas, stop there. MOMO Air Care diagnoses and repairs furnaces across North & Central New Jersey; call (800) 260-2626 and describe what you observed, because the pattern of the failure often tells us half the story before we arrive.",
         ],
         bullets: [
           "Safe: set the thermostat to HEAT and AUTO, raise the setpoint, and replace its batteries",
@@ -211,7 +211,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: "Heat Pump vs. Gas Furnace in New Jersey: An Honest Comparison",
     metaTitle: "Heat Pump vs. Gas Furnace in New Jersey",
     metaDescription:
-      "Heat pump or gas furnace for your New Jersey home? A plain-English look at comfort, efficiency, winters, and cooling. MOMO Air Care: (838) 888-2626.",
+      "Heat pump or gas furnace for your New Jersey home? A plain-English look at comfort, efficiency, winters, and cooling. MOMO Air Care: (800) 260-2626.",
     category: "Cooling & Heat Pumps",
     intro:
       "If your furnace is nearing the end of its life, you've probably heard that heat pumps are finally good enough for New Jersey winters. Mostly, that's true, but not for every house, and not for every homeowner. This guide explains how each system actually makes heat, what cold-climate models really do when January arrives, where a gas furnace still earns its place, and what we check in your home before recommending either one.",
@@ -280,7 +280,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: "Do Heat Pumps Work in New Jersey Winters? What to Expect",
     metaTitle: "Do Heat Pumps Work in NJ Winters? | MOMO Air Care",
     metaDescription:
-      "Yes, modern heat pumps handle New Jersey winters. How cold-weather performance really works, from defrost cycles to backup heat. MOMO Air Care: (838) 888-2626.",
+      "Yes, modern heat pumps handle New Jersey winters. How cold-weather performance really works, from defrost cycles to backup heat. MOMO Air Care: (800) 260-2626.",
     category: "Cooling & Heat Pumps",
     intro:
       "The most common question we hear about heat pumps is some version of: but what happens in winter? It's a fair question, a machine that pulls heat out of cold air sounds like a trick. It isn't. Modern cold-climate heat pumps heat homes reliably across New Jersey all winter long. This guide explains how that works, where the honest limits are, what that occasional cloud of steam means, and what to expect during the rare cold snap.",
@@ -347,7 +347,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: "Dryer Vent Fires: The Risk Hiding in Your Laundry Room",
     metaTitle: "Dryer Vent Fire Safety Guide | MOMO Air Care",
     metaDescription:
-      "Why lint-clogged dryer vents start fires, warning signs to watch for, and how professional cleaning helps. MOMO Air Care, New Jersey: (838) 888-2626.",
+      "Why lint-clogged dryer vents start fires, warning signs to watch for, and how professional cleaning helps. MOMO Air Care, New Jersey: (800) 260-2626.",
     category: "Air Quality & Safety",
     intro:
       "Every load of laundry sheds lint, and your dryer's job is to push that lint, along with hot, moist air, through a duct and out of the house. When that duct narrows with buildup, heat that should leave your home stays inside the machine. That is how many dryer fires begin: not with a defect, but with a vent that slowly stopped doing its job. Here is how the risk develops, what to watch for, and what actually fixes it.",
@@ -414,7 +414,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: "How Often Should Air Ducts Be Cleaned? An Honest Answer",
     metaTitle: "How Often to Clean Air Ducts | MOMO Air Care",
     metaDescription:
-      "An honest look at how often air ducts really need cleaning, what the EPA says, and the signs that matter. MOMO Air Care: (838) 888-2626.",
+      "An honest look at how often air ducts really need cleaning, what the EPA says, and the signs that matter. MOMO Air Care: (800) 260-2626.",
     category: "Air Quality & Safety",
     intro:
       "Search this question and you will find plenty of companies insisting every home needs its ducts cleaned every year. The honest answer is less convenient for anyone selling cleanings: there is no fixed schedule that fits every home, and the EPA explicitly does not recommend routine duct cleaning. What matters is the condition of your ducts and a handful of specific triggers. This guide covers what genuinely warrants a cleaning, what an inspection-first approach looks like, and why some New Jersey homes are the exception.",
@@ -474,7 +474,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: "What a $179 Whole-Home Duct Cleaning Should Include",
     metaTitle: "What a $179 Duct Cleaning Should Include | MOMO Air Care",
     metaDescription:
-      "See what $179 should buy: every duct brushed full length under vacuum, with before and after photos. MOMO Air Care, North and Central NJ, (838) 888-2626.",
+      "See what $179 should buy: every duct brushed full length under vacuum, with before and after photos. MOMO Air Care, North and Central NJ, (800) 260-2626.",
     category: "Air Quality & Safety",
     intro:
       "A $179 whole-home duct cleaning sounds almost too good to be true, and in this industry, low advertised prices often are. Too many homeowners in North and Central New Jersey have answered a bargain ad, then watched the price climb once the crew was inside. This guide explains exactly what MOMO Air Care's $179 whole-home cleaning includes, why some low offers balloon on site, and the questions that will protect you no matter which company you call.",
@@ -524,7 +524,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     faqs: [
       { q: "Is the $179 price really for the whole house?", a: "Yes. It covers every supply duct, every return, and the trunk lines in a single-family home, with no per-vent charges. The rotary brush runs the full length of each duct under vacuum, and you get photos of every one." },
       { q: "How do I know the ducts were actually cleaned?", a: "You receive before and after photos of every single duct before the crew leaves. Dust and debris are visible in the before shots, so you can compare each run yourself rather than taking anyone's word for it." },
-      { q: "Can you clean my dryer vent during the same visit?", a: "Yes, dryer vent cleaning is $98 and pairs well with a duct cleaning appointment. Call (838) 888-2626 and we can usually schedule both for the same visit within the week." },
+      { q: "Can you clean my dryer vent during the same visit?", a: "Yes, dryer vent cleaning is $98 and pairs well with a duct cleaning appointment. Call (800) 260-2626 and we can usually schedule both for the same visit within the week." },
     ],
     related: ["air-duct-cleaning", "hvac-repair-inspection", "dryer-vent-cleaning"],
   },
@@ -533,7 +533,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: "Steam Radiators, No Ducts: Cooling Options for Older NJ Homes",
     metaTitle: "Cooling Options for NJ Homes With Radiators | MOMO Air Care",
     metaDescription:
-      "Window units, ductless mini-splits, or a ducted retrofit? Honest cooling options for older NJ radiator homes. Call MOMO Air Care at (838) 888-2626.",
+      "Window units, ductless mini-splits, or a ducted retrofit? Honest cooling options for older NJ radiator homes. Call MOMO Air Care at (800) 260-2626.",
     category: "Cooling & Heat Pumps",
     intro:
       "If your home heats with steam or hot-water radiators, summer is the season you notice what is missing: ductwork. Many houses across North and Central New Jersey, from Montclair and Maplewood to Westfield and Metuchen, were built before central air existed, and their plaster walls were never meant to hide ducts. That does not mean you are stuck with box fans. This guide walks through the three realistic options: window units, ductless mini-splits, and ducted retrofits, with honest tradeoffs for each.",
@@ -568,7 +568,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
         h2: "How to Choose for Your House",
         paragraphs: [
           "Start with how you actually live. Count the rooms you need cool every day, not the rooms you own. A couple using three rooms has a different answer than a family of five spread across every floor. Then look at your electric panel, your attic and basement space, and how you feel about seeing a unit on the wall. A good installer will size equipment with a load calculation based on your home's construction, not a guess from square footage, and will tell you plainly when a cheaper option fits your situation.",
-          "MOMO Air Care installs ductless mini-splits, heat pumps, and central air across North and Central New Jersey, and we are happy to walk an old house with you and lay out the options room by room. Call (838) 888-2626 and we can usually get an estimate visit on the calendar within the week. Bring your questions about radiators too: the right cooling plan works with the heating you already have, not against it.",
+          "MOMO Air Care installs ductless mini-splits, heat pumps, and central air across North and Central New Jersey, and we are happy to walk an old house with you and lay out the options room by room. Call (800) 260-2626 and we can usually get an estimate visit on the calendar within the week. Bring your questions about radiators too: the right cooling plan works with the heating you already have, not against it.",
         ],
       },
     ],
@@ -584,7 +584,7 @@ export const GUIDES_CONTENT: GuideContent[] = [
     title: "Basement Moisture and the Air Upstairs",
     metaTitle: "Basement Moisture and Indoor Air in NJ | MOMO Air Care",
     metaDescription:
-      "Musty basement smell drifting upstairs? How NJ basement moisture affects your air, and what to fix first. Call MOMO Air Care at (838) 888-2626.",
+      "Musty basement smell drifting upstairs? How NJ basement moisture affects your air, and what to fix first. Call MOMO Air Care at (800) 260-2626.",
     category: "Air Quality & Safety",
     intro:
       "That musty smell when you open the basement door is not staying in the basement. In New Jersey, where basements are common and summers run humid, damp basement air rises through the house all day and carries moisture and odors with it. Your furnace and ductwork usually live down there too, which gives basement air a direct ride to every room. This guide explains how the moisture gets in, how it travels, and the order to fix things in so you do not pay twice.",
@@ -625,14 +625,14 @@ export const GUIDES_CONTENT: GuideContent[] = [
         h2: "When Duct Cleaning Helps, and When It Comes Second",
         paragraphs: [
           "Here is the honest order of operations: fix the moisture first, then clean. The U.S. EPA notes that if the conditions that caused mold in a duct system are not corrected, the mold simply comes back after cleaning. Spending money on cleaning while the basement is still damp buys you a few fresh weeks, not a fix, and we would rather not sell you that.",
-          "Once the basement is dry, cleaning makes real sense, because the dust and residue from the damp years are still sitting in the runs. Our $179 whole-home cleaning covers every duct, with a rotary brush driven the full length of each run under vacuum and before and after photos of every single duct, so you can see exactly what came out. If you are not sure which step your house needs first, call (838) 888-2626. We will look at the basement, the ducts, and the equipment, tell you the honest order, and we can usually get out to you within the week.",
+          "Once the basement is dry, cleaning makes real sense, because the dust and residue from the damp years are still sitting in the runs. Our $179 whole-home cleaning covers every duct, with a rotary brush driven the full length of each run under vacuum and before and after photos of every single duct, so you can see exactly what came out. If you are not sure which step your house needs first, call (800) 260-2626. We will look at the basement, the ducts, and the equipment, tell you the honest order, and we can usually get out to you within the week.",
         ],
       },
     ],
     faqs: [
       { q: "Will duct cleaning get rid of the musty smell in my house?", a: "Only if the moisture is handled first. Cleaning removes the dust and residue ducts have collected, but if the basement stays damp, the smell returns. Dry the space, then clean, and the result lasts." },
       { q: "What humidity level should my basement hold?", a: "Aim for the EPA's guidance: below 60 percent relative humidity, ideally 30 to 50 percent. A basic humidity gauge costs little, and a drained dehumidifier can hold that range through a New Jersey summer." },
-      { q: "Can MOMO Air Care handle both the moisture work and the duct cleaning?", a: "Yes. We do crawl space and insulation work, HVAC inspection and repair, and whole-home duct cleaning, so one visit can map the full plan. Call (838) 888-2626 and we can usually schedule within the week." },
+      { q: "Can MOMO Air Care handle both the moisture work and the duct cleaning?", a: "Yes. We do crawl space and insulation work, HVAC inspection and repair, and whole-home duct cleaning, so one visit can map the full plan. Call (800) 260-2626 and we can usually schedule within the week." },
     ],
     related: ["air-duct-cleaning", "crawl-space-services", "furnace-cleaning"],
   },

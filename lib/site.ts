@@ -2,9 +2,9 @@
 export const SITE = {
   name: 'MOMO Air Care',
   url: 'https://momoaircare.com',
-  phoneDisplay: '(838) 888-2626',
-  phoneHref: 'tel:+18388882626',
-  phoneIntl: '+1-838-888-2626',
+  phoneDisplay: '(800) 260-2626',
+  phoneHref: 'tel:+18002602626',
+  phoneIntl: '+1-800-260-2626',
   email: 'info@momoaircare.com',
   googleReviewsUrl: 'https://www.google.com/search?q=MOMO+Air+Care+New+Jersey',
   hours: 'Mon-Sun · 7:00 AM - 8:00 PM',

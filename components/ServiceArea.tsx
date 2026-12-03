@@ -342,12 +342,12 @@ export function ServiceArea() {
                 <p style={{ margin: '0 0 8px', fontSize: '0.8rem', color: 'rgba(255,255,255,0.7)', lineHeight: 1.7 }}>
                   Not sure if we cover your area? Call us, we&apos;ll let you know right away.
                 </p>
-                <a href="tel:+18388882626" style={{
+                <a href="tel:+18002602626" style={{
                   fontFamily: "var(--font-oswald), sans-serif", fontWeight: 700,
                   fontSize: '0.9rem', letterSpacing: '0.1em', textTransform: 'uppercase',
                   color: '#FFD400', textDecoration: 'none',
                 }}>
-                  (838) 888-2626 →
+                  (800) 260-2626 →
                 </a>
               </div>
             </div>

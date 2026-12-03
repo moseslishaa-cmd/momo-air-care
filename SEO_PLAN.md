@@ -169,7 +169,7 @@ was re-targeted the same day: 16 NJ city pages (same quality bar, NJ housing sto
 multi-families, brownstones, rowhouses, post-war capes, radiator homes), all service
 and guide content rewritten around NJ climate logic, NJ rebates guide (NJCEP whole-home
 up to assessment-tiered maximums, utility equipment rebates, 25C federal expiry), NJ map,
-NJ ZIP checker, 18 x 301s from WA URLs, phone (838) 888-2626. Owner checklist (GBP, GSC,
+NJ ZIP checker, 18 x 301s from WA URLs, phone (800) 260-2626. Owner checklist (GBP, GSC,
 GA4, license number) now applies to NEW JERSEY: a NJ GBP must be created fresh, and the
 WA one (if any) should not be reused. Next batches: remaining SITE.cities without pages
 (Bloomfield, Nutley, Livingston, Summit, Cranford, Piscataway, Parsippany, Rahway).

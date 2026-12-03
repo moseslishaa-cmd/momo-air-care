@@ -27,7 +27,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "air-duct-cleaning",
     metaTitle: "Air Duct Cleaning in Newark, NJ: $179 Whole Home",
     metaDescription:
-      "Every duct in your Newark home cleaned for $179, rotary brush under vacuum, photos of each duct included. Call MOMO Air Care at (838) 888-2626.",
+      "Every duct in your Newark home cleaned for $179, rotary brush under vacuum, photos of each duct included. Call MOMO Air Care at (800) 260-2626.",
     h1: "Air Duct Cleaning in Newark, NJ",
     intro: [
       "If you live in one of Newark's older two or three family homes, in the Ironbound, Forest Hill, or Weequahic, your ductwork has likely been collecting dust since long before you moved in. MOMO Air Care's whole home air duct cleaning covers every duct in the house for $179: a rotary brush head runs the full length of each duct while a vacuum pulls the loosened debris out, and we photograph every duct before and after.",
@@ -55,9 +55,9 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
       },
     ],
     faqs: [
-      { q: "My Newark two family has two furnaces. Does the $179 cover both units?", a: "The $179 covers every duct served by one system in one home. If your building has two separate furnaces, call (838) 888-2626 and we will give you a clear price for both before booking." },
+      { q: "My Newark two family has two furnaces. Does the $179 cover both units?", a: "The $179 covers every duct served by one system in one home. If your building has two separate furnaces, call (800) 260-2626 and we will give you a clear price for both before booking." },
       { q: "Will the cleaning disturb plaster walls in an older Newark home?", a: "No. The brush and vacuum work inside the ducts through your existing vent openings. We do not cut into plaster or drywall, and we photograph each duct so you can see the result." },
-      { q: "How soon can you get to the Ironbound or Forest Hill?", a: "We schedule Newark jobs within the same week in most cases. Call (838) 888-2626, tell us your cross streets, and we will find a slot that fits around your work hours." },
+      { q: "How soon can you get to the Ironbound or Forest Hill?", a: "We schedule Newark jobs within the same week in most cases. Call (800) 260-2626, tell us your cross streets, and we will find a slot that fits around your work hours." },
     ],
   },
   {
@@ -65,7 +65,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "air-duct-cleaning",
     metaTitle: "Air Duct Cleaning in Jersey City, NJ: $179 Whole Home",
     metaDescription:
-      "Whole home air duct cleaning in Jersey City for $179. Every duct brushed under vacuum with photos to prove it. Call MOMO Air Care at (838) 888-2626.",
+      "Whole home air duct cleaning in Jersey City for $179. Every duct brushed under vacuum with photos to prove it. Call MOMO Air Care at (800) 260-2626.",
     h1: "Air Duct Cleaning in Jersey City, NJ",
     intro: [
       "Jersey City homes hide their ductwork well. In a renovated Heights rowhouse the runs snake through closets and soffits, and in a Greenville two family they ride the basement joists the same way they have since the furnace went in. MOMO Air Care's $179 whole home air duct cleaning covers every duct, whatever the layout: a rotary brush driven the full length of each run, a vacuum carrying the dust out, and before and after photos of every single duct.",
@@ -93,7 +93,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
       },
     ],
     faqs: [
-      { q: "Can you clean ducts in a Jersey City condo building?", a: "Yes, as long as your unit has its own air handler and duct runs, which is typical in condo conversions. The $179 covers every duct belonging to your unit. Call (838) 888-2626 to confirm your setup." },
+      { q: "Can you clean ducts in a Jersey City condo building?", a: "Yes, as long as your unit has its own air handler and duct runs, which is typical in condo conversions. The $179 covers every duct belonging to your unit. Call (800) 260-2626 to confirm your setup." },
       { q: "We just renovated our brownstone. Should we wait before cleaning the ducts?", a: "Clean after the dust has fully settled, usually a few weeks after the last trade leaves. Construction debris in new ductwork is one of the most common things we find in Jersey City homes." },
       { q: "How long does a whole home cleaning take in a three story rowhouse?", a: "Plan on a few hours. Vertical runs between floors take longer to brush properly, and we do not rush them. You will have the before and after photos the same day." },
     ],
@@ -103,7 +103,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "air-duct-cleaning",
     metaTitle: "Air Duct Cleaning in Hoboken, NJ: $179 Every Duct",
     metaDescription:
-      "Every duct in your Hoboken condo or walkup cleaned for $179, with before and after photos of each run. Call MOMO Air Care at (838) 888-2626.",
+      "Every duct in your Hoboken condo or walkup cleaned for $179, with before and after photos of each run. Call MOMO Air Care at (800) 260-2626.",
     h1: "Air Duct Cleaning in Hoboken, NJ",
     intro: [
       "Hoboken packs a lot of living into one square mile, and its ductwork is just as compressed. Condo conversions along Washington Street and the numbered streets thread supply runs through ceiling soffits and closet chases, where dust builds up out of sight. MOMO Air Care's whole home air duct cleaning covers every duct in your Hoboken place for $179: a rotary brush head run the full length of each duct under vacuum, with before and after photos of every single run.",
@@ -130,7 +130,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
       },
     ],
     faqs: [
-      { q: "Do you clean ducts in Hoboken condo buildings with shared systems?", a: "If your unit has its own air handler and dedicated ducts, yes, and most Hoboken conversions do. Shared building trunk lines belong to the association, so check with them first. Call (838) 888-2626 if you are unsure." },
+      { q: "Do you clean ducts in Hoboken condo buildings with shared systems?", a: "If your unit has its own air handler and dedicated ducts, yes, and most Hoboken conversions do. Shared building trunk lines belong to the association, so check with them first. Call (800) 260-2626 if you are unsure." },
       { q: "Is there room to work in a small Hoboken apartment?", a: "Yes. The equipment stages in one spot near the air handler and the brush reaches each duct from there or from the vents. We work cleanly and leave the place as we found it." },
       { q: "What does the $179 include for a one bedroom in Hoboken?", a: "The same thing it includes everywhere: every duct in the home, the rotary brush run the full length of each one under vacuum, and before and after photos of every duct. Dryer vent cleaning is a separate service, $98 on the same visit." },
     ],
@@ -140,7 +140,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "air-duct-cleaning",
     metaTitle: "Air Duct Cleaning in Paterson, NJ: $179 Whole Home",
     metaDescription:
-      "Whole home air duct cleaning in Paterson for $179. Rotary brush cleaning of every duct, photos included. Call MOMO Air Care at (838) 888-2626.",
+      "Whole home air duct cleaning in Paterson for $179. Rotary brush cleaning of every duct, photos included. Call MOMO Air Care at (800) 260-2626.",
     h1: "Air Duct Cleaning in Paterson, NJ",
     intro: [
       "Paterson's housing stock has real age on it. The two family homes around Eastside Park and the frame houses in Hillcrest and the Totowa section have been heating families for a century, and many of their ducts date back to a furnace conversion done generations ago. MOMO Air Care's whole home air duct cleaning covers every duct for $179: a rotary brush head driven the full length of each run under vacuum, with every duct photographed before and after.",
@@ -167,9 +167,9 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
       },
     ],
     faqs: [
-      { q: "Our Paterson two family has one furnace feeding both floors. Is that one $179 cleaning?", a: "Yes. If a single system serves the whole house, the $179 covers every duct on both floors. Separate furnaces for each unit get priced per system, so call (838) 888-2626 with your setup." },
+      { q: "Our Paterson two family has one furnace feeding both floors. Is that one $179 cleaning?", a: "Yes. If a single system serves the whole house, the $179 covers every duct on both floors. Separate furnaces for each unit get priced per system, so call (800) 260-2626 with your setup." },
       { q: "The basement gets damp every summer. Does that affect the ducts?", a: "Damp air makes dust cling to duct walls and can leave a musty smell when the heat starts up. Cleaning removes the buildup, and we will point out any moisture issues we see while working." },
-      { q: "Can you come out to Hillcrest or the Eastside this week?", a: "Usually yes. We schedule Paterson within the same week in most cases. Call (838) 888-2626 and we will set a time that works around your schedule." },
+      { q: "Can you come out to Hillcrest or the Eastside this week?", a: "Usually yes. We schedule Paterson within the same week in most cases. Call (800) 260-2626 and we will set a time that works around your schedule." },
     ],
   },
   {
@@ -177,7 +177,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "air-duct-cleaning",
     metaTitle: "Air Duct Cleaning in Elizabeth, NJ: $179 Whole Home",
     metaDescription:
-      "Every duct in your Elizabeth home cleaned for $179 with photos of each duct before and after. Call MOMO Air Care at (838) 888-2626 to book this week.",
+      "Every duct in your Elizabeth home cleaned for $179 with photos of each duct before and after. Call MOMO Air Care at (800) 260-2626 to book this week.",
     h1: "Air Duct Cleaning in Elizabeth, NJ",
     intro: [
       "Elizabeth homes work hard. The rowhouses in Peterstown, the colonials of Elmora, and the multifamilies of Elizabethport sit on busy blocks where traffic dust is a daily fact, and their heating systems run long and hard from November through March. MOMO Air Care's whole home air duct cleaning covers every duct for $179: a rotary brush head driven the full length of each duct while a vacuum pulls the debris out, with before and after photos of every duct included.",
@@ -206,7 +206,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     ],
     faqs: [
       { q: "Does road dust from the Turnpike really end up in my ducts?", a: "Fine dust enters through windows, doors, and the return side of your system, then settles in the ductwork. Homes near heavy traffic collect it faster. The before and after photos will show you how much was sitting there." },
-      { q: "I own a three family in Elizabethport. How does pricing work?", a: "The $179 covers every duct served by one system. A three family with separate furnaces is priced per system. Call (838) 888-2626 with the address and we will quote it clearly before you book." },
+      { q: "I own a three family in Elizabethport. How does pricing work?", a: "The $179 covers every duct served by one system. A three family with separate furnaces is priced per system. Call (800) 260-2626 with the address and we will quote it clearly before you book." },
       { q: "How often should ducts be cleaned in an older Elizabeth home?", a: "There is no fixed rule. If dust returns fast, vents smell musty, or it has been many years since the last cleaning, it is time. The photos from each visit help you judge the interval." },
     ],
   },
@@ -215,7 +215,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "air-duct-cleaning",
     metaTitle: "Air Duct Cleaning in Edison, NJ: $179 Whole Home",
     metaDescription:
-      "Whole home air duct cleaning in Edison for $179. Rotary brush cleaning of every duct with before and after photos. Call MOMO Air Care at (838) 888-2626.",
+      "Whole home air duct cleaning in Edison for $179. Rotary brush cleaning of every duct with before and after photos. Call MOMO Air Care at (800) 260-2626.",
     h1: "Air Duct Cleaning in Edison, NJ",
     intro: [
       "Edison grew fast after the war, and thousands of its split levels, ranches, and colonials still breathe through their original ductwork. If your home in North Edison or the Clara Barton section went up in the 1950s or 1960s, those ducts may never have been cleaned once. MOMO Air Care's whole home air duct cleaning covers every duct for $179: a rotary brush head driven the full length of each run under vacuum, with before and after photos of every duct.",
@@ -244,7 +244,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     faqs: [
       { q: "Our Edison split level has vents on three levels. Does $179 still cover everything?", a: "Yes. The price covers every duct in the home regardless of how many levels the house has. Split levels just take a bit more time, and we plan the appointment accordingly." },
       { q: "Will cleaning help our central air in the summer?", a: "Cleaner ducts let air move with less resistance, and the photos will show whether buildup was narrowing your runs. If we spot a mechanical issue, we handle HVAC inspection and repair too." },
-      { q: "How far ahead do we need to book in Edison?", a: "Usually only days. We offer same week appointments across Edison in most cases. Call (838) 888-2626 and we will find a time, including around school pickup schedules." },
+      { q: "How far ahead do we need to book in Edison?", a: "Usually only days. We offer same week appointments across Edison in most cases. Call (800) 260-2626 and we will find a time, including around school pickup schedules." },
     ],
   },
   {
@@ -252,7 +252,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "air-duct-cleaning",
     metaTitle: "Air Duct Cleaning in Montclair, NJ: $179 Whole Home",
     metaDescription:
-      "Montclair air duct cleaning for $179, every duct in the home, attic retrofits included, photos of each run. Call MOMO Air Care at (838) 888-2626.",
+      "Montclair air duct cleaning for $179, every duct in the home, attic retrofits included, photos of each run. Call MOMO Air Care at (800) 260-2626.",
     h1: "Air Duct Cleaning in Montclair, NJ",
     intro: [
       "Montclair's Victorians and Colonial Revivals were built for radiator heat, so when central air arrived it came by retrofit: an air handler in the attic, flexible ducts snaking between rafters, and vents cut into century old ceilings. MOMO Air Care's whole home air duct cleaning covers every duct for $179. A rotary brush head travels the full length of each duct under vacuum, and you receive before and after photos of every run, attic sections included.",
@@ -290,7 +290,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "air-duct-cleaning",
     metaTitle: "Air Duct Cleaning in Clifton, NJ: $179 Whole Home",
     metaDescription:
-      "Whole home air duct cleaning in Clifton for $179. Every duct brushed under vacuum, before and after photos included. Call MOMO Air Care at (838) 888-2626.",
+      "Whole home air duct cleaning in Clifton for $179. Every duct brushed under vacuum, before and after photos included. Call MOMO Air Care at (800) 260-2626.",
     h1: "Air Duct Cleaning in Clifton, NJ",
     intro: [
       "Clifton's Cape Cods and postwar colonials, the ones filling the blocks of Athenia, Allwood, and Richfield, were built with compact duct runs tucked into tight chases and knee walls. Dust settles into those narrow runs and stays there. MOMO Air Care's whole home air duct cleaning covers every duct for $179: a rotary brush head driven the full length of each duct under vacuum, with every duct photographed before and after so you see precisely what was removed.",
@@ -320,7 +320,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     faqs: [
       { q: "The upstairs bedrooms in our Cape get weak airflow. Will cleaning fix that?", a: "If buildup is narrowing the runs, cleaning restores the airflow those small ducts can deliver. If the photos show a design or mechanical limit instead, we will tell you plainly rather than overpromise." },
       { q: "We are near Route 3 and the dust is constant. How often should we clean the ducts?", a: "Homes near heavy traffic usually need cleaning more often than quiet blocks. Use your photo set as the baseline: when surfaces start collecting dust that fast again, it is time for the next visit." },
-      { q: "Can you schedule a Clifton cleaning this week?", a: "In most cases yes, we book Clifton appointments within the same week. Call (838) 888-2626, and if you are switching from heat to AC soon, mention it so we time the visit right." },
+      { q: "Can you schedule a Clifton cleaning this week?", a: "In most cases yes, we book Clifton appointments within the same week. Call (800) 260-2626, and if you are switching from heat to AC soon, mention it so we time the visit right." },
     ],
   },
   {
@@ -328,11 +328,11 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "dryer-vent-cleaning",
     metaTitle: "Dryer Vent Cleaning in Newark, NJ ($98)",
     metaDescription:
-      "$98 dryer vent cleaning in Newark. Full-length rotary brushing for two and three family homes. Same-week visits. Call MOMO Air Care at (838) 888-2626.",
+      "$98 dryer vent cleaning in Newark. Full-length rotary brushing for two and three family homes. Same-week visits. Call MOMO Air Care at (800) 260-2626.",
     h1: "Dryer Vent Cleaning in Newark",
     intro: [
       "Most Newark homes were not built with a dryer in mind. The two and three family houses in Vailsburg, Weequahic, and the Ironbound went up decades before machine drying was common, so dryers were added later, usually in the basement, with vents that run a long way before they reach outside air. Our $98 dryer vent cleaning clears that whole run, from the connection behind the dryer to the exterior hood, so lint stops building up where you cannot see it.",
-      "Lint is the part people underestimate. A clogged vent makes every load take longer, raises your gas or electric bill, and puts hot, lint-heavy air exactly where a fire can start. Newark's older housing adds a wrinkle: many basement vents were extended with flexible duct that sags and traps lint at every bend. We serve all of Newark, from Forest Hill down to the South Ward, and we can usually get to you the same week you call (838) 888-2626.",
+      "Lint is the part people underestimate. A clogged vent makes every load take longer, raises your gas or electric bill, and puts hot, lint-heavy air exactly where a fire can start. Newark's older housing adds a wrinkle: many basement vents were extended with flexible duct that sags and traps lint at every bend. We serve all of Newark, from Forest Hill down to the South Ward, and we can usually get to you the same week you call (800) 260-2626.",
     ],
     sections: [
       {
@@ -366,11 +366,11 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "dryer-vent-cleaning",
     metaTitle: "Dryer Vent Cleaning in Jersey City, NJ ($98)",
     metaDescription:
-      "$98 dryer vent cleaning in Jersey City: brownstones, condos, and two family homes. Full-length brushing, same-week visits. Call (838) 888-2626.",
+      "$98 dryer vent cleaning in Jersey City: brownstones, condos, and two family homes. Full-length brushing, same-week visits. Call (800) 260-2626.",
     h1: "Dryer Vent Cleaning in Jersey City",
     intro: [
       "In Jersey City, the dryer is often the newest appliance in a very old building. Downtown brownstones and Heights two families were framed long before anyone planned for laundry, so vents snake through closets, behind walls, and up through roofs to find a way out. Our $98 dryer vent cleaning covers the entire run, no matter how far your installer had to stretch it, and we show you the lint that comes out.",
-      "Long, hidden vent runs are exactly where lint fires start, because nobody notices the buildup until clothes stop drying. If your loads in a Hamilton Park condo or a Greenville two family now take two cycles, the vent is the first thing to check. We work across Jersey City, from Paulus Hook to Journal Square to the Heights, and we can usually schedule you within the same week. Call (838) 888-2626 and tell us where the dryer sits, we will handle the rest.",
+      "Long, hidden vent runs are exactly where lint fires start, because nobody notices the buildup until clothes stop drying. If your loads in a Hamilton Park condo or a Greenville two family now take two cycles, the vent is the first thing to check. We work across Jersey City, from Paulus Hook to Journal Square to the Heights, and we can usually schedule you within the same week. Call (800) 260-2626 and tell us where the dryer sits, we will handle the rest.",
     ],
     sections: [
       {
@@ -395,7 +395,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     faqs: [
       { q: "My Jersey City condo vents through the roof. Can you still clean it?", a: "Yes. Vertical runs to the roof are common in brownstone conversions, and they clog faster because wet lint clings on the way up. We brush the full vertical run and clear the roof cap." },
       { q: "Do you work with landlords in the Heights and Greenville?", a: "All the time. Many two and four family owners book every unit in one visit. Each vent line is $98, and we can coordinate access with tenants so you do not have to be there." },
-      { q: "How fast can you get to Jersey City?", a: "We usually have same-week openings across Jersey City. Call (838) 888-2626, tell us the neighborhood and where the dryer sits, and we will give you a window that works around your schedule." },
+      { q: "How fast can you get to Jersey City?", a: "We usually have same-week openings across Jersey City. Call (800) 260-2626, tell us the neighborhood and where the dryer sits, and we will give you a window that works around your schedule." },
     ],
   },
   {
@@ -403,11 +403,11 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "dryer-vent-cleaning",
     metaTitle: "Dryer Vent Cleaning in Hoboken, NJ ($98)",
     metaDescription:
-      "$98 dryer vent cleaning in Hoboken walk-ups and condos. We brush the full run, even roof vents. Same-week visits. Call MOMO Air Care at (838) 888-2626.",
+      "$98 dryer vent cleaning in Hoboken walk-ups and condos. We brush the full run, even roof vents. Same-week visits. Call MOMO Air Care at (800) 260-2626.",
     h1: "Dryer Vent Cleaning in Hoboken",
     intro: [
       "Hoboken laundry lives in closets. Many of the rowhouses and walk-up condos between the waterfront and the Palisades were converted one floor at a time, and each conversion tucked a stacked washer and dryer wherever a closet could spare the space. The vent then has to find its own way out, often up to the roof. Our $98 dryer vent cleaning brushes that entire run, from the connection behind the machine to the cap where it finally meets outside air.",
-      "A long vent in a shared building is not just your problem. When lint builds up in a Hoboken walk-up, the fire risk sits inside walls that your neighbors share, and the moist exhaust can dampen framing that belongs to the whole association. Keeping the line clear is cheap insurance for everyone in the building. We serve all of Hoboken, from the blocks near the PATH terminal to the uptown streets around Elysian Park, usually with same-week appointments. Call (838) 888-2626 to set one up.",
+      "A long vent in a shared building is not just your problem. When lint builds up in a Hoboken walk-up, the fire risk sits inside walls that your neighbors share, and the moist exhaust can dampen framing that belongs to the whole association. Keeping the line clear is cheap insurance for everyone in the building. We serve all of Hoboken, from the blocks near the PATH terminal to the uptown streets around Elysian Park, usually with same-week appointments. Call (800) 260-2626 to set one up.",
     ],
     sections: [
       {
@@ -432,7 +432,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     ],
     faqs: [
       { q: "My Hoboken building has one shared laundry room. Do you clean those vents too?", a: "Yes. Shared laundry rooms in walk-ups usually have several machines feeding separate lines. We clean each line at the same $98 rate and can work with your condo board or managing agent on access." },
-      { q: "The dryer is ventless. Do I still need anything cleaned?", a: "Ventless condensing dryers are common in newer Hoboken buildings and have no duct to clean. If you are not sure which type you have, call (838) 888-2626 and we will help you check." },
+      { q: "The dryer is ventless. Do I still need anything cleaned?", a: "Ventless condensing dryers are common in newer Hoboken buildings and have no duct to clean. If you are not sure which type you have, call (800) 260-2626 and we will help you check." },
       { q: "How do I know the vent is actually clogged?", a: "Loads need a second cycle, the laundry closet gets hot and humid, or the machine smells faintly like burning dust. Any one of those in a Hoboken walk-up means the vent needs attention." },
     ],
   },
@@ -441,11 +441,11 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "dryer-vent-cleaning",
     metaTitle: "Dryer Vent Cleaning in Paterson, NJ ($98)",
     metaDescription:
-      "$98 dryer vent cleaning in Paterson. End-to-end brushing for frame multi-family homes. Same-week scheduling. Call MOMO Air Care at (838) 888-2626.",
+      "$98 dryer vent cleaning in Paterson. End-to-end brushing for frame multi-family homes. Same-week scheduling. Call MOMO Air Care at (800) 260-2626.",
     h1: "Dryer Vent Cleaning in Paterson",
     intro: [
       "Paterson's housing went up for mill workers, not for laundry machines. The big frame houses in Hillcrest, the Eastside, and South Paterson were built with basements meant for coal and storage, and that is where most dryers ended up decades later. The vents added to reach outside air are long, old, and rarely cleaned. Our $98 dryer vent cleaning clears one full line, from the dryer connection to the exterior hood, with a rotary brush running the whole length under vacuum.",
-      "Lint fires do their worst damage in exactly this kind of housing: wood frame construction, multiple families under one roof, and a dryer running every day. A clogged vent also makes the machine work harder, which shows up on the utility bill long before anything dangerous happens. If your loads in Riverside or the Totowa section take longer than they used to, that is the early warning. Call (838) 888-2626 and we can usually be at your door within the week.",
+      "Lint fires do their worst damage in exactly this kind of housing: wood frame construction, multiple families under one roof, and a dryer running every day. A clogged vent also makes the machine work harder, which shows up on the utility bill long before anything dangerous happens. If your loads in Riverside or the Totowa section take longer than they used to, that is the early warning. Call (800) 260-2626 and we can usually be at your door within the week.",
     ],
     sections: [
       {
@@ -479,11 +479,11 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "dryer-vent-cleaning",
     metaTitle: "Dryer Vent Cleaning in Elizabeth, NJ ($98)",
     metaDescription:
-      "$98 dryer vent cleaning in Elizabeth: Elmora, Peterstown, Bayway, and more. Full-length brushing, same-week visits. Call (838) 888-2626.",
+      "$98 dryer vent cleaning in Elizabeth: Elmora, Peterstown, Bayway, and more. Full-length brushing, same-week visits. Call (800) 260-2626.",
     h1: "Dryer Vent Cleaning in Elizabeth",
     intro: [
       "Elizabeth homes keep their dryers close together. In Peterstown and Elizabethport, houses sit a few feet apart, and many hold two or three families, each with laundry in the basement or on a back porch. When one of those vents clogs, hot lint-filled air backs up in a building full of people. Our $98 dryer vent cleaning clears the entire line, however it was routed, and you get to see the lint pile that comes out of it.",
-      "Elmora's capes and colonials have their own version of the problem. Many were built in the twenties and thirties, so the dryer vent was added wherever a path existed, often a long run across the basement ceiling to a side wall. Those long horizontal runs sag, and sagging duct collects lint fast. We serve every part of Elizabeth, from North Elizabeth down to Bayway, with same-week appointments in most cases. Call (838) 888-2626 and we will find a time that fits.",
+      "Elmora's capes and colonials have their own version of the problem. Many were built in the twenties and thirties, so the dryer vent was added wherever a path existed, often a long run across the basement ceiling to a side wall. Those long horizontal runs sag, and sagging duct collects lint fast. We serve every part of Elizabeth, from North Elizabeth down to Bayway, with same-week appointments in most cases. Call (800) 260-2626 and we will find a time that fits.",
     ],
     sections: [
       {
@@ -516,11 +516,11 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "dryer-vent-cleaning",
     metaTitle: "Dryer Vent Cleaning in Edison, NJ ($98)",
     metaDescription:
-      "$98 dryer vent cleaning in Edison: capes, split levels, and townhomes. Full-run brushing with airflow checks. Same-week visits. Call (838) 888-2626.",
+      "$98 dryer vent cleaning in Edison: capes, split levels, and townhomes. Full-run brushing with airflow checks. Same-week visits. Call (800) 260-2626.",
     h1: "Dryer Vent Cleaning in Edison",
     intro: [
       "Edison grew in waves, and each wave put the dryer somewhere different. The postwar capes and ranches around Clara Barton and Menlo Park usually vent from a basement or a first floor closet, while newer townhomes off Oak Tree Road often send the vent up through the roof. Our $98 dryer vent cleaning covers the full line in either case: rotary brush down the whole run, vacuum capturing the lint, and an airflow check at the machine when we finish.",
-      "The townhouse roof vent is the one that worries us most. Wet lint has to climb fifteen or twenty vertical feet, and whatever does not make it out settles back into the duct. Over a few years that becomes a packed column of fuel above a running heat source. Homeowners in North Edison split levels face a milder version with long horizontal runs. Either way, a yearly cleaning keeps it harmless. Call (838) 888-2626 and we can usually schedule within the week.",
+      "The townhouse roof vent is the one that worries us most. Wet lint has to climb fifteen or twenty vertical feet, and whatever does not make it out settles back into the duct. Over a few years that becomes a packed column of fuel above a running heat source. Homeowners in North Edison split levels face a milder version with long horizontal runs. Either way, a yearly cleaning keeps it harmless. Call (800) 260-2626 and we can usually schedule within the week.",
     ],
     sections: [
       {
@@ -553,11 +553,11 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "dryer-vent-cleaning",
     metaTitle: "Dryer Vent Cleaning in Montclair, NJ ($98)",
     metaDescription:
-      "$98 dryer vent cleaning for Montclair's older homes. Full-length brushing, careful work around original floors. Same-week visits. Call (838) 888-2626.",
+      "$98 dryer vent cleaning for Montclair's older homes. Full-length brushing, careful work around original floors. Same-week visits. Call (800) 260-2626.",
     h1: "Dryer Vent Cleaning in Montclair",
     intro: [
       "Montclair's Victorians and pre-war colonials were never meant to hold a dryer, which is why the vents in them take such strange paths. In Upper Montclair and around Watchung Plaza, a vent may cross a stone basement, pass through an old coal room, and exit a foundation wall three rooms away from the machine. Our $98 dryer vent cleaning follows the whole route with a rotary brush under vacuum, so the entire line comes clean, not just the first stretch.",
-      "Renovations created the second pattern: laundry moved up to the second floor. A bedroom-level laundry closet is convenient, but its vent often drops inside a wall and travels a long way before finding daylight, and in a hundred year old house those cavities are framed in dry old wood. Keeping that line clear is basic fire sense. We book same-week visits across Montclair, from the South End to Upper Montclair. Call (838) 888-2626 to get on the schedule.",
+      "Renovations created the second pattern: laundry moved up to the second floor. A bedroom-level laundry closet is convenient, but its vent often drops inside a wall and travels a long way before finding daylight, and in a hundred year old house those cavities are framed in dry old wood. Keeping that line clear is basic fire sense. We book same-week visits across Montclair, from the South End to Upper Montclair. Call (800) 260-2626 to get on the schedule.",
     ],
     sections: [
       {
@@ -590,11 +590,11 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "dryer-vent-cleaning",
     metaTitle: "Dryer Vent Cleaning in Clifton, NJ ($98)",
     metaDescription:
-      "$98 dryer vent cleaning in Clifton: full-length brushing plus cleared exterior hoods on low cape vents. Same-week visits. Call (838) 888-2626.",
+      "$98 dryer vent cleaning in Clifton: full-length brushing plus cleared exterior hoods on low cape vents. Same-week visits. Call (800) 260-2626.",
     h1: "Dryer Vent Cleaning in Clifton",
     intro: [
       "Clifton is a city of Cape Cods, and Cape Cods do something specific to dryer vents. In Athenia, Richfield, and Allwood, the laundry usually sits in the basement, and the vent exits through the foundation just above grade, low enough to catch leaves in fall and drifted snow in a hard winter. A blocked hood stops airflow just as surely as a packed duct. Our $98 dryer vent cleaning clears both, the full line and the exit point, in one visit.",
-      "The older two families in Botany Village and Lakeview have the other common Clifton setup: two dryers sharing one basement, each with its own aging line. Lint builds quietly in both until one load comes out damp and somebody finally looks. The simpler path is a yearly cleaning for each line, before the symptoms start. We cover every Clifton neighborhood, from Delawanna to Montclair Heights, with same-week openings in most cases. Call (838) 888-2626 to book yours.",
+      "The older two families in Botany Village and Lakeview have the other common Clifton setup: two dryers sharing one basement, each with its own aging line. Lint builds quietly in both until one load comes out damp and somebody finally looks. The simpler path is a yearly cleaning for each line, before the symptoms start. We cover every Clifton neighborhood, from Delawanna to Montclair Heights, with same-week openings in most cases. Call (800) 260-2626 to book yours.",
     ],
     sections: [
       {
@@ -628,10 +628,10 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "heat-pump-services",
     metaTitle: "Heat Pump Services in Newark, NJ: Cold-Climate Units",
     metaDescription:
-      "Cold-climate heat pumps and mini-splits for Newark homes, from Ironbound rowhouses to Forest Hill colonials. Call MOMO Air Care at (838) 888-2626.",
+      "Cold-climate heat pumps and mini-splits for Newark homes, from Ironbound rowhouses to Forest Hill colonials. Call MOMO Air Care at (800) 260-2626.",
     h1: "Heat Pump Installation and Service in Newark, NJ",
     intro: [
-      "Newark winters ask a lot of a heating system, and a modern cold-climate heat pump is finally up to the job. MOMO Air Care installs and services heat pumps across Newark, from Ironbound rowhouses to the big pre-war colonials of Forest Hill. If your home already has ductwork, we can pair a new ducted heat pump with our $179 whole-home air duct cleaning, so the first air through your new system moves through ducts we have brushed end to end and documented with before and after photos. Call (838) 888-2626 to talk it through.",
+      "Newark winters ask a lot of a heating system, and a modern cold-climate heat pump is finally up to the job. MOMO Air Care installs and services heat pumps across Newark, from Ironbound rowhouses to the big pre-war colonials of Forest Hill. If your home already has ductwork, we can pair a new ducted heat pump with our $179 whole-home air duct cleaning, so the first air through your new system moves through ducts we have brushed end to end and documented with before and after photos. Call (800) 260-2626 to talk it through.",
       "A lot of Newark housing was built before central air was even an idea. Steam radiators keep the heat side covered in Weequahic and Vailsburg, but summers mean window units in every room. Ductless mini-splits solve both problems at once: quiet wall units that cool and dehumidify in July and keep heating efficiently when January drops below freezing. Cold-climate models hold their output well below zero degrees Fahrenheit, so the old boiler can stay as backup or retire entirely. We size every system room by room instead of guessing from square footage.",
     ],
     sections: [
@@ -657,7 +657,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     faqs: [
       { q: "Will a heat pump really keep a drafty pre-war Newark home warm?", a: "Yes, if it is sized honestly. Cold-climate models hold capacity in single digits, and we calculate the load for each room. In very leaky homes we often recommend pairing the install with air sealing or insulation work." },
       { q: "Can you put mini-splits in an Ironbound rowhouse with no side yard?", a: "Yes. Condensers can sit in a small rear yard, on wall brackets, or on a flat roof with proper mounts. We plan line routes during the estimate so nothing is improvised on install day." },
-      { q: "How fast can you get to a heat pump repair in Newark?", a: "We schedule repairs within the same week across Newark, including Forest Hill, Vailsburg, and the Ironbound. Call (838) 888-2626 and we will give you a real arrival window, not a whole-day wait." },
+      { q: "How fast can you get to a heat pump repair in Newark?", a: "We schedule repairs within the same week across Newark, including Forest Hill, Vailsburg, and the Ironbound. Call (800) 260-2626 and we will give you a real arrival window, not a whole-day wait." },
     ],
   },
   {
@@ -665,10 +665,10 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "heat-pump-services",
     metaTitle: "Heat Pump & Mini-Split Service in Jersey City, NJ",
     metaDescription:
-      "Mini-splits for Jersey City brownstones and cold-climate heat pumps for the Heights. MOMO Air Care installs and repairs. Call (838) 888-2626.",
+      "Mini-splits for Jersey City brownstones and cold-climate heat pumps for the Heights. MOMO Air Care installs and repairs. Call (800) 260-2626.",
     h1: "Heat Pump and Mini-Split Services in Jersey City, NJ",
     intro: [
-      "Jersey City went from steam radiators to window units to, finally, something better. MOMO Air Care installs and services heat pumps and ductless mini-splits across Jersey City, from Hamilton Park brownstones to two-family homes in the Heights. A cold-climate heat pump heats and cools from one system, with no ducts required. While we are on site, many customers add our $98 dryer vent cleaning, since stacked washer-dryers in rowhouses and brownstones tend to push lint through long, winding vent runs. Call (838) 888-2626 for same-week scheduling.",
+      "Jersey City went from steam radiators to window units to, finally, something better. MOMO Air Care installs and services heat pumps and ductless mini-splits across Jersey City, from Hamilton Park brownstones to two-family homes in the Heights. A cold-climate heat pump heats and cools from one system, with no ducts required. While we are on site, many customers add our $98 dryer vent cleaning, since stacked washer-dryers in rowhouses and brownstones tend to push lint through long, winding vent runs. Call (800) 260-2626 for same-week scheduling.",
       "The housing mix here is unlike anywhere else in New Jersey. Downtown brownstones have plaster walls and crown molding nobody wants to cut open. The Heights and Greenville are full of two-family and three-family homes where each floor needs its own heating and cooling. Mini-splits handle both cases: slim refrigerant lines instead of bulky ducts, individual zones for each unit or floor, and real dehumidification during the sticky Hudson County summer. In winter, cold-climate models keep producing full heat through the kind of cold snaps that roll down the Hudson.",
     ],
     sections: [
@@ -703,10 +703,10 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "heat-pump-services",
     metaTitle: "Heat Pump Services in Hoboken, NJ: Mini-Splits & More",
     metaDescription:
-      "Ductless mini-splits and cold-climate heat pumps for Hoboken rowhouses and condos. Quiet, zoned comfort with no ducts. Call MOMO Air Care: (838) 888-2626.",
+      "Ductless mini-splits and cold-climate heat pumps for Hoboken rowhouses and condos. Quiet, zoned comfort with no ducts. Call MOMO Air Care: (800) 260-2626.",
     h1: "Heat Pump and Mini-Split Services in Hoboken, NJ",
     intro: [
-      "Hoboken packs more pre-war rowhouses into one square mile than almost anywhere in New Jersey, and almost none of them were built with ductwork. MOMO Air Care brings heat pump service to Hoboken: ductless mini-splits for brownstones and condos, cold-climate units that heat through January, and repairs on systems already in place. Since most Hoboken laundry setups vent through long horizontal runs, plenty of customers add our $98 dryer vent cleaning to the same visit. Call (838) 888-2626 to set up a same-week appointment.",
+      "Hoboken packs more pre-war rowhouses into one square mile than almost anywhere in New Jersey, and almost none of them were built with ductwork. MOMO Air Care brings heat pump service to Hoboken: ductless mini-splits for brownstones and condos, cold-climate units that heat through January, and repairs on systems already in place. Since most Hoboken laundry setups vent through long horizontal runs, plenty of customers add our $98 dryer vent cleaning to the same visit. Call (800) 260-2626 to set up a same-week appointment.",
       "Steam radiators still carry the winter in much of Hoboken, and they do it loudly, with one temperature for the whole building. Summer is worse: window units blocking light, dripping on the sidewalk, and straining old wiring. A mini-split system replaces both problems with wall-mounted heads that run quietly, cool and dehumidify through the humid months, and heat efficiently even when the wind comes off the Hudson in February. Each room gets its own control, which matters in narrow three-story homes where the top floor and the garden level never agree.",
     ],
     sections: [
@@ -740,10 +740,10 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "heat-pump-services",
     metaTitle: "Heat Pump Installation & Repair in Paterson, NJ",
     metaDescription:
-      "Cold-climate heat pumps and mini-splits for Paterson two-family and three-family homes. Zone each floor, cut heating bills. Call (838) 888-2626.",
+      "Cold-climate heat pumps and mini-splits for Paterson two-family and three-family homes. Zone each floor, cut heating bills. Call (800) 260-2626.",
     h1: "Heat Pump Installation and Repair in Paterson, NJ",
     intro: [
-      "Paterson's two-family and three-family homes were built for radiator heat, and many still run on boilers that drink fuel all winter. MOMO Air Care installs and repairs heat pumps across Paterson, from Hillcrest to the Eastside to South Paterson. A cold-climate heat pump gives each floor its own heating and cooling, which means no more arguing over one thermostat. And if any part of your home does have ductwork, our $179 whole-home air duct cleaning gets it brushed clean, end to end, with before and after photos of every duct. Call (838) 888-2626.",
+      "Paterson's two-family and three-family homes were built for radiator heat, and many still run on boilers that drink fuel all winter. MOMO Air Care installs and repairs heat pumps across Paterson, from Hillcrest to the Eastside to South Paterson. A cold-climate heat pump gives each floor its own heating and cooling, which means no more arguing over one thermostat. And if any part of your home does have ductwork, our $179 whole-home air duct cleaning gets it brushed clean, end to end, with before and after photos of every duct. Call (800) 260-2626.",
       "For owners who rent out a floor or two, the math matters as much as the comfort. Heat pumps let you put each apartment on its own zone and, where the wiring allows, its own meter, so tenants control and pay for what they actually use. Summers in Passaic County are humid, and winters bring real snow, so we only install cold-climate models that keep heating when the temperature drops near zero. We size each system from the actual rooms, window counts, and insulation, not from a one-size chart.",
     ],
     sections: [
@@ -778,10 +778,10 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "heat-pump-services",
     metaTitle: "Heat Pump Services in Elizabeth, NJ: Dual-Fuel & More",
     metaDescription:
-      "Heat pumps for Elizabeth homes: dual-fuel with your gas furnace or ductless mini-splits for radiator houses. MOMO Air Care, call (838) 888-2626.",
+      "Heat pumps for Elizabeth homes: dual-fuel with your gas furnace or ductless mini-splits for radiator houses. MOMO Air Care, call (800) 260-2626.",
     h1: "Heat Pump Services in Elizabeth, NJ",
     intro: [
-      "Elizabeth homes split roughly into two camps: houses with furnaces and ductwork, and older houses that still heat with radiators. MOMO Air Care installs heat pumps for both across Elizabeth, from Elmora colonials to Peterstown rowhouses. If your home has ducts, a heat pump can slide into the system you already own, and our $179 whole-home air duct cleaning makes sure the new equipment is not pushing air through decades of dust: every duct brushed under vacuum, with before and after photos. Call (838) 888-2626 to get a visit on the calendar this week.",
+      "Elizabeth homes split roughly into two camps: houses with furnaces and ductwork, and older houses that still heat with radiators. MOMO Air Care installs heat pumps for both across Elizabeth, from Elmora colonials to Peterstown rowhouses. If your home has ducts, a heat pump can slide into the system you already own, and our $179 whole-home air duct cleaning makes sure the new equipment is not pushing air through decades of dust: every duct brushed under vacuum, with before and after photos. Call (800) 260-2626 to get a visit on the calendar this week.",
       "The case for a heat pump in Elizabeth is the climate itself. Summers turn thick and humid, winters bring snow and hard freezes, and a cold-climate heat pump handles both from one system. For homes with a working gas furnace, a dual-fuel setup is often the smart middle path: the heat pump runs most of the season at lower cost, and the furnace takes over automatically on the coldest mornings. For radiator homes in North Elizabeth or the Burg, ductless mini-splits add cooling and efficient heat without tearing into walls.",
     ],
     sections: [
@@ -815,10 +815,10 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "heat-pump-services",
     metaTitle: "Heat Pump Installation in Edison, NJ: Ducted & Ductless",
     metaDescription:
-      "Swap an aging central AC for a cold-climate heat pump. Ducted and mini-split installs across Edison, NJ by MOMO Air Care. Call (838) 888-2626.",
+      "Swap an aging central AC for a cold-climate heat pump. Ducted and mini-split installs across Edison, NJ by MOMO Air Care. Call (800) 260-2626.",
     h1: "Heat Pump Installation and Service in Edison, NJ",
     intro: [
-      "Edison grew up after the war, which means most of the township's ranches, split-levels, and colonials already have ductwork, and that makes them ideal heat pump candidates. MOMO Air Care installs and services heat pumps across Edison, from Clara Barton to North Edison to Oak Tree. When a central AC gives out, replacing it with a cold-climate heat pump adds efficient winter heating for roughly the same footprint. Many customers pair the install with our $179 whole-home air duct cleaning, so the new system starts life with every duct brushed clean and photographed. Call (838) 888-2626.",
+      "Edison grew up after the war, which means most of the township's ranches, split-levels, and colonials already have ductwork, and that makes them ideal heat pump candidates. MOMO Air Care installs and services heat pumps across Edison, from Clara Barton to North Edison to Oak Tree. When a central AC gives out, replacing it with a cold-climate heat pump adds efficient winter heating for roughly the same footprint. Many customers pair the install with our $179 whole-home air duct cleaning, so the new system starts life with every duct brushed clean and photographed. Call (800) 260-2626.",
       "The usual Edison setup is a gas furnace and a separate AC condenser, both doing one job each. A heat pump does both jobs with one outdoor unit, and in dual-fuel form it keeps your furnace as the backup for the coldest stretches of a New Jersey winter. Split-levels get a particular benefit: the half-floors that never matched the thermostat can finally be balanced, either through the existing ducts or with a mini-split head added to the stubborn room over the garage.",
     ],
     sections: [
@@ -853,10 +853,10 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "heat-pump-services",
     metaTitle: "Heat Pump & Mini-Split Service in Montclair, NJ",
     metaDescription:
-      "Mini-splits and cold-climate heat pumps for Montclair Victorians and radiator homes. Keep the plaster, lose the window units. Call (838) 888-2626.",
+      "Mini-splits and cold-climate heat pumps for Montclair Victorians and radiator homes. Keep the plaster, lose the window units. Call (800) 260-2626.",
     h1: "Heat Pump and Mini-Split Services in Montclair, NJ",
     intro: [
-      "Montclair's Victorians and big pre-war colonials were built with craftsmanship worth protecting, and that is exactly why so many of them still rely on radiators and window units. MOMO Air Care brings heat pump services to Montclair: ductless mini-splits that respect original plaster and trim, cold-climate systems that heat through a snowy Essex County winter, and repairs on equipment already in place. While our crew is there, many homeowners add the $98 dryer vent cleaning, a quick job that matters in older homes with long basement vent runs. Call (838) 888-2626.",
+      "Montclair's Victorians and big pre-war colonials were built with craftsmanship worth protecting, and that is exactly why so many of them still rely on radiators and window units. MOMO Air Care brings heat pump services to Montclair: ductless mini-splits that respect original plaster and trim, cold-climate systems that heat through a snowy Essex County winter, and repairs on equipment already in place. While our crew is there, many homeowners add the $98 dryer vent cleaning, a quick job that matters in older homes with long basement vent runs. Call (800) 260-2626.",
       "Steam heat has real virtues, and nobody should rip out a working boiler on principle. The gap it leaves is cooling, and in a three-story Victorian near Watchung Plaza or in the South End, the third floor can be unlivable by July. Mini-splits fill that gap with quiet, zoned cooling and serious dehumidification, and because cold-climate models heat efficiently below zero, they can carry the shoulder seasons too, letting the boiler rest from March to November. The result is a house that is finally comfortable on every floor, in every season.",
     ],
     sections: [
@@ -882,7 +882,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     faqs: [
       { q: "Will mini-split heads look out of place in a Montclair Victorian?", a: "Placed well, they read as quiet white rectangles high on a wall, and ceiling-recessed cassettes are nearly invisible. We walk each room with you and choose placements that keep sightlines to original trim and windows clean." },
       { q: "Can a heat pump replace my oil boiler in Montclair?", a: "Often, yes. Cold-climate heat pumps now handle full New Jersey winters, and dropping oil usually cuts both cost and hassle. We size the system room by room first, since old-house heat loss varies wildly." },
-      { q: "Do you service mini-splits in Upper Montclair that another company installed?", a: "Yes. We repair and maintain all major brands, including cleanings of indoor heads, which quietly collect dust and mold when skipped for a few seasons. Same-week appointments are the norm, call (838) 888-2626." },
+      { q: "Do you service mini-splits in Upper Montclair that another company installed?", a: "Yes. We repair and maintain all major brands, including cleanings of indoor heads, which quietly collect dust and mold when skipped for a few seasons. Same-week appointments are the norm, call (800) 260-2626." },
     ],
   },
   {
@@ -890,10 +890,10 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     service: "heat-pump-services",
     metaTitle: "Heat Pump Services in Clifton, NJ: Repair & Install",
     metaDescription:
-      "Cold-climate heat pumps for Clifton Cape Cods, colonials, and two-families. Installs, repairs, dual-fuel. MOMO Air Care: (838) 888-2626.",
+      "Cold-climate heat pumps for Clifton Cape Cods, colonials, and two-families. Installs, repairs, dual-fuel. MOMO Air Care: (800) 260-2626.",
     h1: "Heat Pump Services in Clifton, NJ",
     intro: [
-      "Clifton's housing runs from brick two-families in Botany Village to Cape Cods in Athenia and Allwood, and almost every one of them has the same sore spot: a second floor that swelters in July and never quite warms in January. MOMO Air Care installs and repairs heat pumps across Clifton. For homes with ductwork, we often pair a new system with our $179 whole-home air duct cleaning, every duct brushed its full length under vacuum and documented with before and after photos. Call (838) 888-2626 and we can usually get out within the week.",
+      "Clifton's housing runs from brick two-families in Botany Village to Cape Cods in Athenia and Allwood, and almost every one of them has the same sore spot: a second floor that swelters in July and never quite warms in January. MOMO Air Care installs and repairs heat pumps across Clifton. For homes with ductwork, we often pair a new system with our $179 whole-home air duct cleaning, every duct brushed its full length under vacuum and documented with before and after photos. Call (800) 260-2626 and we can usually get out within the week.",
       "A Cape Cod's upstairs bedrooms sit tight under the roof, with knee walls and short ducts if any ducts at all, which is why they bake in summer. A single mini-split head per bedroom, or one ducted unit serving the whole upper floor, fixes the problem without wrestling new ductwork through tight framing. Downstairs, a cold-climate heat pump can take over from an aging furnace or team with it in a dual-fuel pairing, running cheaper electric heat most days and saving gas for the deepest freezes.",
     ],
     sections: [
@@ -919,7 +919,7 @@ export const CITY_SERVICES_CONTENT: CityServiceContent[] = [
     faqs: [
       { q: "Can you cool the second floor of my Clifton Cape Cod without new ductwork?", a: "Yes. One mini-split head per bedroom, or a compact ducted unit tucked into the knee-wall space, handles upstairs heat without opening walls downstairs. Both options also heat efficiently in winter." },
       { q: "Does a heat pump still make sense if I keep my gas furnace?", a: "Yes, that is a dual-fuel setup. The heat pump covers most of the winter at lower cost, and the furnace fires on the coldest days. The controls switch automatically, so you never think about it." },
-      { q: "How quickly can you repair a heat pump in Clifton in winter?", a: "We hold same-week slots for heating repairs across Clifton, from Delawanna to Lakeview. Call (838) 888-2626, describe the symptoms, and we will bring the common parts for your brand on the truck." },
+      { q: "How quickly can you repair a heat pump in Clifton in winter?", a: "We hold same-week slots for heating repairs across Clifton, from Delawanna to Lakeview. Call (800) 260-2626, describe the symptoms, and we will bring the common parts for your brand on the truck." },
     ],
   },
 ];
