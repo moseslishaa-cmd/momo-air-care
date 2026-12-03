@@ -96,6 +96,13 @@ export function Hero() {
           ? 'linear-gradient(180deg, rgba(255,255,255,0.94) 0%, rgba(255,255,255,0.86) 46%, rgba(255,255,255,0.25) 100%)'
           : 'linear-gradient(90deg, rgba(255,255,255,0.97) 0%, rgba(255,255,255,0.92) 34%, rgba(255,255,255,0.45) 55%, rgba(255,255,255,0) 78%)',
       }} />
+      {/* Bottom fade: the photo melts into the warm tone the results section
+          starts with, instead of a hard cut to white. */}
+      <div aria-hidden="true" style={{
+        position: 'absolute', left: 0, right: 0, bottom: 0,
+        height: isMobile ? '130px' : '150px', pointerEvents: 'none',
+        background: 'linear-gradient(180deg, rgba(240,232,218,0) 0%, rgba(240,232,218,0.55) 55%, #F0E8DA 100%)',
+      }} />
 
       <div style={{
         position: 'relative', maxWidth: '1200px', margin: '0 auto',

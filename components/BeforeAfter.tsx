@@ -155,13 +155,19 @@ export function BeforeAfter() {
   const isMobile = useIsMobile();
 
   return (
-    <section id="results" style={{ background: '#fff', padding: isMobile ? '48px 16px 10px' : '70px 24px 16px' }}>
+    <section id="results" style={{
+      background: [
+        'radial-gradient(ellipse 760px 340px at 50% 110px, rgba(255,212,0,0.16), transparent 70%)',
+        'linear-gradient(180deg, #F0E8DA 0%, #F7F1E7 40%, #FFFFFF 80%)',
+      ].join(', '),
+      padding: isMobile ? '48px 16px 10px' : '70px 24px 16px',
+    }}>
       <div style={{ maxWidth: '1180px', margin: '0 auto' }}>
         <Reveal>
           <h2 style={{ textAlign: 'center', margin: `0 0 ${isMobile ? '20px' : '30px'}` }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/results/heading-see-the-difference.jpg"
+              src="/results/heading-see-the-difference.webp"
               alt="See the Difference. Real before and after photos from our own jobs."
               draggable={false}
               style={{ display: 'inline-block', width: '100%', maxWidth: isMobile ? '360px' : '560px', height: 'auto' }}

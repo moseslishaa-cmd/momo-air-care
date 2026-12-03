@@ -5,7 +5,13 @@ Homepage section id="results" (components/BeforeAfter.tsx) between Hero and
 Deal179Banner: interactive drag slider comparing real job photos (BEFORE left /
 AFTER right, yellow handle, pointer + keyboard). Content lives in
 lib/beforeAfter.ts; photos in public/results/ (900x1200 JPEG, EXIF STRIPPED via
-PIL -- phone photos can carry GPS, always strip). COMPLETE with 3 pairs:
+PIL -- phone photos can carry GPS, always strip). BACKGROUND 2026-12-03: the
+section sits on a warm gradient (#F0E8DA -> white, plus a soft yellow radial
+glow behind the heading) and Hero.tsx has a bottom fade div melting the photo
+into that same tone -- owner asked for a blend, "too white" before. RULE: the
+owner's designed graphics (heading + caption cards) are saved as TRANSPARENT
+WebP (alpha kept, never flattened onto white) in public/results/, because they
+sit on a tinted background. COMPLETE with 3 pairs:
 air-duct, blower, return. Each pair also has an owner-designed captionImage
 card (public/results/caption-*.jpg) shown under its slider; title+caption are
 its alt text, and pairs without a captionImage fall back to a text card.
