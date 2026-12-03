@@ -24,30 +24,30 @@ export function BookingSection() {
         <Reveal delay={0.08}>
           <div style={{
             display: 'flex', flexDirection: isMobile ? 'column' : 'row',
-            alignItems: isMobile ? 'center' : 'flex-end', marginLeft: isMobile ? 0 : '-110px',
+            alignItems: isMobile ? 'center' : 'flex-end', marginRight: isMobile ? 0 : '-110px',
           }}>
+
+            <div style={{ flex: 1, width: isMobile ? '100%' : 'auto', order: 1 }}>
+              <BookingWizard page="home-booking" />
+            </div>
 
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/momo-thumbs.webp"
-              alt="MOMO Air Care giraffe mascot giving a thumbs up"
+              src="/momo-soeasy.webp"
+              alt="MOMO Air Care giraffe mascot saying So Easy"
               width={200}
               height={300}
               loading="lazy"
               style={{
-                width: isMobile ? '140px' : '200px',
+                width: isMobile ? '150px' : '200px',
                 height: 'auto', maxWidth: '45%',
-                order: isMobile ? 2 : 0, flexShrink: 0,
+                order: 2, flexShrink: 0,
                 objectFit: 'contain', objectPosition: 'bottom',
                 marginBottom: isMobile ? '-2px' : '-6px',
                 marginTop: isMobile ? '10px' : 0,
                 filter: isMobile ? 'drop-shadow(0 10px 20px rgba(0,0,0,0.2))' : undefined,
               }}
             />
-
-            <div style={{ flex: 1, width: isMobile ? '100%' : 'auto', order: isMobile ? 1 : 0 }}>
-              <BookingWizard page="home-booking" />
-            </div>
           </div>
         </Reveal>
       </div>
