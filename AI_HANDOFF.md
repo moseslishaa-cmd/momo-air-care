@@ -257,6 +257,36 @@ user request.
   were left untouched. Blob cleanup rule: ALWAYS curl each recent blob and read
   the name before deleting; delete only your own marked TEST submissions.
 
+## GOOGLE SEARCH CLEANUP + GSC (2026-12-02)
+- Google's cached result for momoaircare.com still showed the OLD Seattle-era
+  site (title with "Chimney Cleaning", Greater Seattle WA description, Puget
+  Sound sitelinks, old script-logo favicon). The LIVE site was verified clean:
+  all 72 sitemap URLs swept, zero chimney/Seattle/Puget hits ("Washington
+  Street" on the Hoboken combo pages is the real Hoboken street, legitimate).
+- Last code remnants fixed: ServicePage.tsx linked Bellevue + Renton (now
+  Jersey City + Paterson); stale comments in lib/reviews.ts and lib/guides.ts.
+- NEW FAVICON (owner-supplied M roundel: white script M, yellow circle, black
+  ring): app/favicon.ico (16/32/48) + app/icon.png (512) + app/apple-icon.png
+  (180). Source image recovered from the conversation transcript (owner pasted
+  it; "the favicon I already have" — he called the source "וובזיר", origin
+  service never identified). Build script pattern in scratchpad; source saved
+  nowhere else, the 512px app/icon.png is now the canonical copy.
+- Homepage title: "MOMO Air Care - Home" → "MOMO Air Care | Air Duct & Dryer
+  Vent Cleaning in New Jersey" (layout.tsx title.default).
+- **Google Search Console IS NOW SET UP**: URL-prefix property
+  https://momoaircare.com, verified 2026-12-02 under the owner's Google
+  account (Chrome profile M) via HTML file (public/google74907ac9e34b60c3.html)
+  + meta tag (layout.tsx metadata.verification.google). DO NOT remove either.
+  sitemap.xml submitted (initial status "Couldn't fetch" is normal, re-check).
+  Indexing requested for: /, /about, /contact, /guides, /service-areas,
+  /air-conditioning (the stale sitelinks). Expect the snippet/favicon/title to
+  refresh within days; re-check google "momoaircare" and the Sitemaps status.
+- Facebook: the two old "Momo Air Care" FB pages (Seattle, "Chimney Cleaning,
+  Repair & Replacement Experts" descriptions) are NOT manageable from the
+  Chrome-profile-M Facebook login — it has only the "Local service" page
+  (Chimney4U) in Meta Business Suite. The MOMO pages live under a different FB
+  account; owner must say which before they can be cleaned up.
+
 ## OPEN ITEMS — next steps in order
 1. ~~Lead form activation~~ **DONE 2026-07-28** — see "Lead Delivery" section above.
    Note: the curl-only test of /api/quote returns 502/fallback BY DESIGN (datacenter
