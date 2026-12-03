@@ -95,8 +95,8 @@ export function AboutPage() {
           <Reveal>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/momo-soeasy.webp"
-              alt="MOMO the giraffe mascot saying So Easy"
+              src="/momo-think-gold.png"
+              alt="MOMO the giraffe mascot thinking"
               width={220}
               height={330}
               loading="lazy"
