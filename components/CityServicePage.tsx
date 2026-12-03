@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { NavBar } from './NavBar';
 import { Footer } from './Footer';
 import { StickyBar } from './StickyBar';
-import { BookingWizard } from './BookingWizard';
+import { MascotBooking } from './MascotBooking';
 import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
 import { OFFERS, SITE, YELLOW } from '@/lib/site';
@@ -213,7 +213,7 @@ export function CityServicePage({
               <p style={{ textAlign: 'center', fontFamily: 'var(--font-inter), sans-serif', fontSize: '0.9rem', color: '#777', margin: '0 0 22px' }}>
                 Same-week scheduling in most cases. Call <a href={SITE.phoneHref} style={{ color: '#8f7300', fontWeight: 800, textDecoration: 'none' }}>{SITE.phoneDisplay}</a> or send the form.
               </p>
-              <BookingWizard page={`${combo.city}-${combo.service}`} fixedService={svc.nav} />
+              <MascotBooking page={`${combo.city}-${combo.service}`} fixedService={svc.nav} />
             </Reveal>
           </div>
         </section>

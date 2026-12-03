@@ -174,13 +174,19 @@ export function BookingWizard({ page, fixedService }: { page: string; fixedServi
 
       {status === 'success' ? (
         <div style={{ textAlign: 'center', padding: '28px 8px' }} role="status">
-          <div aria-hidden="true" style={{
-            width: '58px', height: '58px', margin: '0 auto 14px', borderRadius: '50%',
-            background: YELLOW, color: '#111',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontSize: '1.9rem', fontWeight: 900,
-            boxShadow: '0 8px 22px rgba(255,212,0,0.45)',
-          }}>✓</div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/momo-thumbs.webp"
+            alt=""
+            aria-hidden="true"
+            width={120}
+            height={180}
+            style={{
+              width: '120px', height: 'auto', display: 'block',
+              margin: '0 auto 12px',
+              filter: 'drop-shadow(0 12px 24px rgba(255,212,0,0.45))',
+            }}
+          />
           <h3 style={{ fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '1.4rem', color: '#111', margin: '0 0 10px', letterSpacing: '0.04em' }}>
             Booking Request Sent{sentName ? `, ${sentName}` : ''}!
           </h3>

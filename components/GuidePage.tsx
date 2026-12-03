@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { NavBar } from './NavBar';
 import { Footer } from './Footer';
 import { StickyBar } from './StickyBar';
-import { BookingWizard } from './BookingWizard';
+import { MascotBooking } from './MascotBooking';
 import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
 import { SITE } from '@/lib/site';
@@ -166,7 +166,7 @@ export function GuidePage({ guide }: { guide: GuideContent }) {
               <p style={{ textAlign: 'center', fontFamily: 'var(--font-inter), sans-serif', fontSize: '0.9rem', color: '#777', margin: '0 0 22px' }}>
                 Honest answers and free quotes, call <a href={SITE.phoneHref} style={{ color: '#8f7300', fontWeight: 800, textDecoration: 'none' }}>{SITE.phoneDisplay}</a> or send the form.
               </p>
-              <BookingWizard page={`guide-${guide.slug}`} />
+              <MascotBooking page={`guide-${guide.slug}`} />
             </Reveal>
           </div>
         </section>
