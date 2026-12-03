@@ -200,6 +200,25 @@ user request.
 - Forms: Contact form posts to /api/quote (validation, honeypot `company`, rate limit),
   which forwards server-side to FormSubmit → moses.lishaa@gmail.com.
 
+## $179 DEAL LANDING PAGE (2026-12-02)
+- **URL: momoaircare.com/179** — dedicated landing page for the $179 whole-home duct
+  cleaning offer. Route `app/179/page.tsx` (metadata + Offer/FAQPage/BreadcrumbList
+  JSON-LD), body `components/Deal179Page.tsx`, copy in `lib/deal179.ts`.
+- Included checklist + 4-step process are IMPORTED from the air-duct entry in
+  `lib/services.ts` (single source of truth — edit claims there, not in the page).
+- Copy was drafted by a 2-angle agent workflow, merged, and adversarially rule-audited;
+  two audit violations (implied competitor accusation, invented compensation claim in
+  "Why One Flat Price") were rewritten before shipping. Keep that section neutral:
+  describe per-vent pricing as confusing, never accuse competitors of deceit.
+- Homepage hero: the old small $179 chip is now a prominent promo card (big yellow
+  $179 + "Whole-Home Duct Cleaning / Every duct, photo proof") linking to **/179**,
+  not /air-duct-cleaning. Hero badge "Same Day Service" was corrected to
+  "Same-Week Service" (no-same-day content rule).
+- Booking form on /179 uses `MascotBooking page="179-deal" fixedService="Air Duct
+  Cleaning"` — service step skipped, leads arrive tagged `179-deal`.
+- /179 is in the sitemap (priority 0.9). Deal hero shows momo-soeasy.webp on
+  desktop only (mobile hero stays clean; mascot still appears at the booking form).
+
 ## OPEN ITEMS — next steps in order
 1. ~~Lead form activation~~ **DONE 2026-07-28** — see "Lead Delivery" section above.
    Note: the curl-only test of /api/quote returns 502/fallback BY DESIGN (datacenter
