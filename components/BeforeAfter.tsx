@@ -35,8 +35,10 @@ function CompareCard({ pair, isMobile }: { pair: BeforeAfterPair; isMobile: bool
     if (e.key === 'ArrowRight') { setPos((p) => Math.min(96, p + 5)); e.preventDefault(); }
   };
 
+  // Each label lives inside its own image layer, so dragging the divider
+  // covers or clips the label together with its photo.
   const labelStyle: React.CSSProperties = {
-    position: 'absolute', top: '12px', zIndex: 3, height: '38px', width: 'auto',
+    position: 'absolute', top: '12px', height: '38px', width: 'auto',
     pointerEvents: 'none', filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.35))',
   };
 
@@ -63,25 +65,26 @@ function CompareCard({ pair, isMobile }: { pair: BeforeAfterPair; isMobile: bool
           boxShadow: '0 16px 40px rgba(0,0,0,0.18)', outline: 'none',
         }}
       >
-        {/* AFTER fills the frame (right side stays visible) */}
+        {/* AFTER fills the frame (right side stays visible); its label is in
+            this layer, so the before layer covers it as the divider passes. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={pair.after} alt={pair.altAfter} loading="lazy" draggable={false}
           style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }}
         />
-        {/* BEFORE on top, clipped to the left of the divider */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/results/label-after.png" alt="After" draggable={false} style={{ ...labelStyle, right: '14px' }} />
+        {/* BEFORE on top, clipped to the left of the divider; its label is
+            inside the clipped layer, so it is cut away with it. */}
         <div style={{ position: 'absolute', inset: 0, clipPath: `inset(0 ${100 - pos}% 0 0)`, zIndex: 1 }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={pair.before} alt={pair.altBefore} loading="lazy" draggable={false}
             style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }}
           />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/results/label-before.png" alt="Before" draggable={false} style={{ ...labelStyle, left: '14px' }} />
         </div>
-
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/results/label-before.png" alt="Before" draggable={false} style={{ ...labelStyle, left: '14px' }} />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/results/label-after.png" alt="After" draggable={false} style={{ ...labelStyle, right: '14px' }} />
 
         {/* Divider + handle */}
         <div style={{
