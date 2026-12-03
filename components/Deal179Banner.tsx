@@ -144,7 +144,7 @@ export function Deal179Banner() {
                   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', flexShrink: 0, maxWidth: '46%', marginRight: '-8px' }}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src="/logo-nav.png"
+                      src="/logo-deal.webp"
                       alt=""
                       aria-hidden="true"
                       width={112}
@@ -176,7 +176,7 @@ export function Deal179Banner() {
               <>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/logo-nav.png"
+                  src="/logo-deal.webp"
                   alt=""
                   aria-hidden="true"
                   width={185}
