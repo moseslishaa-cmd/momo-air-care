@@ -114,26 +114,40 @@ function CompareCard({ pair, isMobile }: { pair: BeforeAfterPair; isMobile: bool
         Drag to compare
       </p>
 
-      <div style={{
-        margin: '14px auto 0', maxWidth: '400px', textAlign: 'center',
-        background: '#111', border: '2px solid ' + YELLOW, borderRadius: '16px',
-        padding: '13px 18px 14px', boxShadow: '0 10px 26px rgba(0,0,0,0.16)',
-      }}>
-        <h3 style={{
-          margin: '0 0 5px',
-          fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700,
-          fontSize: '1rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: YELLOW,
+      {pair.captionImage ? (
+        /* eslint-disable-next-line @next/next/no-img-element */
+        <img
+          src={pair.captionImage}
+          alt={`${pair.title}. ${pair.caption}`}
+          loading="lazy"
+          draggable={false}
+          style={{
+            display: 'block', width: '100%', height: 'auto', margin: '14px auto 0',
+            borderRadius: '18px', boxShadow: '0 10px 26px rgba(0,0,0,0.16)',
+          }}
+        />
+      ) : (
+        <div style={{
+          margin: '14px auto 0', maxWidth: '400px', textAlign: 'center',
+          background: '#111', border: '2px solid ' + YELLOW, borderRadius: '16px',
+          padding: '13px 18px 14px', boxShadow: '0 10px 26px rgba(0,0,0,0.16)',
         }}>
-          {pair.title}
-        </h3>
-        <p style={{
-          margin: 0,
-          fontFamily: 'var(--font-inter), sans-serif', fontWeight: 600,
-          fontSize: isMobile ? '0.84rem' : '0.88rem', color: '#fff', lineHeight: 1.55,
-        }}>
-          {pair.caption}
-        </p>
-      </div>
+          <h3 style={{
+            margin: '0 0 5px',
+            fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700,
+            fontSize: '1rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: YELLOW,
+          }}>
+            {pair.title}
+          </h3>
+          <p style={{
+            margin: 0,
+            fontFamily: 'var(--font-inter), sans-serif', fontWeight: 600,
+            fontSize: isMobile ? '0.84rem' : '0.88rem', color: '#fff', lineHeight: 1.55,
+          }}>
+            {pair.caption}
+          </p>
+        </div>
+      )}
     </div>
   );
 }

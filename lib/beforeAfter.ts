@@ -5,6 +5,9 @@ export type BeforeAfterPair = {
   id: string;
   title: string;
   caption: string;
+  // Owner-designed caption graphic shown under the slider instead of the
+  // text card; title + caption still serve as its alt text.
+  captionImage?: string;
   before: string;
   after: string;
   altBefore: string;
@@ -16,6 +19,7 @@ export const BEFORE_AFTER: BeforeAfterPair[] = [
     id: 'air-duct',
     title: 'Air Duct Cleaning',
     caption: 'A real customer duct. Brushed out to clean bare metal.',
+    captionImage: '/results/caption-air-duct.jpg',
     before: '/results/duct-before.jpg',
     after: '/results/duct-after.jpg',
     altBefore: 'Inside an air duct before cleaning, coated with dust and debris',
