@@ -158,29 +158,15 @@ export function BeforeAfter() {
     <section id="results" style={{ background: '#fff', padding: isMobile ? '48px 16px 10px' : '70px 24px 16px' }}>
       <div style={{ maxWidth: '1180px', margin: '0 auto' }}>
         <Reveal>
-          <div style={{ textAlign: 'center', marginBottom: isMobile ? '26px' : '36px' }}>
-            <span style={{
-              display: 'inline-block',
-              fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.7rem',
-              letterSpacing: '0.24em', textTransform: 'uppercase', color: '#111',
-              background: YELLOW, borderRadius: '999px', padding: '7px 16px', marginBottom: '16px',
-            }}>
-              Real Jobs, Real Photos
-            </span>
-            <h2 style={{
-              fontFamily: 'var(--font-fraunces), serif', fontWeight: 900,
-              fontSize: isMobile ? 'clamp(1.7rem, 7.6vw, 2.2rem)' : 'clamp(2.1rem, 3.6vw, 2.8rem)',
-              lineHeight: 1.1, color: '#111', margin: '0 0 12px',
-            }}>
-              See the <span style={{ color: '#b89a00' }}>Difference.</span>
-            </h2>
-            <p style={{
-              fontFamily: 'var(--font-inter), sans-serif', fontSize: isMobile ? '0.9rem' : '0.95rem',
-              color: '#666', lineHeight: 1.7, maxWidth: '520px', margin: '0 auto',
-            }}>
-              Photos from our own jobs. Drag the handle to see what a real cleaning looks like.
-            </p>
-          </div>
+          <h2 style={{ textAlign: 'center', margin: `0 0 ${isMobile ? '20px' : '30px'}` }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/results/heading-see-the-difference.jpg"
+              alt="See the Difference. Real before and after photos from our own jobs."
+              draggable={false}
+              style={{ display: 'inline-block', width: '100%', maxWidth: isMobile ? '360px' : '560px', height: 'auto' }}
+            />
+          </h2>
         </Reveal>
 
         <div style={{
