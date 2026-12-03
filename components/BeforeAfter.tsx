@@ -46,23 +46,12 @@ function CompareCard({ pair, isMobile }: { pair: BeforeAfterPair; isMobile: bool
     <div>
       <div
         ref={frameRef}
-        role="slider"
-        tabIndex={0}
-        aria-label={`Compare ${pair.title} before and after. Use left and right arrow keys to move the divider.`}
-        aria-valuemin={0}
-        aria-valuemax={100}
-        aria-valuenow={Math.round(pos)}
-        onPointerDown={onPointerDown}
-        onPointerMove={onPointerMove}
-        onPointerUp={onPointerUp}
-        onPointerCancel={onPointerUp}
-        onKeyDown={onKeyDown}
         style={{
           position: 'relative', width: '100%', aspectRatio: '3 / 4',
-          borderRadius: '20px', overflow: 'hidden', cursor: 'ew-resize',
-          touchAction: 'none', userSelect: 'none', WebkitUserSelect: 'none',
+          borderRadius: '20px', overflow: 'hidden',
+          userSelect: 'none', WebkitUserSelect: 'none',
           border: '2px solid #111', background: '#111',
-          boxShadow: '0 16px 40px rgba(0,0,0,0.18)', outline: 'none',
+          boxShadow: '0 16px 40px rgba(0,0,0,0.18)',
         }}
       >
         {/* AFTER fills the frame (right side stays visible); its label is in
@@ -86,14 +75,36 @@ function CompareCard({ pair, isMobile }: { pair: BeforeAfterPair; isMobile: bool
           <img src="/results/label-before.png" alt="Before" draggable={false} style={{ ...labelStyle, left: '14px' }} />
         </div>
 
-        {/* Divider + handle */}
+        {/* Divider line (not interactive) */}
         <div style={{
           position: 'absolute', top: 0, bottom: 0, left: `${pos}%`, zIndex: 2,
           width: '3px', background: YELLOW, transform: 'translateX(-50%)',
           boxShadow: '0 0 12px rgba(0,0,0,0.45)', pointerEvents: 'none',
-        }}>
+        }} />
+        {/* Handle: the ONLY draggable element, so page scrolling over the
+            photos stays free on touch screens. The hit area is larger than
+            the visible circle for comfortable thumbs. */}
+        <div
+          role="slider"
+          tabIndex={0}
+          aria-label={`Compare ${pair.title} before and after. Drag the handle or use left and right arrow keys.`}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={Math.round(pos)}
+          onPointerDown={onPointerDown}
+          onPointerMove={onPointerMove}
+          onPointerUp={onPointerUp}
+          onPointerCancel={onPointerUp}
+          onKeyDown={onKeyDown}
+          style={{
+            position: 'absolute', top: '50%', left: `${pos}%`, zIndex: 3,
+            width: '68px', height: '68px', transform: 'translate(-50%, -50%)',
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            touchAction: 'none', cursor: 'ew-resize', outline: 'none',
+            background: 'transparent',
+          }}
+        >
           <span style={{
-            position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%, -50%)',
             width: '46px', height: '46px', borderRadius: '50%', background: YELLOW,
             border: '3px solid #111', display: 'flex', alignItems: 'center', justifyContent: 'center',
             boxShadow: '0 6px 18px rgba(0,0,0,0.35)',
