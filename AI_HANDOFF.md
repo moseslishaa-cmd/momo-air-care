@@ -216,6 +216,11 @@ user request.
   invented compensation claim) were rewritten before shipping. The file still holds
   the full landing-page copy set (FAQs, flat-price and photo-proof paragraphs) —
   only the hero fields are rendered now; keep the rest for ads/future use.
+- Balloon reveal (owner request 2026-12-02): when the banner scrolls into view it
+  is covered by 18 SVG balloons reading MOMO (black with yellow text, yellow with
+  black text, fixed positions so SSR matches client), which hold ~1s then float up
+  and fade (framer-motion). Overlay is pointer-events: none, unmounts after 4s,
+  and is skipped entirely under prefers-reduced-motion. Plays once per page load.
 - Homepage hero $179 promo card links to **#deal** (scrolls to the ad). Hero badge
   "Same Day Service" was corrected to "Same-Week Service" (no-same-day rule).
 - next.config.mjs has a temporary redirect `/179 → /#deal` (the page was live
