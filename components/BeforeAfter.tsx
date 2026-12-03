@@ -167,7 +167,7 @@ export function BeforeAfter() {
           <h2 style={{ textAlign: 'center', margin: `0 0 ${isMobile ? '20px' : '30px'}` }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/results/heading-see-the-difference.webp"
+              src="/results/heading-see-the-difference-2.webp"
               alt="See the Difference. Real before and after photos from our own jobs."
               draggable={false}
               style={{ display: 'inline-block', width: '100%', maxWidth: isMobile ? '360px' : '560px', height: 'auto' }}
