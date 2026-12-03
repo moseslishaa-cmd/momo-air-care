@@ -15,8 +15,7 @@ export const BEFORE_AFTER: BeforeAfterPair[] = [
   {
     id: 'air-duct',
     title: 'Air Duct Cleaning',
-    caption:
-      'Inside a customer’s air duct before and after our cleaning. The rotary brush strips out the built up dust, lint, and debris and leaves clean bare metal.',
+    caption: 'A real customer duct. Brushed out to clean bare metal.',
     before: '/results/duct-before.jpg',
     after: '/results/duct-after.jpg',
     altBefore: 'Inside an air duct before cleaning, coated with dust and debris',

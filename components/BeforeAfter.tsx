@@ -114,20 +114,26 @@ function CompareCard({ pair, isMobile }: { pair: BeforeAfterPair; isMobile: bool
         Drag to compare
       </p>
 
-      <h3 style={{
-        margin: '16px 0 8px', textAlign: 'center',
-        fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700,
-        fontSize: '1.05rem', letterSpacing: '0.09em', textTransform: 'uppercase', color: '#111',
+      <div style={{
+        margin: '14px auto 0', maxWidth: '400px', textAlign: 'center',
+        background: '#111', border: '2px solid ' + YELLOW, borderRadius: '16px',
+        padding: '13px 18px 14px', boxShadow: '0 10px 26px rgba(0,0,0,0.16)',
       }}>
-        {pair.title}
-      </h3>
-      <p style={{
-        margin: '0 auto', maxWidth: '430px', textAlign: 'center',
-        fontFamily: 'var(--font-inter), sans-serif', fontSize: isMobile ? '0.86rem' : '0.9rem',
-        color: '#555', lineHeight: 1.7,
-      }}>
-        {pair.caption}
-      </p>
+        <h3 style={{
+          margin: '0 0 5px',
+          fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700,
+          fontSize: '1rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: YELLOW,
+        }}>
+          {pair.title}
+        </h3>
+        <p style={{
+          margin: 0,
+          fontFamily: 'var(--font-inter), sans-serif', fontWeight: 600,
+          fontSize: isMobile ? '0.84rem' : '0.88rem', color: '#fff', lineHeight: 1.55,
+        }}>
+          {pair.caption}
+        </p>
+      </div>
     </div>
   );
 }
