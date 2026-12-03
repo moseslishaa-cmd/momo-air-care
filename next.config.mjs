@@ -2,6 +2,7 @@
 const nextConfig = {
   async redirects() {
     return [
+      { source: '/179', destination: '/#deal', permanent: false },
       { source: '/service-areas/seattle', destination: '/service-areas', permanent: true },
       { source: '/service-areas/bellevue', destination: '/service-areas', permanent: true },
       { source: '/service-areas/tacoma', destination: '/service-areas', permanent: true },

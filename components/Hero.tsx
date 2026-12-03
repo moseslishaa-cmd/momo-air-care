@@ -1,7 +1,6 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
 import { Reveal } from './Reveal';
 import { useIsMobile } from './useIsMobile';
 import { SITE } from '@/lib/site';
@@ -104,7 +103,7 @@ export function Hero() {
       }}>
         <div style={{ maxWidth: isMobile ? '100%' : '540px' }}>
           <Reveal>
-            <Link href="/179" aria-label="$179 whole-home duct cleaning deal, see details" style={{
+            <a href="#deal" aria-label="$179 whole-home duct cleaning deal, see details" style={{
               display: 'inline-flex', alignItems: 'center', gap: '14px',
               background: '#111', borderRadius: '16px', textDecoration: 'none',
               padding: '12px 20px 12px 16px', marginBottom: '18px',
@@ -125,7 +124,7 @@ export function Hero() {
                   Every duct, photo proof. See the deal <span aria-hidden="true" style={{ color: YELLOW }}>→</span>
                 </span>
               </span>
-            </Link>
+            </a>
           </Reveal>
 
           <Reveal delay={0.06}>

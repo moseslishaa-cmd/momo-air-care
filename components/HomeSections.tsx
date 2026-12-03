@@ -2,6 +2,7 @@
 
 import { NavBar } from './NavBar';
 import { Hero } from './Hero';
+import { Deal179Banner } from './Deal179Banner';
 import { TrustStrip } from './TrustStrip';
 import { CompanyStory } from './CompanyStory';
 import { BookingSection } from './BookingSection';
@@ -18,6 +19,7 @@ export function HomeSections() {
 
       <main>
         <Hero />
+        <Deal179Banner />
         <CompanyStory />
         <TrustStrip />
         <Stats />
