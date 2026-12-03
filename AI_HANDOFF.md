@@ -5,11 +5,15 @@ Homepage section id="results" (components/BeforeAfter.tsx) between Hero and
 Deal179Banner: interactive drag slider comparing real job photos (BEFORE left /
 AFTER right, yellow handle, pointer + keyboard). Content lives in
 lib/beforeAfter.ts; photos in public/results/ (900x1200 JPEG, EXIF STRIPPED via
-PIL -- phone photos can carry GPS, always strip). Pair 1 = air duct cleaning.
-The owner will send 2 more pairs: to add one, process both photos the same way
-(resize 900x1200, strip EXIF, ~78 quality) into public/results/ and append an
-entry to BEFORE_AFTER with a caption based on what the owner says the photos
-show (no invented claims). Grid auto-expands up to 3 columns on desktop.
+PIL -- phone photos can carry GPS, always strip). COMPLETE with 3 pairs:
+air-duct, blower, return. Each pair also has an owner-designed captionImage
+card (public/results/caption-*.jpg) shown under its slider; title+caption are
+its alt text, and pairs without a captionImage fall back to a text card.
+To add a pair: letterbox-crop by ROW BRIGHTNESS (screenshot sources have black
+bars plus a white iPhone home indicator that fools a plain bbox), center-crop
+to 3:4, resize 900x1200, strip EXIF, ~78 quality, append to BEFORE_AFTER with
+a caption based on what the owner says the photos show (no invented claims).
+Grid shows up to 3 columns on desktop, stacks on mobile.
 ALSO 2026-12-03: owner banned the words "Toll Free" anywhere on the site
 (buttons say Call Us / Call Now); phone displays as 1-800-260-2626 sitewide;
 the "One Price, Every Duct" chip was removed from the deal banner.
