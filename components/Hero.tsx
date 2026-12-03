@@ -101,7 +101,7 @@ export function Hero() {
       <div aria-hidden="true" style={{
         position: 'absolute', left: 0, right: 0, bottom: 0,
         height: isMobile ? '130px' : '150px', pointerEvents: 'none',
-        background: 'linear-gradient(180deg, rgba(240,232,218,0) 0%, rgba(240,232,218,0.55) 55%, #F0E8DA 100%)',
+        background: 'linear-gradient(180deg, rgba(247,242,232,0) 0%, rgba(247,242,232,0.55) 55%, #F7F2E8 100%)',
       }} />
 
       <div style={{

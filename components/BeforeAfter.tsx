@@ -157,8 +157,8 @@ export function BeforeAfter() {
   return (
     <section id="results" style={{
       background: [
-        'radial-gradient(ellipse 760px 340px at 50% 110px, rgba(255,212,0,0.16), transparent 70%)',
-        'linear-gradient(180deg, #F0E8DA 0%, #F7F1E7 40%, #FFFFFF 80%)',
+        'radial-gradient(ellipse 760px 340px at 50% 110px, rgba(255,212,0,0.10), transparent 70%)',
+        'linear-gradient(180deg, #F7F2E8 0%, #FBF8F2 45%, #FFFFFF 85%)',
       ].join(', '),
       padding: isMobile ? '48px 16px 10px' : '70px 24px 16px',
     }}>
