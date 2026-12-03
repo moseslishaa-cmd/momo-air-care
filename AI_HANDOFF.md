@@ -237,6 +237,11 @@ user request.
   bursts for ~5s (pointer-events none, unmounts after, skipped under
   prefers-reduced-motion), plus the momo-thumbs giraffe popping in with a
   waving sway animation.
+- Scroll-to-top (owner request 2026-12-02): the mount useEffect runs
+  `window.scrollTo({top: 0, behavior: 'instant'})` FIRST, so the customer
+  always lands at the top greeting. 'instant' matters: globals.css sets
+  `scroll-behavior: smooth` on html, and a plain scrollTo(0,0) plays as a
+  visible glide (measured scrollY drifting 7→16→0 during the animation).
 - Copy drafted via agent workflow + adversarial rule audit; the audit's one
   catch (proof promise applied to all services) was fixed by scoping photos
   to air duct cleaning only. 4 steps: confirmation email, confirmation call
@@ -246,9 +251,11 @@ user request.
   API_KEY_INVALID), so no new mascot poses can be generated; a true "waving"
   pose needs a new key or an owner-supplied image.
 - E2E verified locally (real submit through the wizard, redirect + fireworks +
-  personalized headline + summary chip OK); my test blob was deleted. A lead
-  named "Z test" (tsachr1@gmail.com, 2026-12-03T02:22Z) arrived from the live
-  site during the session and was left untouched.
+  personalized headline + summary chip OK); my test blobs were deleted. Leads
+  that arrived from the live site during the session ("Z test"/tsachr1@gmail.com,
+  "Za test", "Moses Lisha", "משה מנחם פרנסיס" — the owner and partner testing)
+  were left untouched. Blob cleanup rule: ALWAYS curl each recent blob and read
+  the name before deleting; delete only your own marked TEST submissions.
 
 ## OPEN ITEMS — next steps in order
 1. ~~Lead form activation~~ **DONE 2026-07-28** — see "Lead Delivery" section above.
