@@ -12,7 +12,7 @@ const BADGES = [
   { icon: '★', text: '5-Star Rated' },
   { icon: '✓', text: 'Licensed & Insured' },
   { icon: '✓', text: 'Satisfaction Guaranteed' },
-  { icon: '✓', text: 'Same Day Service' },
+  { icon: '✓', text: 'Same-Week Service' },
 ];
 
 // North & Central New Jersey ZIP ranges MOMO serves (07xxx, 085-089xx).
@@ -104,16 +104,27 @@ export function Hero() {
       }}>
         <div style={{ maxWidth: isMobile ? '100%' : '540px' }}>
           <Reveal>
-            <Link href="/air-duct-cleaning" style={{
-              display: 'inline-flex', alignItems: 'center', gap: '8px',
-              background: '#111', borderRadius: '999px', textDecoration: 'none',
-              padding: '8px 18px', marginBottom: '18px',
-              border: '1.5px solid rgba(255,212,0,0.5)',
+            <Link href="/179" aria-label="$179 whole-home duct cleaning deal, see details" style={{
+              display: 'inline-flex', alignItems: 'center', gap: '14px',
+              background: '#111', borderRadius: '16px', textDecoration: 'none',
+              padding: '12px 20px 12px 16px', marginBottom: '18px',
+              border: '2px solid #FFD400',
+              boxShadow: '0 12px 32px rgba(0,0,0,0.28)',
             }}>
-              <span style={{ fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.72rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: '#FFD400' }}>
-                $179 Whole-Home Duct Cleaning
+              <span style={{
+                fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700,
+                fontSize: isMobile ? '1.7rem' : '2rem', lineHeight: 1, color: YELLOW,
+              }}>
+                $179
               </span>
-              <span aria-hidden="true" style={{ color: '#FFD400', fontSize: '0.8rem' }}>→</span>
+              <span style={{ display: 'flex', flexDirection: 'column', gap: '3px' }}>
+                <span style={{ fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: isMobile ? '0.74rem' : '0.82rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#fff', lineHeight: 1.2 }}>
+                  Whole-Home Duct Cleaning
+                </span>
+                <span style={{ fontFamily: 'var(--font-inter), sans-serif', fontWeight: 600, fontSize: isMobile ? '0.68rem' : '0.72rem', color: 'rgba(255,255,255,0.78)', lineHeight: 1.3 }}>
+                  Every duct, photo proof. See the deal <span aria-hidden="true" style={{ color: YELLOW }}>→</span>
+                </span>
+              </span>
             </Link>
           </Reveal>
 
