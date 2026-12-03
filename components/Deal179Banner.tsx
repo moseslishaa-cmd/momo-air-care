@@ -23,7 +23,7 @@ export function Deal179Banner() {
           }}>
             <div style={{
               padding: isMobile ? '28px 22px 0' : '42px 46px',
-              maxWidth: isMobile ? '100%' : 'calc(100% - 250px)',
+              maxWidth: isMobile ? '100%' : 'calc(100% - 360px)',
             }}>
               <div style={{ display: 'inline-flex', alignItems: 'center', background: YELLOW, borderRadius: '999px', padding: '6px 14px', marginBottom: '14px' }}>
                 <span style={{ fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.66rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: '#111' }}>
@@ -89,14 +89,14 @@ export function Deal179Banner() {
                 {isMobile && (
                   /* eslint-disable-next-line @next/next/no-img-element */
                   <img
-                    src="/momo-soeasy.webp"
-                    alt="MOMO Air Care giraffe mascot saying So Easy"
-                    width={104}
-                    height={156}
+                    src="/momo-duct.webp"
+                    alt="MOMO the giraffe mascot cleaning an air duct with a rotary brush"
+                    width={156}
+                    height={110}
                     loading="lazy"
                     style={{
-                      width: '104px', height: 'auto', flexShrink: 0,
-                      display: 'block', marginRight: '-4px',
+                      width: '156px', maxWidth: '46%', height: 'auto', flexShrink: 0,
+                      display: 'block', marginRight: '-8px',
                       filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.4))',
                     }}
                   />
@@ -104,17 +104,17 @@ export function Deal179Banner() {
               </div>
             </div>
 
-            {/* Desktop: MOMO stands at the right edge of the billboard */}
+            {/* Desktop: MOMO brushes out a duct at the right edge of the billboard */}
             {!isMobile && (
               /* eslint-disable-next-line @next/next/no-img-element */
               <img
-                src="/momo-soeasy.webp"
-                alt="MOMO Air Care giraffe mascot saying So Easy"
-                width={212}
-                height={319}
+                src="/momo-duct.webp"
+                alt="MOMO the giraffe mascot cleaning an air duct with a rotary brush"
+                width={330}
+                height={232}
                 loading="lazy"
                 style={{
-                  position: 'absolute', right: '34px', bottom: 0, width: '212px', height: 'auto',
+                  position: 'absolute', right: '26px', bottom: 0, width: '330px', height: 'auto',
                   filter: 'drop-shadow(0 14px 28px rgba(0,0,0,0.45))',
                 }}
               />
