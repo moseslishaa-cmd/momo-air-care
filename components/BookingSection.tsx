@@ -27,7 +27,7 @@ export function BookingSection() {
             alignItems: isMobile ? 'stretch' : 'flex-end', marginRight: isMobile ? 0 : '-110px',
           }}>
 
-            <div style={{ flex: 1, width: isMobile ? '100%' : 'auto', order: isMobile ? 2 : 1, position: 'relative', zIndex: 1 }}>
+            <div style={{ flex: 1, minWidth: 0, width: isMobile ? '100%' : 'auto', order: isMobile ? 2 : 1, position: 'relative', zIndex: 1 }}>
               <BookingWizard page="home-booking" />
             </div>
 

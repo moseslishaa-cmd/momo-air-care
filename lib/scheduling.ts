@@ -2,7 +2,8 @@
 
 export type Day = { human: string; top: string; sub: string };
 
-export const TIME_WINDOWS = ['Morning (8-12)', 'Afternoon (12-4)', 'Evening (4-8)', 'Flexible / ASAP'];
+// 3-hour arrival windows across the business day (owner request 2026-12-02).
+export const TIME_WINDOWS = ['Morning (8-11)', 'Midday (11-2)', 'Afternoon (2-5)', 'Evening (5-8)', 'Flexible / ASAP'];
 
 // Next 14 bookable days, starting TOMORROW (same-day booking is not offered,
 // owner request 2026-07-28), labeled for the picker.

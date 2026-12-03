@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useIsMobile } from './useIsMobile';
@@ -80,6 +80,23 @@ function StepBadge({ n, label, state, onClick }: { n: number; label: string; sta
 // With fixedService the service step is skipped and the service is locked to the page.
 export function BookingWizard({ page, fixedService }: { page: string; fixedService?: string }) {
   const router = useRouter();
+  // Day strip scrolling (arrow buttons flank the strip so customers see
+  // there are more days to pick from).
+  const dayStripRef = useRef<HTMLDivElement>(null);
+  const [dayArrows, setDayArrows] = useState({ left: false, right: true });
+  const updateDayArrows = () => {
+    const el = dayStripRef.current;
+    if (!el) return;
+    setDayArrows({
+      left: el.scrollLeft > 4,
+      right: el.scrollLeft < el.scrollWidth - el.clientWidth - 4,
+    });
+  };
+  const scrollDays = (dir: number) => {
+    const el = dayStripRef.current;
+    if (!el) return;
+    el.scrollBy({ left: dir * el.clientWidth * 0.8, behavior: 'smooth' });
+  };
   const isMobile = useIsMobile(1024);
   const firstStep = fixedService ? 1 : 0;
   const [step, setStep] = useState(firstStep);
@@ -359,14 +376,31 @@ export function BookingWizard({ page, fixedService }: { page: string; fixedServi
                   <h3 style={{ fontFamily: 'var(--font-inter), sans-serif', fontWeight: 800, fontSize: '1.05rem', color: '#111', margin: '0 0 14px' }}>
                     Pick a day
                   </h3>
-                  <div style={{
-                    display: isMobile ? 'flex' : 'grid',
-                    gridTemplateColumns: isMobile ? undefined : 'repeat(7, 1fr)',
-                    gap: '8px',
-                    overflowX: isMobile ? 'auto' : undefined,
-                    paddingBottom: isMobile ? '6px' : 0,
-                    WebkitOverflowScrolling: 'touch',
-                  }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <button
+                      type="button"
+                      aria-label="Show earlier days"
+                      onClick={() => scrollDays(-1)}
+                      disabled={!dayArrows.left}
+                      style={{
+                        flexShrink: 0, width: '36px', height: '36px', borderRadius: '50%',
+                        background: '#111', color: YELLOW, border: 'none',
+                        fontSize: '1.15rem', lineHeight: 1, fontWeight: 700,
+                        cursor: dayArrows.left ? 'pointer' : 'default',
+                        opacity: dayArrows.left ? 1 : 0.22,
+                        display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
+                        transition: 'opacity 0.2s',
+                      }}
+                    >‹</button>
+                    <div
+                      ref={dayStripRef}
+                      onScroll={updateDayArrows}
+                      style={{
+                        display: 'flex', gap: '8px', flex: 1, minWidth: 0,
+                        overflowX: 'auto', paddingBottom: '6px',
+                        WebkitOverflowScrolling: 'touch', scrollbarWidth: 'none',
+                      }}
+                    >
                     {days.map((d, i) => {
                       const selected = dayIdx === i;
                       return (
@@ -376,7 +410,7 @@ export function BookingWizard({ page, fixedService }: { page: string; fixedServi
                           onClick={() => setDayIdx(i)}
                           aria-pressed={selected}
                           style={{
-                            flexShrink: 0, minWidth: isMobile ? '86px' : 0,
+                            flexShrink: 0, minWidth: '86px',
                             padding: '10px 6px', borderRadius: '11px', cursor: 'pointer',
                             background: selected ? YELLOW : '#fff',
                             border: selected ? '1.5px solid #e6bf00' : '1.5px solid #e2e2dc',
@@ -393,12 +427,28 @@ export function BookingWizard({ page, fixedService }: { page: string; fixedServi
                         </button>
                       );
                     })}
+                    </div>
+                    <button
+                      type="button"
+                      aria-label="Show more days"
+                      onClick={() => scrollDays(1)}
+                      disabled={!dayArrows.right}
+                      style={{
+                        flexShrink: 0, width: '36px', height: '36px', borderRadius: '50%',
+                        background: '#111', color: YELLOW, border: 'none',
+                        fontSize: '1.15rem', lineHeight: 1, fontWeight: 700,
+                        cursor: dayArrows.right ? 'pointer' : 'default',
+                        opacity: dayArrows.right ? 1 : 0.22,
+                        display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
+                        transition: 'opacity 0.2s',
+                      }}
+                    >›</button>
                   </div>
 
                   <h3 style={{ fontFamily: 'var(--font-inter), sans-serif', fontWeight: 800, fontSize: '1.05rem', color: '#111', margin: '20px 0 14px' }}>
                     Pick a time window
                   </h3>
-                  <div style={{ display: 'grid', gridTemplateColumns: isMobile ? 'repeat(2, 1fr)' : 'repeat(4, 1fr)', gap: '10px' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: isMobile ? 'repeat(2, 1fr)' : 'repeat(5, 1fr)', gap: '10px' }}>
                     {TIME_WINDOWS.map((t) => {
                       const selected = timeWindow === t;
                       return (
@@ -408,12 +458,13 @@ export function BookingWizard({ page, fixedService }: { page: string; fixedServi
                           onClick={() => setTimeWindow(t)}
                           aria-pressed={selected}
                           style={{
-                            padding: '13px 10px', borderRadius: '11px', cursor: 'pointer',
+                            padding: '13px 8px', borderRadius: '11px', cursor: 'pointer',
+                            gridColumn: isMobile && t === 'Flexible / ASAP' ? '1 / -1' : undefined,
                             background: selected ? YELLOW : '#fff',
                             border: selected ? '1.5px solid #e6bf00' : '1.5px solid #e2e2dc',
                             boxShadow: selected ? '0 6px 16px rgba(255,212,0,0.45)' : 'none',
                             fontFamily: 'var(--font-inter), sans-serif', fontWeight: 700,
-                            fontSize: '0.82rem', color: '#111',
+                            fontSize: '0.8rem', color: '#111', whiteSpace: 'nowrap',
                           }}
                         >
                           {t}
