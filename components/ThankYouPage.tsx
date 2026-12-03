@@ -46,6 +46,10 @@ export function ThankYouPage() {
   const [booking, setBooking] = useState<Booking>({});
 
   useEffect(() => {
+    // The customer arrives here from the booking form far down a page;
+    // always greet them at the top where MOMO and the fireworks are.
+    // 'instant' overrides the global smooth scroll so there is no visible glide.
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
     try {
       const raw = sessionStorage.getItem('momo-booking');
       if (raw) setBooking(JSON.parse(raw));
