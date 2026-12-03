@@ -29,7 +29,7 @@ export function BookingSection() {
 
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/momo-giraffe.png"
+              src="/momo-thumbs.webp"
               alt="MOMO Air Care giraffe mascot giving a thumbs up"
               width={200}
               height={300}
