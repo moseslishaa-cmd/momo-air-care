@@ -2,6 +2,7 @@
 
 import { NavBar } from './NavBar';
 import { Hero } from './Hero';
+import { BeforeAfter } from './BeforeAfter';
 import { Deal179Banner } from './Deal179Banner';
 import { TrustStrip } from './TrustStrip';
 import { CompanyStory } from './CompanyStory';
@@ -19,6 +20,7 @@ export function HomeSections() {
 
       <main>
         <Hero />
+        <BeforeAfter />
         <Deal179Banner />
         <CompanyStory />
         <TrustStrip />
