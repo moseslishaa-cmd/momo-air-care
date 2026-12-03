@@ -79,12 +79,6 @@ export function Deal179Banner() {
               padding: isMobile ? '28px 22px 0' : '42px 46px',
               maxWidth: isMobile ? '100%' : 'calc(100% - 360px)',
             }}>
-              <div style={{ display: 'inline-flex', alignItems: 'center', background: YELLOW, borderRadius: '999px', padding: '6px 14px', marginBottom: '14px' }}>
-                <span style={{ fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.66rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: '#111' }}>
-                  {DEAL179.heroEyebrow}
-                </span>
-              </div>
-
               <h2 style={{
                 fontFamily: 'var(--font-fraunces), serif', fontWeight: 900,
                 fontSize: isMobile ? 'clamp(1.6rem, 7.4vw, 2.1rem)' : 'clamp(2rem, 3.4vw, 2.7rem)',
