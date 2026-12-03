@@ -19,9 +19,10 @@ Microsoft 365 MX/SPF records were NOT touched). Sender is now
 CUSTOMER CONFIRMATION EMAIL 2026-12-02: when a lead includes an email address, the API
 also sends the customer a branded thank-you email from "MOMO Air Care
 <info@momoaircare.com>" (reply_to info@, which is the owner's real Microsoft mailbox).
-Footer shows logo + phone "+1 (800) 260-2626" + info@momoaircare.com. NOTE: the owner
-explicitly dictated the 800 number for this email even though the site shows
-(800) 260-2626; do not "fix" it without asking him. Best-effort: wrapped in try/catch,
+Footer shows logo + phone "+1 (800) 260-2626" + info@momoaircare.com. PHONE UPDATE
+2026-12-03: the owner switched the ENTIRE site to (800) 260-2626 (tel:+18002602626),
+replacing the old (838) 888-2626 everywhere (152 occurrences, commit 6beb58a), so the
+email and the site now match. Best-effort: wrapped in try/catch,
 never affects the booking response.
 Vercel CLI is authenticated on this machine (scope moses88) and the repo is linked.
 
