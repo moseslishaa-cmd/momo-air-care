@@ -35,4 +35,14 @@ export const BEFORE_AFTER: BeforeAfterPair[] = [
     altBefore: 'A blower fan wheel before cleaning, caked with dust and lint',
     altAfter: 'A blower fan wheel after cleaning, with clean metal blades',
   },
+  {
+    id: 'return',
+    title: 'Return Cleaning',
+    caption: 'A real return duct. Cleaned out to remove dust, dirt, and debris.',
+    captionImage: '/results/caption-return.jpg',
+    before: '/results/return-before.jpg',
+    after: '/results/return-after.jpg',
+    altBefore: 'Inside a return duct before cleaning, buried under thick dust',
+    altAfter: 'The return duct after cleaning, down to clean metal walls',
+  },
 ];
