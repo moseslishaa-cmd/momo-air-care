@@ -37,7 +37,33 @@ export function Footer() {
             Air duct, dryer vent, furnace, and crawl space specialists serving {SITE.region}.
             Licensed, insured, and backed by a 100% satisfaction guarantee.
           </p>
-          <a href={SITE.phoneHref} style={{ ...COL_LINK, color: '#fff', fontWeight: 800, fontSize: '1.05rem' }}>{SITE.phoneDisplay}</a>
+          <a href={SITE.phoneHref} style={{
+            display: 'inline-flex', alignItems: 'center', gap: '10px',
+            textDecoration: 'none', margin: '2px 0 10px',
+          }}>
+            <span aria-hidden="true" style={{
+              width: '30px', height: '30px', borderRadius: '50%', background: YELLOW,
+              display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0,
+            }}>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#111" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <span style={{ display: 'flex', flexDirection: 'column', lineHeight: 1 }}>
+              <span style={{
+                fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 600, fontSize: '0.56rem',
+                letterSpacing: '0.22em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.55)', marginBottom: '3px',
+              }}>
+                Call Us
+              </span>
+              <span style={{
+                fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '1.18rem',
+                letterSpacing: '0.06em', color: YELLOW, fontVariantNumeric: 'tabular-nums',
+              }}>
+                {SITE.phoneDisplay}
+              </span>
+            </span>
+          </a>
           <a href={`mailto:${SITE.email}`} style={COL_LINK}>{SITE.email}</a>
           <span style={{ ...COL_LINK, cursor: 'default' }}>{SITE.hours}</span>
           <a href={SITE.googleReviewsUrl} target="_blank" rel="noopener noreferrer" style={{

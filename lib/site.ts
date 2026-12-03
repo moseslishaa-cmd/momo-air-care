@@ -2,7 +2,7 @@
 export const SITE = {
   name: 'MOMO Air Care',
   url: 'https://momoaircare.com',
-  phoneDisplay: '(800) 260-2626',
+  phoneDisplay: '1-800-260-2626',
   phoneHref: 'tel:+18002602626',
   phoneIntl: '+1-800-260-2626',
   email: 'info@momoaircare.com',

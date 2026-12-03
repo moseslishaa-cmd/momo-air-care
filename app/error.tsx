@@ -25,7 +25,7 @@ export default function ErrorPage({ reset }: { error: Error & { digest?: string 
           letterSpacing: '0.08em', textTransform: 'uppercase',
           color: '#111', textDecoration: 'none', padding: '15px 24px', borderRadius: '11px',
           border: '1.5px solid #1a1a1a',
-        }}>(800) 260-2626</a>
+        }}>1-800-260-2626</a>
       </div>
     </div>
   );

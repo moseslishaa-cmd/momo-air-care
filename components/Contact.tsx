@@ -107,15 +107,15 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
           form.reset();
           setService('');
         } else {
-          setErrorMsg('Something went wrong. Please call us at (800) 260-2626.');
+          setErrorMsg('Something went wrong. Please call us at 1-800-260-2626.');
           setStatus('error');
         }
       } else {
-        setErrorMsg(json?.error || 'Something went wrong. Please call us at (800) 260-2626.');
+        setErrorMsg(json?.error || 'Something went wrong. Please call us at 1-800-260-2626.');
         setStatus('error');
       }
     } catch {
-      setErrorMsg('Something went wrong. Please call us at (800) 260-2626.');
+      setErrorMsg('Something went wrong. Please call us at 1-800-260-2626.');
       setStatus('error');
     }
   };
@@ -428,23 +428,49 @@ export function Contact({ page = 'home' }: { page?: string }) {
         </div>
 
         <div className="text-center mb-10">
+          <span style={{
+            display: 'inline-block',
+            fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.72rem',
+            letterSpacing: '0.26em', textTransform: 'uppercase', color: '#111',
+            background: '#FFD400', borderRadius: '999px', padding: '6px 16px', marginBottom: '14px',
+          }}>
+            Call Us
+          </span>
+          <br />
           <a
             href={SITE.phoneHref}
             style={{
-              display: 'inline-block',
-              fontFamily: 'var(--font-oswald), sans-serif',
-              fontWeight: 600,
-              fontSize: 'clamp(2.2rem, 6vw, 3.5rem)',
-              letterSpacing: '0.05em',
-              color: '#111111',
-              textShadow: '0 3px 0 #FFD400, 0 8px 22px rgba(0,0,0,0.15)',
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 'clamp(10px, 2vw, 16px)',
               textDecoration: 'none',
               lineHeight: 1,
             }}
           >
-            {SITE.phoneDisplay}
+            <span aria-hidden="true" style={{
+              width: 'clamp(40px, 7vw, 56px)', height: 'clamp(40px, 7vw, 56px)',
+              borderRadius: '50%', background: '#FFD400', flexShrink: 0,
+              display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
+              boxShadow: '0 8px 22px rgba(255,212,0,0.55)',
+            }}>
+              <svg style={{ width: '52%', height: '52%' }} viewBox="0 0 24 24" fill="none" stroke="#111" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <span style={{
+              fontFamily: 'var(--font-oswald), sans-serif',
+              fontWeight: 700,
+              fontSize: 'clamp(2rem, 5.6vw, 3.4rem)',
+              letterSpacing: '0.04em',
+              color: '#111111',
+              textShadow: '0 3px 0 #FFD400, 0 8px 22px rgba(0,0,0,0.15)',
+              fontVariantNumeric: 'tabular-nums',
+              whiteSpace: 'nowrap',
+            }}>
+              {SITE.phoneDisplay}
+            </span>
           </a>
-          <p style={{ marginTop: '10px', fontSize: '0.78rem', fontWeight: 600, letterSpacing: '0.2em', textTransform: 'uppercase', color: '#888' }}>
+          <p style={{ marginTop: '12px', fontSize: '0.78rem', fontWeight: 600, letterSpacing: '0.2em', textTransform: 'uppercase', color: '#888' }}>
             Tap to call · {SITE.hours}
           </p>
         </div>

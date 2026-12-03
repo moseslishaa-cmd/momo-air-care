@@ -5,7 +5,7 @@ import { SITE } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'Homeowner Guides: Heating, Cooling & Air Quality',
   description:
-    'Honest guides for New Jersey homeowners: furnace repair vs. replacement, heat pumps in NJ winters, dryer fire safety, duct cleaning facts, and current rebates. MOMO Air Care, (800) 260-2626.',
+    'Honest guides for New Jersey homeowners: furnace repair vs. replacement, heat pumps in NJ winters, dryer fire safety, duct cleaning facts, and current rebates. MOMO Air Care, 1-800-260-2626.',
   alternates: { canonical: '/guides' },
   openGraph: {
     title: 'Homeowner Guides | MOMO Air Care',

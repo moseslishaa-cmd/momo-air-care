@@ -30,13 +30,18 @@ export function StickyBar() {
       display: 'flex', gap: '10px',
     }}>
       <a href="tel:+18002602626" className="btn-ripple" style={{
-        flex: 1, textAlign: 'center', textDecoration: 'none',
-        fontFamily: "var(--font-oswald), sans-serif", fontWeight: 700, fontSize: '0.9rem',
-        letterSpacing: '0.07em', textTransform: 'uppercase',
-        background: YELLOW, color: '#111', borderRadius: '11px', padding: '14px 8px',
-        boxShadow: '0 6px 20px rgba(255,212,0,0.4)',
+        flex: 1.25, textAlign: 'center', textDecoration: 'none',
+        display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '7px',
+        fontFamily: "var(--font-oswald), sans-serif", fontWeight: 700, fontSize: '0.98rem',
+        letterSpacing: '0.04em', textTransform: 'uppercase',
+        background: YELLOW, color: '#111', borderRadius: '11px', padding: '14px 6px',
+        boxShadow: '0 6px 20px rgba(255,212,0,0.4)', whiteSpace: 'nowrap',
+        fontVariantNumeric: 'tabular-nums',
       }}>
-        Call Now
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#111" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ flexShrink: 0 }}>
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        1-800-260-2626
       </a>
       <a href="#quote" className="btn-ripple" style={{
         flex: 1, textAlign: 'center', textDecoration: 'none',

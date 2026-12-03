@@ -280,7 +280,7 @@ export async function POST(req: NextRequest) {
           ok: false,
           fallback: true,
           payload,
-          error: 'Something went wrong. Please call us at (800) 260-2626.',
+          error: 'Something went wrong. Please call us at 1-800-260-2626.',
         },
         { status: 502 },
       );
@@ -292,7 +292,7 @@ export async function POST(req: NextRequest) {
   } catch (err) {
     console.error('[quote] error', err);
     return NextResponse.json(
-      { ok: false, error: 'Something went wrong. Please call us at (800) 260-2626.' },
+      { ok: false, error: 'Something went wrong. Please call us at 1-800-260-2626.' },
       { status: 500 },
     );
   }

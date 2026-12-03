@@ -166,13 +166,34 @@ export function Hero() {
                 Schedule Now
               </a>
               <a href={SITE.phoneHref} className="btn-ripple" style={{
-                fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '1rem',
-                letterSpacing: '0.08em', textTransform: 'uppercase',
-                background: '#111', color: '#fff', textDecoration: 'none',
-                padding: '16px 30px', borderRadius: '12px',
-                flex: isMobile ? '1 1 100%' : 'none', textAlign: 'center',
+                display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '11px',
+                background: '#111', textDecoration: 'none',
+                padding: '11px 26px 11px 14px', borderRadius: '12px',
+                flex: isMobile ? '1 1 100%' : 'none',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.22)',
               }}>
-                Call {SITE.phoneDisplay}
+                <span aria-hidden="true" style={{
+                  width: '34px', height: '34px', borderRadius: '50%', background: YELLOW,
+                  display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0,
+                }}>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#111" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', lineHeight: 1 }}>
+                  <span style={{
+                    fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 600, fontSize: '0.58rem',
+                    letterSpacing: '0.22em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.72)', marginBottom: '3px',
+                  }}>
+                    Call Now
+                  </span>
+                  <span style={{
+                    fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '1.14rem',
+                    letterSpacing: '0.06em', color: YELLOW, fontVariantNumeric: 'tabular-nums',
+                  }}>
+                    {SITE.phoneDisplay}
+                  </span>
+                </span>
               </a>
             </div>
           </Reveal>

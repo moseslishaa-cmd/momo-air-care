@@ -157,19 +157,25 @@ export function NavBar() {
                   e.currentTarget.style.boxShadow = '0 3px 10px rgba(0,0,0,0.12)';
                 }}
               >
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke={YELLOW} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
-                </svg>
+                <span aria-hidden="true" style={{
+                  width: '30px', height: '30px', borderRadius: '50%', background: YELLOW,
+                  display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0,
+                  boxShadow: '0 2px 8px rgba(255,212,0,0.45)',
+                }}>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#111" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
                 <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', lineHeight: 1 }}>
                   <span style={{
                     fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 600, fontSize: '0.55rem',
-                    letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.72)', marginBottom: '3px',
+                    letterSpacing: '0.22em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.72)', marginBottom: '3px',
                   }}>
                     Call Us
                   </span>
                   <span style={{
-                    fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '1.02rem',
-                    letterSpacing: '0.05em', color: YELLOW,
+                    fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '1.08rem',
+                    letterSpacing: '0.06em', color: YELLOW, fontVariantNumeric: 'tabular-nums',
                   }}>
                     {SITE.phoneDisplay}
                   </span>
@@ -241,11 +247,16 @@ export function NavBar() {
                 <div style={{ display: 'flex', gap: '10px', marginTop: '18px' }}>
                   <a href={SITE.phoneHref} onClick={() => setOpen(false)} className="btn-ripple" style={{
                     flex: 1, textAlign: 'center',
+                    display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '7px',
                     fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.95rem',
-                    letterSpacing: '0.07em', textTransform: 'uppercase',
+                    letterSpacing: '0.05em', textTransform: 'uppercase',
                     background: '#111', color: YELLOW, textDecoration: 'none',
-                    padding: '14px 10px', borderRadius: '12px', whiteSpace: 'nowrap',
+                    padding: '14px 8px', borderRadius: '12px', whiteSpace: 'nowrap',
+                    fontVariantNumeric: 'tabular-nums',
                   }}>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={YELLOW} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ flexShrink: 0 }}>
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
                     {SITE.phoneDisplay}
                   </a>
                   <Link href="/contact" onClick={() => setOpen(false)} className="btn-ripple" style={{

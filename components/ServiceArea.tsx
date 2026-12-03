@@ -347,7 +347,7 @@ export function ServiceArea() {
                   fontSize: '0.9rem', letterSpacing: '0.1em', textTransform: 'uppercase',
                   color: '#FFD400', textDecoration: 'none',
                 }}>
-                  (800) 260-2626 →
+                  1-800-260-2626 →
                 </a>
               </div>
             </div>

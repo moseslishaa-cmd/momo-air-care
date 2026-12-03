@@ -24,7 +24,7 @@ const COPY = {
     },
     {
       title: 'A Quick Call to Lock In Your Time',
-      desc: 'Our office will give you a call to confirm your exact arrival window, and same week appointments are available. You can reach us at (800) 260-2626, every day, 7:00 AM to 8:00 PM.',
+      desc: 'Our office will give you a call to confirm your exact arrival window, and same week appointments are available. You can reach us at 1-800-260-2626, every day, 7:00 AM to 8:00 PM.',
     },
     {
       title: 'The Visit, No Surprises',

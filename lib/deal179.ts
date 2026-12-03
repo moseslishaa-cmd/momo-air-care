@@ -44,7 +44,7 @@ export const DEAL179 = {
     },
     {
       q: 'How do I book, and how soon can you come?',
-      a: 'Use the booking form below or call (800) 260-2626. We serve North and Central New Jersey, we are licensed and insured, and same-week appointments are available.',
+      a: 'Use the booking form below or call 1-800-260-2626. We serve North and Central New Jersey, we are licensed and insured, and same-week appointments are available.',
     },
   ],
   ctaLine: 'Lock in your $179 whole home cleaning. Same-week appointments available.',
