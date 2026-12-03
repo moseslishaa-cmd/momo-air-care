@@ -141,37 +141,65 @@ export function Deal179Banner() {
                   ))}
                 </div>
                 {isMobile && (
-                  /* eslint-disable-next-line @next/next/no-img-element */
-                  <img
-                    src="/momo-duct2.webp"
-                    alt="MOMO the giraffe mascot cleaning an air duct with a rotary brush"
-                    width={156}
-                    height={110}
-                    loading="lazy"
-                    style={{
-                      width: '156px', maxWidth: '46%', height: 'auto', flexShrink: 0,
-                      display: 'block', marginRight: '-8px',
-                      filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.4))',
-                    }}
-                  />
+                  <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', flexShrink: 0, maxWidth: '46%', marginRight: '-8px' }}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src="/logo-nav.png"
+                      alt=""
+                      aria-hidden="true"
+                      width={112}
+                      height={49}
+                      loading="lazy"
+                      style={{ width: '112px', maxWidth: '90%', height: 'auto', display: 'block', filter: 'drop-shadow(0 4px 12px rgba(0,0,0,0.5))' }}
+                    />
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src="/momo-duct2.webp"
+                      alt="MOMO the giraffe mascot cleaning an air duct with a rotary brush"
+                      width={156}
+                      height={110}
+                      loading="lazy"
+                      style={{
+                        width: '156px', maxWidth: '100%', height: 'auto',
+                        display: 'block',
+                        filter: 'drop-shadow(0 10px 20px rgba(0,0,0,0.4))',
+                      }}
+                    />
+                  </div>
                 )}
               </div>
             </div>
 
-            {/* Desktop: MOMO brushes out a duct at the right edge of the billboard */}
+            {/* Desktop: the MOMO logo above the giraffe brushing out a duct,
+                at the right edge of the billboard */}
             {!isMobile && (
-              /* eslint-disable-next-line @next/next/no-img-element */
-              <img
-                src="/momo-duct2.webp"
-                alt="MOMO the giraffe mascot cleaning an air duct with a rotary brush"
-                width={330}
-                height={232}
-                loading="lazy"
-                style={{
-                  position: 'absolute', right: '26px', bottom: 0, width: '330px', height: 'auto',
-                  filter: 'drop-shadow(0 14px 28px rgba(0,0,0,0.45))',
-                }}
-              />
+              <>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/logo-nav.png"
+                  alt=""
+                  aria-hidden="true"
+                  width={185}
+                  height={81}
+                  loading="lazy"
+                  style={{
+                    position: 'absolute', right: '98px', top: '26px', width: '185px', height: 'auto',
+                    filter: 'drop-shadow(0 6px 16px rgba(0,0,0,0.5))',
+                  }}
+                />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/momo-duct2.webp"
+                  alt="MOMO the giraffe mascot cleaning an air duct with a rotary brush"
+                  width={330}
+                  height={232}
+                  loading="lazy"
+                  style={{
+                    position: 'absolute', right: '26px', bottom: 0, width: '330px', height: 'auto',
+                    filter: 'drop-shadow(0 14px 28px rgba(0,0,0,0.45))',
+                  }}
+                />
+              </>
             )}
           </div>
         </Reveal>
