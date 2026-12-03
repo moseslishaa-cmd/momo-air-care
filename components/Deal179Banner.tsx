@@ -143,7 +143,7 @@ export function Deal179Banner() {
                 {isMobile && (
                   /* eslint-disable-next-line @next/next/no-img-element */
                   <img
-                    src="/momo-duct.webp"
+                    src="/momo-duct2.webp"
                     alt="MOMO the giraffe mascot cleaning an air duct with a rotary brush"
                     width={156}
                     height={110}
@@ -162,7 +162,7 @@ export function Deal179Banner() {
             {!isMobile && (
               /* eslint-disable-next-line @next/next/no-img-element */
               <img
-                src="/momo-duct.webp"
+                src="/momo-duct2.webp"
                 alt="MOMO the giraffe mascot cleaning an air duct with a rotary brush"
                 width={330}
                 height={232}

@@ -208,9 +208,9 @@ user request.
 - Current state: `components/Deal179Banner.tsx` renders a black billboard card
   (yellow border, id="deal") right after `<Hero />` in `components/HomeSections.tsx`:
   eyebrow, "Every Duct in Your Home Cleaned. $179 Flat.", sub, Book Now (#quote) +
-  call buttons, trust chips, momo-duct.webp (giraffe brushing out a duct, owner
-  supplied 2026-12-02, landscape 900x632; desktop: absolute right edge; mobile:
-  beside the trust chips at the card's bottom right).
+  call buttons, trust chips, momo-duct2.webp (giraffe brushing out a duct, owner
+  supplied 2026-12-02, second revision, landscape 900x632; desktop: absolute right
+  edge; mobile: beside the trust chips at the card's bottom right).
 - Copy lives in `lib/deal179.ts`. It was drafted by a 2-angle agent workflow and
   adversarially rule-audited; two violations (implied competitor accusation,
   invented compensation claim) were rewritten before shipping. The file still holds
