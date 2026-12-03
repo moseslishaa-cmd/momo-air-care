@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useIsMobile } from './useIsMobile';
 import { SITE, YELLOW } from '@/lib/site';
@@ -78,6 +79,7 @@ function StepBadge({ n, label, state, onClick }: { n: number; label: string; sta
 // The site-wide booking wizard: pick a service → pick a day + time window → details.
 // With fixedService the service step is skipped and the service is locked to the page.
 export function BookingWizard({ page, fixedService }: { page: string; fixedService?: string }) {
+  const router = useRouter();
   const isMobile = useIsMobile(1024);
   const firstStep = fixedService ? 1 : 0;
   const [step, setStep] = useState(firstStep);
@@ -115,8 +117,19 @@ export function BookingWizard({ page, fixedService }: { page: string; fixedServi
     setErrorMsg('');
     const res = await submitLead(payload);
     if (res.ok) {
+      // Hand the booking summary to the thank-you page without putting any
+      // personal data in the URL.
+      try {
+        sessionStorage.setItem('momo-booking', JSON.stringify({
+          name: String(payload.name || '').split(' ')[0],
+          service: services.join(' + '),
+          day: dayIdx >= 0 ? days[dayIdx].human : '',
+          time: timeWindow,
+        }));
+      } catch { /* private mode: the thank-you page just stays generic */ }
       setSentName(String(payload.name || '').split(' ')[0]);
       setStatus('success');
+      router.push('/thank-you');
     } else {
       setErrorMsg(res.error || `Something went wrong. Please call us at ${SITE.phoneDisplay}.`);
       setStatus('error');

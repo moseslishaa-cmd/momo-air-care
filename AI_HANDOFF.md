@@ -226,6 +226,30 @@ user request.
 - next.config.mjs has a temporary redirect `/179 → /#deal` (the page was live
   for about an hour). /179 was removed from the sitemap.
 
+## POST-BOOKING THANK-YOU PAGE (2026-12-02)
+- **/thank-you** — after a successful wizard submit, BookingWizard redirects here
+  (router.push). The booking summary (first name, service, day, time) is handed
+  over via sessionStorage key `momo-booking`, NEVER via URL params (privacy).
+  The inline success card still exists as the pre-redirect flash/fallback.
+- Page: `components/ThankYouPage.tsx` + `app/thank-you/page.tsx` (noindex,
+  also Disallowed in robots.ts, deliberately NOT in the sitemap).
+- Entry show: `components/Fireworks.tsx`, a canvas overlay firing multicolor
+  bursts for ~5s (pointer-events none, unmounts after, skipped under
+  prefers-reduced-motion), plus the momo-thumbs giraffe popping in with a
+  waving sway animation.
+- Copy drafted via agent workflow + adversarial rule audit; the audit's one
+  catch (proof promise applied to all services) was fixed by scoping photos
+  to air duct cleaning only. 4 steps: confirmation email, confirmation call
+  (same-week wording), inspect-first visit with price confirmed before work,
+  photo proof for duct cleaning.
+- NOTE: GEMINI_API_KEY in .env.local is INVALID as of 2026-12-02 (HTTP 400
+  API_KEY_INVALID), so no new mascot poses can be generated; a true "waving"
+  pose needs a new key or an owner-supplied image.
+- E2E verified locally (real submit through the wizard, redirect + fireworks +
+  personalized headline + summary chip OK); my test blob was deleted. A lead
+  named "Z test" (tsachr1@gmail.com, 2026-12-03T02:22Z) arrived from the live
+  site during the session and was left untouched.
+
 ## OPEN ITEMS — next steps in order
 1. ~~Lead form activation~~ **DONE 2026-07-28** — see "Lead Delivery" section above.
    Note: the curl-only test of /api/quote returns 502/fallback BY DESIGN (datacenter
