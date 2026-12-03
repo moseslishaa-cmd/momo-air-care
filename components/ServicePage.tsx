@@ -242,9 +242,9 @@ export function ServicePage({ svc, otherServices }: { svc: ServiceContent; other
           <p style={{ fontFamily: 'var(--font-inter), sans-serif', fontSize: '0.9rem', color: '#666', lineHeight: 1.7, maxWidth: '640px', margin: '0 auto 18px' }}>
             {svc.nav} is available across {SITE.region}, including{' '}
             <Link href="/service-areas/newark" style={{ color: '#8f7300', fontWeight: 700 }}>Newark</Link>,{' '}
-            <Link href="/service-areas/bellevue" style={{ color: '#8f7300', fontWeight: 700 }}>Bellevue</Link>,{' '}
+            <Link href="/service-areas/jersey-city" style={{ color: '#8f7300', fontWeight: 700 }}>Jersey City</Link>,{' '}
             <Link href="/service-areas/edison" style={{ color: '#8f7300', fontWeight: 700 }}>Edison</Link> and{' '}
-            <Link href="/service-areas/renton" style={{ color: '#8f7300', fontWeight: 700 }}>Renton</Link>.
+            <Link href="/service-areas/paterson" style={{ color: '#8f7300', fontWeight: 700 }}>Paterson</Link>.
             See the full <Link href="/service-areas" style={{ color: '#8f7300', fontWeight: 700 }}>service area</Link>.
           </p>
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', justifyContent: 'center' }}>

@@ -12,7 +12,7 @@ export type Review = {
   name: string;      // reviewer display name, e.g. "Sarah M."
   service: string;   // which service the review is about
   text: string;      // the review, verbatim
-  city?: string;     // optional, e.g. "Bellevue"
+  city?: string;     // optional, e.g. "Newark"
 };
 
 export const REVIEWS: Review[] = [];

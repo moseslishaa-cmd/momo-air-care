@@ -1,6 +1,6 @@
 // Original educational guides, the topical-authority layer.
 // Facts policy: no invented statistics; incentive amounts appear ONLY in the rebates
-// guide, verified against official sources (seattle.gov) with a verification date.
+// guide, verified against official program sources with a verification date.
 
 export interface GuideSection {
   h2: string;
