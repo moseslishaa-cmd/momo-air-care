@@ -132,7 +132,7 @@ function CompareCard({ pair, isMobile }: { pair: BeforeAfterPair; isMobile: bool
           alt={`${pair.title}. ${pair.caption}`}
           loading="lazy"
           draggable={false}
-          style={{ display: 'block', width: '100%', height: 'auto', margin: '12px auto 0' }}
+          style={{ display: 'block', width: isMobile ? '84%' : '80%', maxWidth: '330px', height: 'auto', margin: '14px auto 0' }}
         />
       ) : (
         <div style={{
