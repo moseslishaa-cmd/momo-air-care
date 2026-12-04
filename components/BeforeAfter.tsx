@@ -175,14 +175,13 @@ export function BeforeAfter() {
     }}>
       <div style={{ maxWidth: '1180px', margin: '0 auto' }}>
         <Reveal>
-          <h2 style={{ textAlign: 'center', margin: `0 0 ${isMobile ? '20px' : '30px'}` }}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/results/heading-see-the-difference-2.webp"
-              alt="See the Difference. Real before and after photos from our own jobs."
-              draggable={false}
-              style={{ display: 'inline-block', width: '100%', maxWidth: isMobile ? '360px' : '560px', height: 'auto' }}
-            />
+          <h2 style={{
+            textAlign: 'center', margin: `0 0 ${isMobile ? '24px' : '34px'}`,
+            fontFamily: 'var(--font-fraunces), serif', fontWeight: 900,
+            fontSize: isMobile ? 'clamp(2.1rem, 9vw, 2.7rem)' : 'clamp(2.7rem, 4vw, 3.6rem)',
+            lineHeight: 1.05, color: '#0e0e0e',
+          }}>
+            See the Difference<span style={{ color: YELLOW }}>.</span>
           </h2>
         </Reveal>
 
