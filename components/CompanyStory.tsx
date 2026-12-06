@@ -49,14 +49,6 @@ export function CompanyStory() {
         {/* Story copy */}
         <div style={{ flex: 1, minWidth: 0 }}>
           <Reveal delay={0.08}>
-            <div style={{
-              display: 'inline-flex', alignItems: 'center', gap: '8px',
-              background: '#111', borderRadius: '999px', padding: '7px 18px', marginBottom: '16px',
-            }}>
-              <span style={{ fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: YELLOW }}>
-                Our Story
-              </span>
-            </div>
             <h2 style={{ fontFamily: 'var(--font-fraunces), serif', fontWeight: 900, fontSize: isMobile ? '1.9rem' : '2.6rem', color: '#0e0e0e', margin: '0 0 14px', lineHeight: 1.1 }}>
               From One Van to the<br />Name on Your Street
             </h2>
