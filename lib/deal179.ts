@@ -10,7 +10,7 @@ export const DEAL179 = {
   heroH1a: 'Every Duct in Your Home Cleaned.',
   heroH1b: '$179 Flat.',
   heroSub:
-    'No per vent math, no surprise add-ons at the door. One flat price covers every supply and return duct in your home, with before and after photos of every single one.',
+    'No per vent math, no surprise add-ons at the door. One flat price covers every duct in your home, with before and after photos of every single one.',
   includesIntro: 'Here is exactly what $179 covers, every time, in every home.',
   whyFlatTitle: 'Why One Flat Price',
   whyFlatParas: [
