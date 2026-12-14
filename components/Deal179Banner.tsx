@@ -80,7 +80,7 @@ export function Deal179Banner() {
               maxWidth: isMobile ? '100%' : 'calc(100% - 360px)',
             }}>
               <div style={{ display: 'inline-flex', alignItems: 'center', background: YELLOW, borderRadius: '999px', padding: '6px 14px', marginBottom: '14px' }}>
-                <span style={{ fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.66rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: '#111' }}>
+                <span style={{ fontFamily: 'var(--font-fraunces), serif', fontWeight: 800, fontSize: '0.66rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#111', whiteSpace: 'nowrap' }}>
                   {DEAL179.heroEyebrow}
                 </span>
               </div>
@@ -95,7 +95,7 @@ export function Deal179Banner() {
               </h2>
 
               <p style={{
-                fontFamily: 'var(--font-inter), sans-serif', fontSize: isMobile ? '0.88rem' : '0.95rem',
+                fontFamily: 'var(--font-fraunces), serif', fontWeight: 500, fontSize: isMobile ? '0.92rem' : '1rem',
                 color: '#c9c9c4', lineHeight: 1.7, maxWidth: '560px', margin: '0 0 20px',
               }}>
                 {DEAL179.heroSub}
@@ -103,8 +103,8 @@ export function Deal179Banner() {
 
               <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', marginBottom: isMobile ? '18px' : '20px' }}>
                 <a href="#quote" className="btn-ripple" style={{
-                  fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.95rem',
-                  letterSpacing: '0.08em', textTransform: 'uppercase',
+                  fontFamily: 'var(--font-fraunces), serif', fontWeight: 800, fontSize: '0.95rem',
+                  letterSpacing: '0.05em', textTransform: 'uppercase',
                   background: YELLOW, color: '#111', textDecoration: 'none',
                   padding: '14px 26px', borderRadius: '11px',
                   boxShadow: '0 8px 24px rgba(255,212,0,0.35)',
@@ -113,8 +113,8 @@ export function Deal179Banner() {
                   Book Now
                 </a>
                 <a href={SITE.phoneHref} className="btn-ripple" style={{
-                  fontFamily: 'var(--font-oswald), sans-serif', fontWeight: 700, fontSize: '0.95rem',
-                  letterSpacing: '0.08em', textTransform: 'uppercase',
+                  fontFamily: 'var(--font-fraunces), serif', fontWeight: 800, fontSize: '0.95rem',
+                  letterSpacing: '0.05em', textTransform: 'uppercase',
                   background: 'transparent', color: '#fff', textDecoration: 'none',
                   padding: '14px 26px', borderRadius: '11px', border: '1.5px solid rgba(255,255,255,0.4)',
                   flex: isMobile ? '1 1 100%' : 'none', textAlign: 'center',
@@ -136,7 +136,7 @@ export function Deal179Banner() {
                         display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
                         fontSize: '0.52rem', color: '#111', fontWeight: 900,
                       }} aria-hidden="true">✓</span>
-                      <span style={{ fontFamily: 'var(--font-inter), sans-serif', fontWeight: 700, fontSize: '0.66rem', color: '#e7e7e2', letterSpacing: '0.03em' }}>{t}</span>
+                      <span style={{ fontFamily: 'var(--font-fraunces), serif', fontWeight: 700, fontSize: '0.68rem', color: '#e7e7e2', letterSpacing: '0.03em' }}>{t}</span>
                     </span>
                   ))}
                 </div>
