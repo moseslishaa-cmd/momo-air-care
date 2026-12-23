@@ -130,8 +130,8 @@ export function Footer() {
           © {new Date().getFullYear()} MOMO Air Care · All Rights Reserved · Licensed & Insured · NJ
         </span>
         <div style={{ display: 'flex', gap: '18px' }}>
-          <Link href="/contact" style={{ ...COL_LINK, lineHeight: 1.4, fontSize: '0.74rem' }}>Privacy Policy</Link>
-          <Link href="/contact" style={{ ...COL_LINK, lineHeight: 1.4, fontSize: '0.74rem' }}>Terms of Service</Link>
+          <Link href="/privacy" style={{ ...COL_LINK, lineHeight: 1.4, fontSize: '0.74rem' }}>Privacy Policy</Link>
+          <Link href="/terms" style={{ ...COL_LINK, lineHeight: 1.4, fontSize: '0.74rem' }}>Terms of Service</Link>
         </div>
       </div>
     </footer>
