@@ -340,7 +340,7 @@ export function QuoteForm({ page = 'home' }: { page?: string }) {
 
         <label style={{ display: 'flex', gap: '10px', alignItems: 'flex-start', fontFamily: 'var(--font-inter), sans-serif', fontSize: '0.78rem', color: '#666', lineHeight: 1.5, cursor: 'pointer' }}>
           <input type="checkbox" name="consent" required style={{ marginTop: '2px', width: '16px', height: '16px', accentColor: '#FFD400' }} />
-          <span>I agree to be contacted by MOMO Air Care by phone, text, or email about my request. *</span>
+          <span>I agree to be contacted by MOMO Air Care by phone, text, or email about my request. Msg &amp; data rates may apply; message frequency varies. Reply STOP to opt out, HELP for help. See our <a href="/privacy" target="_blank" rel="noopener" style={{ color: '#8f7300', textDecoration: 'underline' }}>Privacy Policy</a> and <a href="/terms" target="_blank" rel="noopener" style={{ color: '#8f7300', textDecoration: 'underline' }}>Terms</a>. *</span>
         </label>
 
         {status === 'error' && (
